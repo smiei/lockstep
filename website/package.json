@@ -10,8 +10,8 @@
   },
   "dependencies": {
     "@astrojs/starlight": "^0.43.2",
-    "@fontsource/familjen-grotesk": "^5.3.0",
-    "@fontsource/red-hat-mono": "^5.3.0",
+    "@fontsource/familjen-grotesk": "^5.3.1",
+    "@fontsource/red-hat-mono": "^5.3.1",
     "astro": "^7.4.14"
   }
 }
