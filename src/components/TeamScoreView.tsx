@@ -68,10 +68,13 @@ export function TeamScoreView({
       <div className="flex flex-col gap-4 xl:flex-row xl:items-start">
         {scores.map((s) => (
           <Card key={s.player} className="min-w-[260px] flex-1">
+            {/* The player first, as the card's heading: a muted name beside
+                the number was easy to miss. Same heading as the coverage
+                cards below, so each column reads as one player's. */}
+            {!isClassic && <h3 className="mb-1 text-base font-semibold text-ink">{playerLabel(s.player)}</h3>}
             <div className="mb-3 flex items-baseline gap-2">
               <span className="font-mono text-4xl font-bold tabular-nums text-ink">{s.total}</span>
               <span className="text-sm text-ink-muted">/ 100</span>
-              {!isClassic && <span className="ml-auto text-sm font-medium text-ink-muted">{playerLabel(s.player)}</span>}
             </div>
             <div className="flex flex-col gap-1.5">
               <ScoreRow label={t.strength} value={s.strength} />

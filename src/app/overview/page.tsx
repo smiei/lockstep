@@ -22,6 +22,7 @@ import { evolutionItemSteps } from "@/lib/evolutionItems";
 import { itemLabel } from "@/lib/evolutionMethods";
 import { teamOffensiveCoverage } from "@/lib/effectiveness";
 import { attackTypesAtLevel } from "@/lib/learnset";
+import { parseBattleSet } from "@/lib/battleSet";
 import { resolveEncounterMon } from "@/lib/encounterMon";
 import { failedRouteIdsOf, formedLinks, groupSoulLinks, isFoldedDonor, teamLinkIds } from "@/lib/fusionGroups";
 import { evolutionOptions, showsGameKnowledge } from "@/lib/runSettings";
@@ -165,19 +166,31 @@ export default async function OverviewPage({
   const table = getEffectivenessForGame(game);
   const defenderTypes = getAttackTypesForGame(game);
   const coverageLevel = capCurrent ?? FALLBACK_LEVEL;
-  const attackTypesOf = new Map<Player, string[]>();
-  const offensiveGaps = teams.map(({ player, members }) => {
-    const atkTypes = new Set<string>();
-    for (const m of members) {
-      // A fusion can use what either component learns.
-      for (const speciesId of [m.speciesId, m.bodySpeciesId ?? null]) {
-        if (speciesId === null) continue;
-        for (const a of attackTypesAtLevel(learnset, speciesId, coverageLevel)) atkTypes.add(a.type);
-      }
+  const learnableTypes = (m: (typeof teams)[number]["members"][number]) => {
+    const types = new Set<string>();
+    // A fusion can use what either component learns.
+    for (const speciesId of [m.speciesId, m.bodySpeciesId ?? null]) {
+      if (speciesId === null) continue;
+      for (const a of attackTypesAtLevel(learnset, speciesId, coverageLevel)) types.add(a.type);
     }
-    attackTypesOf.set(player, [...atkTypes]);
+    return types;
+  };
+  const offensiveGaps = teams.map(({ player, members }) => {
+    const atkTypes = new Set(members.flatMap((m) => [...learnableTypes(m)]));
     return { player, gaps: teamOffensiveCoverage(table, [...atkTypes], defenderTypes).gaps };
   });
+
+  // The team score's offence reads the four moves a member really has where
+  // its battle set (auto-tracking or the Team tab) names them, else what it
+  // can learn by now.
+  const moveTable = getMovesForGame(game, lang);
+  const battleJsonOf = new Map(allEncounters.map((e) => [e.id, e.battleJson]));
+  const memberAttackTypes = (m: (typeof teams)[number]["members"][number]): string[] => {
+    const moves = parseBattleSet(battleJsonOf.get(m.encounterId) ?? null, game.generation)?.moves ?? [];
+    const known = moves.filter((slug) => moveTable[slug]);
+    if (known.length === 0) return [...learnableTypes(m)];
+    return [...new Set(known.flatMap((slug) => (moveTable[slug].damaging ? [moveTable[slug].type] : [])))];
+  };
 
   // Display order of the Journey milestones, so the Memorial reads in the
   // order the run actually happened rather than by level-cap id.
@@ -413,17 +426,22 @@ export default async function OverviewPage({
   })();
   const starters = nextBosses.length > 0 ? await runStarters(runId, game, players) : new Map();
   const shownBosses = visibleTrainers(nextBosses, starters);
-  const moveTable = nextBosses.length > 0 ? getMovesForGame(game, lang) : {};
+  const pokemonList = getPokemonListForGame(game);
+  // The game's own Pokémon with their types in this pack: the offence is
+  // judged against the type pairs the run can meet.
+  const defenders = pokemonList.map((p) => p.types);
   const teamScores: OverviewTeamScore[] = teams
     .filter(({ members }) => members.length > 0)
     .map(({ player, members }) => {
-      const attackTypes = hasMoveData ? (attackTypesOf.get(player) ?? []) : null;
+      const perMember = hasMoveData ? members.map(memberAttackTypes) : null;
+      const attackTypes = perMember ? [...new Set(perMember.flat())] : null;
       const score = computeTeamScore(
         table,
         members,
         teamSummePlayer.get(player) ?? 0,
-        attackTypes,
+        perMember,
         defenderTypes,
+        defenders,
       );
       // The player's own variant of a starter-dependent team, else the first.
       const trainer =
@@ -457,8 +475,6 @@ export default async function OverviewPage({
             : null,
       };
     });
-
-  const pokemonList = getPokemonListForGame(game);
 
   return (
     <RunProviders run={resolvedRun} game={game} lang={lang} pokemonList={pokemonList} effectiveness={table}>

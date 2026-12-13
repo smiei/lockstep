@@ -114,7 +114,7 @@ A per-run dashboard. In a SoulLink run every number also breaks down per player.
    - the next level cap, big, with the fight's name and place, the team level and the last cap reached;
    - progress bars for routes and the journey, and the badges earned so far;
    - a table per player: catches, deaths, team BST and bank BST (everything caught and alive but off the team), each now and once fully evolved.
-2. **Team score:** per player 0–100 from strength (base stat total per team slot, empty slots count 0), defence (types someone resists, shared weaknesses) and offence (the damaging move types the team can have at the last cap reached). Where the pack has the next level-cap fight's team and the run plays unrandomized, a second score rates the team against it and names the opponents nobody hits super-effectively. Hidden under Blindflug.
+2. **Team score:** per player 0–100 from strength (base stat total per team slot, empty slots count 0), defence (types someone resists, shared weaknesses) and offence (how many of the game's Pokémon, with both their types, at least two team members hit super-effectively, from the moves in each battle set or else those learnable by the last cap reached). Where the pack has the next level-cap fight's team and the run plays unrandomized, a second score rates the team against it and names the opponents nobody hits super-effectively. Hidden under Blindflug.
 3. **Team coverage:**
    - defensive weaknesses (a table per player, folded until opened);
    - offensive gaps: types nobody on the team hits super-effectively, judged against the last level cap you reached.

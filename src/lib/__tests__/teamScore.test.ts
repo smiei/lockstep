@@ -2,14 +2,16 @@ import { describe, it, expect } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
 import { GEN3_TYPES, type EffectivenessTable } from "@/lib/effectiveness";
-import { computeBossScore, computeTeamScore } from "@/lib/teamScore";
+import { computeBossScore, computeOffense, computeTeamScore } from "@/lib/teamScore";
 
 // The real Gen 3-5 chart, so the expectations read like the games.
 const table = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data/effectiveness.json"), "utf8")) as EffectivenessTable;
 
 const mon = (bst: number, ...types: string[]) => ({ bst, types });
-const bstOf = (team: { bst: number }[]) => team.reduce((sum, m) => sum + m.bst, 0);
-const score = (team: ReturnType<typeof mon>[], attack: string[]) => computeTeamScore(table, team, bstOf(team), attack, GEN3_TYPES);
+const singles = GEN3_TYPES.map((type) => [type]);
+const bstOf =(team: { bst: number }[]) => team.reduce((sum, m) => sum + m.bst, 0);
+// `attack`: per team member, the types of its damaging moves.
+const score = (team: ReturnType<typeof mon>[], attack: string[][]) => computeTeamScore(table, team, bstOf(team), attack, GEN3_TYPES);
 
 describe("computeTeamScore", () => {
   it("scores an empty team 0", () => {
@@ -31,12 +33,38 @@ describe("computeTeamScore", () => {
     expect(s.sharedWeaknesses).not.toContain("grass");
   });
 
-  it("rates the offence from the attack types and lists the gaps", () => {
-    const narrow = score([mon(400, "normal")], ["normal"]);
-    const wide = score([mon(400, "normal")], ["ground", "ice", "fighting", "fire"]);
+  it("rates the offence from the attack types", () => {
+    const narrow = score([mon(400, "normal")], [["normal"]]);
+    const wide = score([mon(400, "normal")], [["ground", "ice", "fighting", "fire"]]);
     expect(narrow.offense!).toBeLessThan(wide.offense!);
-    expect(narrow.offensiveGaps).toHaveLength(GEN3_TYPES.length);
-    expect(wide.offensiveGaps).not.toContain("steel");
+  });
+
+  it("wants two answers per opponent for full offence", () => {
+    const wide = ["water", "ground", "ice", "fighting", "fire", "electric", "grass", "rock", "dark", "flying"];
+    const alone = computeOffense(table, [wide], singles);
+    const twice = computeOffense(table, [wide, wide], singles);
+    expect(alone).toBe(60);
+    expect(twice).toBe(100);
+  });
+
+  it("judges each opponent with both of its types", () => {
+    // Fighting and Ground hit Steel and Rock hard, but Skarmory (Steel/Flying)
+    // is immune to Ground and takes Fighting only neutrally (2 x 1/2).
+    const team = [["fighting", "ground"], ["fighting", "ground"]];
+    expect(computeOffense(table, team, [["steel"]])).toBe(100);
+    expect(computeOffense(table, team, [["steel", "flying"]])).toBe(25);
+    expect(computeOffense(table, [["ground"], ["ground"]], [["steel", "flying"]])).toBe(0);
+  });
+
+  it("counts every Pokémon of the game once, so common pairs weigh more", () => {
+    const team = [["electric"], ["electric"]];
+    // Two Water Pokémon and one Ground: Electric covers two of three.
+    expect(computeOffense(table, team, [["water"], ["water"], ["ground"]])).toBe(67);
+  });
+
+  it("is 0 without damaging moves or opponents", () => {
+    expect(computeOffense(table, [[], []], singles)).toBe(0);
+    expect(computeOffense(table, [["fire"]], [])).toBe(0);
   });
 
   it("leaves the offence out when the pack has no move data", () => {
@@ -47,7 +75,7 @@ describe("computeTeamScore", () => {
   });
 
   it("stays within 0-100", () => {
-    const s = score(Array.from({ length: 6 }, () => mon(720, "steel", "ghost")), [...GEN3_TYPES]);
+    const s = score(Array.from({ length: 6 }, () => mon(720, "steel", "ghost")), Array.from({ length: 6 }, () => [...GEN3_TYPES]));
     expect(s.total).toBeLessThanOrEqual(100);
     expect(s.strength).toBe(100);
   });

@@ -9,6 +9,7 @@ import { translations } from "@/lib/i18n/dictionary";
 import { PokemonSprite } from "@/components/PokemonSprite";
 import { usePlayerLabel } from "@/components/PlayerNamesProvider";
 import { usePokemonDetail } from "@/components/PokemonDetailProvider";
+import { Card } from "@/components/ui/Card";
 
 export type TeamMember = {
   encounterId: number;
@@ -117,7 +118,7 @@ function TeamTable({
       </ul>
 
       <div className="hidden overflow-x-auto md:block">
-      <table className="border-separate border-spacing-0.5 sm:border-spacing-1">
+      <table className="mx-auto border-separate border-spacing-0.5 sm:border-spacing-1">
         <thead>
           <tr>
             <th className="pr-1.5 text-left text-xs font-medium text-ink-subtle sm:pr-3">
@@ -254,23 +255,29 @@ export function TeamWeaknessesView({
         <p className="text-sm text-ink-muted">{t.weaknesses.empty}</p>
       ) : (
         <>
-          <div className="flex flex-col gap-8 xl:flex-row xl:flex-wrap xl:gap-x-12">
+          {/* One card per player in the same columns as the team score
+              cards above (gap-4, equal flex-1 shares), each table centred in
+              its card. A card is never narrower than its table: when the
+              tables do not fit side by side they wrap to full width. */}
+          <div className="flex flex-col gap-4 xl:flex-row xl:flex-wrap xl:items-start">
             {teams.map(
               (team) =>
                 team.members.length > 0 && (
-                  <section key={team.player}>
-                    {mode !== "CLASSIC" && (
-                      <h4 className="mb-2 text-sm font-semibold text-ink-muted">
-                        {playerLabel(team.player)}
-                      </h4>
-                    )}
-                    <TeamTable
-                      members={team.members}
-                      table={table}
-                      attackTypes={attackTypes}
-                      lang={lang}
-                    />
-                  </section>
+                  <Card key={team.player} className="min-w-0 flex-1 xl:min-w-fit">
+                    <section>
+                      {mode !== "CLASSIC" && (
+                        <h4 className="mb-2 text-base font-semibold text-ink">
+                          {playerLabel(team.player)}
+                        </h4>
+                      )}
+                      <TeamTable
+                        members={team.members}
+                        table={table}
+                        attackTypes={attackTypes}
+                        lang={lang}
+                      />
+                    </section>
+                  </Card>
                 ),
             )}
           </div>

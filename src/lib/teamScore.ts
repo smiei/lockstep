@@ -33,8 +33,6 @@ export type TeamScore = {
   // Attacking types that more team members are weak to than resist them (at
   // least two weak): the team's shared weaknesses.
   sharedWeaknesses: string[];
-  // Defending types no attack type of the team hits super-effectively.
-  offensiveGaps: string[];
 };
 
 const clamp100 = (n: number) => Math.max(0, Math.min(100, Math.round(n)));
@@ -46,15 +44,60 @@ function hitPoints(multiplier: number): number {
   return 0;
 }
 
+// What one attack type does to a defender with all of its types.
+const typesMultiplier = (table: EffectivenessTable, attack: string, defender: readonly string[]) =>
+  defender.reduce((product, type) => product * singleTypeMultiplier(table, attack, type), 1);
+
+const bestMultiplier = (table: EffectivenessTable, attacks: readonly string[], defender: readonly string[]) =>
+  attacks.reduce((best, attack) => Math.max(best, typesMultiplier(table, attack, defender)), 0);
+
+// Offence points per defender. Full points need two team members with a
+// super-effective hit (one answer can be asleep, fainted or outsped); a lone
+// answer, a neutral hit and nothing are worth less. With a single answer
+// already worth everything, any team with a few learnable move types used to
+// read 100.
+const OFFENSE_POINTS = { twoAnswers: 1, oneAnswer: 0.6, neutral: 0.25 } as const;
+
+// The offence part, 0-100: per Pokémon the game has (with both of its
+// types: a Steel/Flying shrugs off Fighting and Ground alike), how many team
+// members hit it super-effectively. Each species counts once, so the score
+// follows what the run actually meets rather than every thinkable pair.
+export function computeOffense(
+  table: EffectivenessTable,
+  // Per team member, the types of its damaging moves.
+  memberAttackTypes: readonly (readonly string[])[],
+  // The type lists of the game's Pokémon (the pack's own dex and typing).
+  defenders: readonly (readonly string[])[],
+): number {
+  if (defenders.length === 0 || memberAttackTypes.every((types) => types.length === 0)) return 0;
+  const all = [...new Set(memberAttackTypes.flat())];
+  let points = 0;
+  for (const defender of defenders) {
+    const answers = memberAttackTypes.filter((types) => bestMultiplier(table, types, defender) >= 2).length;
+    points +=
+      answers >= 2
+        ? OFFENSE_POINTS.twoAnswers
+        : answers === 1
+          ? OFFENSE_POINTS.oneAnswer
+          : bestMultiplier(table, all, defender) >= 1
+            ? OFFENSE_POINTS.neutral
+            : 0;
+  }
+  return clamp100((points / defenders.length) * 100);
+}
+
 export function computeTeamScore(
   table: EffectivenessTable,
   members: readonly ScoreMember[],
   // The team's base stat total (the run sheet's figure: a fusion's is the
   // fused one).
   teamBst: number,
-  // The damaging move types the team can have by now; null = unknown.
-  attackTypes: readonly string[] | null,
+  // Per team member (same order as `members`), the types of the damaging
+  // moves it has or can have by now; null = unknown (no move data).
+  memberAttackTypes: readonly (readonly string[])[] | null,
   gameTypes: readonly string[],
+  // The type lists of the game's Pokémon; empty = every single type once.
+  defenders: readonly (readonly string[])[] = [],
 ): TeamScore {
   const team = members.slice(0, TEAM_SIZE_FOR_SCORE);
   const perSlot = teamBst / TEAM_SIZE_FOR_SCORE;
@@ -76,23 +119,20 @@ export function computeTeamScore(
       ? 0
       : clamp100(((resisted / gameTypes.length) * 0.5 + (1 - sharedWeaknesses.length / gameTypes.length) * 0.5) * 100);
 
-  // Offence: the best the team's attack types do to each defending type.
-  let points = 0;
-  const offensiveGaps: string[] = [];
-  if (attackTypes) {
-    for (const defender of gameTypes) {
-      const best = attackTypes.reduce((m, attack) => Math.max(m, singleTypeMultiplier(table, attack, defender)), 0);
-      points += hitPoints(best);
-      if (best < 2) offensiveGaps.push(defender);
-    }
-  }
-  const offense = attackTypes === null ? null : attackTypes.length === 0 ? 0 : clamp100((points / gameTypes.length) * 100);
+  const offense =
+    memberAttackTypes === null
+      ? null
+      : computeOffense(
+          table,
+          memberAttackTypes.slice(0, TEAM_SIZE_FOR_SCORE),
+          defenders.length > 0 ? defenders : gameTypes.map((type) => [type]),
+        );
 
   const total =
     offense === null
       ? clamp100((strength * WEIGHTS.strength + defense * WEIGHTS.defense) / (WEIGHTS.strength + WEIGHTS.defense))
       : clamp100(strength * WEIGHTS.strength + defense * WEIGHTS.defense + offense * WEIGHTS.offense);
-  return { total, strength, defense, offense, sharedWeaknesses, offensiveGaps };
+  return { total, strength, defense, offense, sharedWeaknesses };
 }
 
 export type BossMon = {

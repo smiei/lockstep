@@ -427,7 +427,9 @@ export function OverviewView({
               <BlindflugNotice />
             ) : (
             <>
-            <Card className="mb-4">
+            {/* No outer card: TeamWeaknessesView draws one card per player,
+                in the team score's columns. */}
+            <div className="mb-4">
               <TeamWeaknessesView
                 lang={lang}
                 mode={mode}
@@ -435,7 +437,7 @@ export function OverviewView({
                 table={table}
                 attackTypes={attackTypes}
               />
-            </Card>
+            </div>
             <div className="flex flex-col gap-4 xl:flex-row xl:items-start">
               {offensiveGaps.map(
                 (o) =>

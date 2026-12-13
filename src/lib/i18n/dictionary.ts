@@ -1325,7 +1325,7 @@ const de = {
     teamScore: {
       heading: "Team-Score",
       info:
-        "Eine grobe Einschätzung aus Basiswerten und Typen, keine Kampfsimulation. Stärke: Basiswert-Summe pro Team-Platz (leere Plätze zählen 0). Abwehr: Wie viele Angriffstypen das Team resistiert und wie wenige es gemeinsam schwächen. Angriff: Wie gut die Attacken, die das Team bis zum aktuellen Level-Cap lernen kann, jeden Typ treffen. Gegen den nächsten Boss: Ob das Team jedes seiner Pokémon sehr effektiv trifft und wie viele Team-Mitglieder seinen Attacken standhalten.",
+        "Eine grobe Einschätzung aus Basiswerten und Typen, keine Kampfsimulation. Stärke: Basiswert-Summe pro Team-Platz (leere Plätze zählen 0). Abwehr: Wie viele Angriffstypen das Team resistiert und wie wenige es gemeinsam schwächen. Angriff: Wie viele Pokémon dieses Spiels (mit beiden Typen) mindestens zwei Team-Mitglieder sehr effektiv treffen; ein einzelner Konter zählt weniger. Es zählen die Attacken aus den Kampfwerten, sonst die bis zum aktuellen Level-Cap erlernbaren. Gegen den nächsten Boss: Ob das Team jedes seiner Pokémon sehr effektiv trifft und wie viele Team-Mitglieder seinen Attacken standhalten.",
       infoToggle: "Erklärung anzeigen",
       strength: "Stärke",
       defense: "Abwehr",
@@ -2763,7 +2763,7 @@ const en: Dictionary = {
     teamScore: {
       heading: "Team score",
       info:
-        "A rough guide from base stats and types, not a battle simulation. Strength: base stat total per team slot (empty slots count 0). Defence: how many attacking types the team resists and how few weaken it together. Offence: how well the moves the team can learn by the current level cap hit every type. Against the next boss: whether the team hits each of its Pokémon super-effectively and how many team members stand up to its moves.",
+        "A rough guide from base stats and types, not a battle simulation. Strength: base stat total per team slot (empty slots count 0). Defence: how many attacking types the team resists and how few weaken it together. Offence: how many of this game's Pokémon (with both their types) at least two team members hit super-effectively; a single answer counts for less. It uses the moves in the battle set, otherwise those learnable by the current level cap. Against the next boss: whether the team hits each of its Pokémon super-effectively and how many team members stand up to its moves.",
       infoToggle: "Show explanation",
       strength: "Strength",
       defense: "Defence",
@@ -4203,7 +4203,7 @@ const fr: Dictionary = {
     teamScore: {
       heading: "Score d'équipe",
       info:
-        "Une estimation grossière à partir des statistiques de base et des types, pas une simulation de combat. Force : total des statistiques de base par place d'équipe (une place vide compte 0). Défense : combien de types d'attaque l'équipe résiste et combien peu l'affaiblissent ensemble. Attaque : à quel point les capacités que l'équipe peut apprendre d'ici le level cap actuel touchent chaque type. Contre le prochain boss : si l'équipe touche chacun de ses Pokémon super-efficacement et combien de membres résistent à ses attaques.",
+        "Une estimation grossière à partir des statistiques de base et des types, pas une simulation de combat. Force : total des statistiques de base par place d'équipe (une place vide compte 0). Défense : combien de types d'attaque l'équipe résiste et combien peu l'affaiblissent ensemble. Attaque : combien de Pokémon de ce jeu (avec leurs deux types) au moins deux membres de l'équipe touchent super-efficacement ; une seule réponse compte moins. Ce sont les capacités des valeurs de combat qui comptent, sinon celles apprises d'ici le level cap actuel. Contre le prochain boss : si l'équipe touche chacun de ses Pokémon super-efficacement et combien de membres résistent à ses attaques.",
       infoToggle: "Afficher l'explication",
       strength: "Force",
       defense: "Défense",
@@ -5644,7 +5644,7 @@ const es: Dictionary = {
     teamScore: {
       heading: "Puntuación del equipo",
       info:
-        "Una estimación aproximada a partir de estadísticas base y tipos, no una simulación de combate. Fuerza: suma de estadísticas base por puesto del equipo (un puesto vacío cuenta 0). Defensa: cuántos tipos de ataque resiste el equipo y cuán pocos lo debilitan a la vez. Ataque: lo bien que los movimientos que el equipo puede aprender hasta el level cap actual golpean cada tipo. Contra el próximo jefe: si el equipo golpea a cada uno de sus Pokémon de forma súper eficaz y cuántos miembros aguantan sus ataques.",
+        "Una estimación aproximada a partir de estadísticas base y tipos, no una simulación de combate. Fuerza: suma de estadísticas base por puesto del equipo (un puesto vacío cuenta 0). Defensa: cuántos tipos de ataque resiste el equipo y cuán pocos lo debilitan a la vez. Ataque: a cuántos Pokémon de este juego (con sus dos tipos) golpean de forma súper eficaz al menos dos miembros del equipo; una sola respuesta cuenta menos. Cuentan los movimientos de los datos de combate; si no, los que puede aprender hasta el level cap actual. Contra el próximo jefe: si el equipo golpea a cada uno de sus Pokémon de forma súper eficaz y cuántos miembros aguantan sus ataques.",
       infoToggle: "Mostrar explicación",
       strength: "Fuerza",
       defense: "Defensa",
@@ -7085,7 +7085,7 @@ const it: Dictionary = {
     teamScore: {
       heading: "Punteggio squadra",
       info:
-        "Una stima approssimativa da statistiche base e tipi, non una simulazione di lotta. Forza: somma delle statistiche base per posto in squadra (un posto vuoto conta 0). Difesa: quanti tipi d'attacco la squadra resiste e quanto pochi la indeboliscono insieme. Attacco: quanto bene le mosse che la squadra può imparare entro il level cap attuale colpiscono ogni tipo. Contro il prossimo boss: se la squadra colpisce ognuno dei suoi Pokémon in modo super efficace e quanti membri reggono le sue mosse.",
+        "Una stima approssimativa da statistiche base e tipi, non una simulazione di lotta. Forza: somma delle statistiche base per posto in squadra (un posto vuoto conta 0). Difesa: quanti tipi d'attacco la squadra resiste e quanto pochi la indeboliscono insieme. Attacco: quanti Pokémon di questo gioco (con entrambi i tipi) almeno due membri della squadra colpiscono in modo super efficace; una sola risposta conta meno. Contano le mosse dei dati di lotta, altrimenti quelle imparabili entro il level cap attuale. Contro il prossimo boss: se la squadra colpisce ognuno dei suoi Pokémon in modo super efficace e quanti membri reggono le sue mosse.",
       infoToggle: "Mostra spiegazione",
       strength: "Forza",
       defense: "Difesa",
