@@ -10,7 +10,7 @@ import { MoveDetailPanel } from "@/components/MoveDetailPanel";
 import { ArrowRightIcon, ChevronDownIcon } from "@/components/ActionIcons";
 import { LabelRow, SpecimenLabel } from "@/components/ui/SpecimenLabel";
 import type { EffectivenessTable } from "@/lib/effectiveness";
-import { getTypesForGeneration } from "@/lib/effectiveness";
+import { getTypesForChart } from "@/lib/effectiveness";
 import { computePokemonRanks, rankForSumme } from "@/lib/ranking";
 import { baseSpeciesId, dexNumber, displayNameWithForm, formLabel, formsOfSpecies, movepoolId } from "@/lib/forms";
 
@@ -115,7 +115,6 @@ export function PokemonDetailModal({
   moveTypeHistory,
   effectiveness,
   generation,
-  dexLimit,
   lang,
   onSelect,
   onClose,
@@ -135,7 +134,6 @@ export function PokemonDetailModal({
   moveTypeHistory: MoveTypeHistoryEntry[];
   effectiveness: EffectivenessTable;
   generation: number;
-  dexLimit: number;
   lang: Lang;
   // Opens the card for another Pokémon (evolution links) - replaces this same
   // single modal instance, so no duplicate cards ever stack up.
@@ -220,13 +218,15 @@ export function PokemonDetailModal({
   // Defensive type matchups (gen-corrected types + gen-appropriate chart).
 
   const evoById = new Map(evolutions.map((e) => [e.id, e]));
-  // A stage exists in this game if its species is in the dex, or it is one of
-  // the game's formes (an edge from data/form-evolutions.json: Alolan Raichu,
-  // Lycanroc's Midnight and Dusk Forms).
-  const inGame = (id: number) => id <= dexLimit || forms.some((f) => f.id === id);
+  // A stage exists in this game if its species is in the game's list (the
+  // pack's species allowlist where it has one, so Modern Emerald's Soullink
+  // mode leaves Sylveon off Eevee's tree), or it is one of the game's formes
+  // (an edge from data/form-evolutions.json: Alolan Raichu, Lycanroc's
+  // Midnight and Dusk Forms).
+  const inGame = (id: number) => allPokemon.some((p) => p.id === id) || forms.some((f) => f.id === id);
   // Walk up to the family's root, then render the whole tree (Eevee & co.
   // branch, so it's a tree, not a chain). Each node shows how it evolves from
-  // its parent. dexLimit keeps stages that don't exist in this game out.
+  // its parent. inGame keeps stages that don't exist in this game out.
   let rootId = speciesId;
   for (let guard = 0; guard < 10; guard++) {
     const from = evoById.get(rootId)?.evolvesFrom;
@@ -428,7 +428,7 @@ export function PokemonDetailModal({
                 <TypeEffectiveness
                   defenderTypes={types}
                   effectiveness={effectiveness}
-                  attackTypes={getTypesForGeneration(generation)}
+                  attackTypes={getTypesForChart(effectiveness, generation)}
                   lang={lang}
                   className="mx-auto w-fit sm:mx-0"
                 />

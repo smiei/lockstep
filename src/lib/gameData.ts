@@ -42,7 +42,7 @@ import {
   type SpeciesDataEntry,
 } from "@/lib/data";
 import type { EncounterTable, TrainerTable } from "@/lib/battleData";
-import { getTypesForGeneration, type EffectivenessTable } from "@/lib/effectiveness";
+import { getTypesForChart, type EffectivenessTable } from "@/lib/effectiveness";
 import { LANGS, type Lang } from "@/lib/i18n/dictionary";
 import { localizeName, type LocalizedNames } from "@/lib/i18n/localize";
 import battleIndices from "../../data/sync/battle-indices.json";
@@ -58,11 +58,9 @@ import {
 // Public so a page can forward the SAME number into a client component's
 // `generation` prop that this module used internally for Pokemon/type/move
 // data - keeping one source of truth for "which era does this pack's data
-// come from" instead of a page re-deriving it. NOTE: components that do their
-// own raw arithmetic against a `dexLimit` PROP (e.g. PokemonDetailModal's
-// evolution-chain walk, `id <= dexLimit`) still assume a contiguous range and
-// are not yet allowlist-aware - see isInDex()'s comment. That's deferred
-// until a species-allowlist pack actually reaches the UI (Phase 4).
+// come from" instead of a page re-deriving it. Components never compare ids
+// against a `dexLimit` themselves: PokemonDetailModal's evolution tree asks
+// the game's own Pokémon list, which honours a species allowlist.
 export function getDataGenerationForGame(game: GameInfo): number {
   return game.dataGeneration ?? game.generation;
 }
@@ -320,7 +318,7 @@ export function getLearnsetForGame(game: GameInfo): Learnset {
 }
 
 export function getAttackTypesForGame(game: GameInfo): string[] {
-  return getTypesForGeneration(dataGeneration(game));
+  return getTypesForChart(getEffectivenessForGame(game), dataGeneration(game));
 }
 
 // `game.dexLimit` is also read directly in a few places as a raw ceiling

@@ -39,7 +39,6 @@ export function PokemonDetailProvider({
   moveTypeHistory,
   effectiveness,
   generation,
-  dexLimit,
   lang,
   clauseLocks = [],
   soloRun = true,
@@ -54,7 +53,6 @@ export function PokemonDetailProvider({
   moveTypeHistory: MoveTypeHistoryEntry[];
   effectiveness: EffectivenessTable;
   generation: number;
-  dexLimit: number;
   lang: Lang;
   clauseLocks?: ClauseLockInfo[];
   // One player: the card leaves out "for whom" and "whose".
@@ -83,7 +81,6 @@ export function PokemonDetailProvider({
           moveTypeHistory={moveTypeHistory}
           effectiveness={effectiveness}
           generation={generation}
-          dexLimit={dexLimit}
           lang={lang}
           clauseLocks={clauseLocks}
           soloRun={soloRun}

@@ -1,0 +1,136 @@
+{
+  "barrage": {
+    "power": 20,
+    "accuracy": 100
+  },
+  "bone-rush": {
+    "accuracy": 80
+  },
+  "bubble": {
+    "power": 30
+  },
+  "bullet-seed": {
+    "power": 20
+  },
+  "charm": {
+    "type": "normal"
+  },
+  "comet-punch": {
+    "power": 30,
+    "accuracy": 100
+  },
+  "constrict": {
+    "power": 25
+  },
+  "covet": {
+    "pp": 20
+  },
+  "crabhammer": {
+    "power": 90
+  },
+  "cut": {
+    "type": "grass"
+  },
+  "dive": {
+    "power": 90
+  },
+  "double-slap": {
+    "power": 20
+  },
+  "drill-peck": {
+    "power": 85
+  },
+  "egg-bomb": {
+    "accuracy": 90
+  },
+  "fire-spin": {
+    "accuracy": 95
+  },
+  "fly": {
+    "power": 80
+  },
+  "freezing-glare": {
+    "accuracy": 95
+  },
+  "fury-cutter": {
+    "power": 20
+  },
+  "hydro-pump": {
+    "power": 120
+  },
+  "icicle-spear": {
+    "power": 20
+  },
+  "jump-kick": {
+    "power": 85
+  },
+  "leech-life": {
+    "power": 60
+  },
+  "luster-purge": {
+    "power": 70
+  },
+  "meteor-mash": {
+    "power": 100
+  },
+  "milk-drink": {
+    "pp": 10
+  },
+  "mist-ball": {
+    "power": 70
+  },
+  "moonblast": {
+    "type": "normal"
+  },
+  "moonlight": {
+    "type": "normal"
+  },
+  "muddy-water": {
+    "type": "ground"
+  },
+  "outrage": {
+    "power": 100
+  },
+  "petal-dance": {
+    "power": 100
+  },
+  "pin-missile": {
+    "power": 20
+  },
+  "play-rough": {
+    "type": "normal"
+  },
+  "poison-fang": {
+    "power": 65
+  },
+  "sand-tomb": {
+    "accuracy": 95
+  },
+  "skull-bash": {
+    "power": 100
+  },
+  "stockpile": {
+    "pp": 10
+  },
+  "sweet-kiss": {
+    "type": "normal"
+  },
+  "thief": {
+    "power": 50
+  },
+  "thrash": {
+    "power": 105
+  },
+  "toxic": {
+    "accuracy": 70
+  },
+  "twister": {
+    "power": 65
+  },
+  "uproar": {
+    "power": 70
+  },
+  "whirlpool": {
+    "accuracy": 95
+  }
+}

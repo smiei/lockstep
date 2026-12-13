@@ -98,6 +98,43 @@ describe("gameData: dataGeneration overrides generation for era-sensitive data o
     expect(table.Gestein.Gestein).toBe(0.5); // Rock resists Rock
     expect(table.Gestein.Boden).toBeUndefined(); // Ground no longer hits Rock hard
     expect(table.Kampf.Fee).toBe(2); // Fairy still in the chart (hits Fighting)
+    expect(getAttackTypesForGame(modernEmerald)).toContain("fairy");
+  });
+
+  describe("Modern Emerald (German), Soullink mode: Classic data on the Gen III chart", () => {
+    const soullink = JSON.parse(
+      readFileSync(path.join(process.cwd(), "data", "games", "modern-emerald-de-soullink", "game.json"), "utf-8"),
+    ) as GameInfo;
+    const mon = (id: number) => getPokemonByIdForGame(soullink, id)!;
+
+    it("has the Classic types, no Fairy anywhere", () => {
+      expect(mon(35).types).toEqual(["normal"]); // Clefairy
+      expect(mon(468).types).toEqual(["normal", "flying"]); // Togekiss
+      expect(mon(282).types).toEqual(["psychic"]); // Gardevoir
+      expect(mon(303).types).toEqual(["steel"]); // Mawile
+      expect(mon(24).types).toEqual(["poison"]); // Arbok, not Modern Emerald's Poison/Dark
+      expect(getPokemonListForGame(soullink).filter((p) => p.types.includes("fairy"))).toEqual([]);
+    });
+
+    it("has the Classic stats", () => {
+      // Treecko: Modern Emerald gives it 50 Attack / 30 Defence, Classic 45 / 35
+      expect(mon(252).stats).toMatchObject({ "Ang.": 45, "Vert.": 35 });
+      expect(mon(12).stats["Sp.-A."]).toBe(80); // Butterfree before Gen 6
+    });
+
+    it("leaves out the Pokémon BIS GEN 5 blocks", () => {
+      for (const id of [700, 979, 981, 982, 899, 900, 901, 894, 895]) expect(isInDex(soullink, id)).toBe(false);
+      expect(isInDex(soullink, 468)).toBe(true); // Togekiss stays
+    });
+
+    it("uses the Gen III chart, lists no Fairy type and turns Fairy moves Normal", () => {
+      expect(getEffectivenessForGame(soullink)).toEqual(getEffectiveness(3));
+      expect(getEffectivenessForGame(soullink).Stahl.Geist).toBe(0.5); // Steel resists Ghost
+      expect(getAttackTypesForGame(soullink)).toEqual(getTypesForGeneration(3));
+      const moves = getMovesForGame(soullink, "en");
+      for (const slug of ["charm", "moonblast", "moonlight", "play-rough", "sweet-kiss"]) expect(moves[slug].type).toBe("normal");
+      expect(moves.moonblast.power).toBe(95); // Modern move data
+    });
   });
 
   it("a game without dataGeneration still falls back to generation", () => {

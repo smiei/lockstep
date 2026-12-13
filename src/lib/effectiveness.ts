@@ -41,6 +41,18 @@ export type EffectivenessTable = Record<string, Record<string, number>>;
 
 const toGerman = TYPE_LABELS.de;
 
+// The attack types to list for a game: its data generation's, without Fairy
+// when the chart in use has none. A ROM hack can run modern data on the Gen
+// III chart (its own type-chart.json, e.g. Modern Emerald's Soullink mode),
+// where a Fairy row would only ever show neutral hits.
+export function getTypesForChart(table: EffectivenessTable, generation: number): string[] {
+  const types = getTypesForGeneration(generation);
+  if (!types.includes("fairy")) return types;
+  const fairy = toGerman.fairy;
+  const known = fairy in table || Object.values(table).some((row) => fairy in row);
+  return known ? types : types.filter((type) => type !== "fairy");
+}
+
 export function singleTypeMultiplier(
   table: EffectivenessTable,
   attackType: string,

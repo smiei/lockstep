@@ -1,0 +1,1280 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 101",
+      "en": "Route 101",
+      "fr": "Route 101",
+      "es": "Route 101",
+      "it": "Route 101"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 103",
+      "en": "Route 103",
+      "fr": "Route 103",
+      "es": "Route 103",
+      "it": "Route 103"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Route 102",
+      "en": "Route 102",
+      "fr": "Route 102",
+      "es": "Route 102",
+      "it": "Route 102"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Route 104",
+      "en": "Route 104",
+      "fr": "Route 104",
+      "es": "Route 104",
+      "it": "Route 104"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Blütenburgwald",
+      "en": "Petalburg Woods",
+      "fr": "Petalburg Woods",
+      "es": "Petalburg Woods",
+      "it": "Petalburg Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Route 116",
+      "en": "Route 116",
+      "fr": "Route 116",
+      "es": "Route 116",
+      "it": "Route 116"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Metaflurtunnel",
+      "en": "Rusturf Tunnel",
+      "fr": "Rusturf Tunnel",
+      "es": "Rusturf Tunnel",
+      "it": "Rusturf Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Faustauhaven",
+      "en": "Dewford Town",
+      "fr": "Dewford Town",
+      "es": "Dewford Town",
+      "it": "Dewford Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Blütenburg City",
+      "en": "Petalburg City",
+      "fr": "Petalburg City",
+      "es": "Petalburg City",
+      "it": "Petalburg City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Route 105",
+      "en": "Route 105",
+      "fr": "Route 105",
+      "es": "Route 105",
+      "it": "Route 105"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Regice Inselhöhle",
+      "en": "Regice Island Cave",
+      "fr": "Regice Island Cave",
+      "es": "Regice Island Cave",
+      "it": "Regice Island Cave"
+    },
+    "type": "static"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Route 106",
+      "en": "Route 106",
+      "fr": "Route 106",
+      "es": "Route 106",
+      "it": "Route 106"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Granithöhle",
+      "en": "Granite Cave",
+      "fr": "Granite Cave",
+      "es": "Granite Cave",
+      "it": "Granite Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Route 107",
+      "en": "Route 107",
+      "fr": "Route 107",
+      "es": "Route 107",
+      "it": "Route 107"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Route 109",
+      "en": "Route 109",
+      "fr": "Route 109",
+      "es": "Route 109",
+      "it": "Route 109"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Graphitport City",
+      "en": "Slateport City",
+      "fr": "Slateport City",
+      "es": "Slateport City",
+      "it": "Slateport City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 110",
+      "en": "Route 110",
+      "fr": "Route 110",
+      "es": "Route 110",
+      "it": "Route 110"
+    },
+    "type": "route"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Route 110 Ost",
+      "en": "Route 110 East",
+      "fr": "Route 110 East",
+      "es": "Route 110 East",
+      "it": "Route 110 East"
+    },
+    "type": "route"
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Regieleki Schockhöhle",
+      "en": "Regieleki Cave of Shock",
+      "fr": "Regieleki Cave of Shock",
+      "es": "Regieleki Cave of Shock",
+      "it": "Regieleki Cave of Shock"
+    },
+    "type": "static"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Neu Malvenfroh",
+      "en": "New Mauville",
+      "fr": "New Mauville",
+      "es": "New Mauville",
+      "it": "New Mauville"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Voltobal Neu Malvenfroh",
+      "en": "Voltorb New Mauville",
+      "fr": "Voltorb New Mauville",
+      "es": "Voltorb New Mauville",
+      "it": "Voltorb New Mauville"
+    },
+    "type": "static"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Route 117",
+      "en": "Route 117",
+      "fr": "Route 117",
+      "es": "Route 117",
+      "it": "Route 117"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Route 112",
+      "en": "Route 112",
+      "fr": "Route 112",
+      "es": "Route 112",
+      "it": "Route 112"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Route 113",
+      "en": "Route 113",
+      "fr": "Route 113",
+      "es": "Route 113",
+      "it": "Route 113"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Route 114",
+      "en": "Route 114",
+      "fr": "Route 114",
+      "es": "Route 114",
+      "it": "Route 114"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Meteorfälle",
+      "en": "Meteor Falls",
+      "fr": "Meteor Falls",
+      "es": "Meteor Falls",
+      "it": "Meteor Falls"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Route 115",
+      "en": "Route 115",
+      "fr": "Route 115",
+      "es": "Route 115",
+      "it": "Route 115"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Steilpass",
+      "en": "Jagged Pass",
+      "fr": "Jagged Pass",
+      "es": "Jagged Pass",
+      "it": "Jagged Pass"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Isso-Ei Bad Lavastadt",
+      "en": "Wynaut Egg Lavaridge Town",
+      "fr": "Wynaut Egg Lavaridge Town",
+      "es": "Wynaut Egg Lavaridge Town",
+      "it": "Wynaut Egg Lavaridge Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Feuriger Pfad",
+      "en": "Fiery Path",
+      "fr": "Fiery Path",
+      "es": "Fiery Path",
+      "it": "Fiery Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Route 111",
+      "en": "Route 111",
+      "fr": "Route 111",
+      "es": "Route 111",
+      "it": "Route 111"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Regirock Wüstenruine",
+      "en": "Regirock Desert Ruins",
+      "fr": "Regirock Desert Ruins",
+      "es": "Regirock Desert Ruins",
+      "it": "Regirock Desert Ruins"
+    },
+    "type": "static"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Wunderturm",
+      "en": "Mirage Tower",
+      "fr": "Mirage Tower",
+      "es": "Mirage Tower",
+      "it": "Mirage Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Fossil Wunderturm",
+      "en": "Fossil Mirage Tower",
+      "fr": "Fossil Mirage Tower",
+      "es": "Fossil Mirage Tower",
+      "it": "Fossil Mirage Tower"
+    },
+    "type": "static"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Fossil Metarost City",
+      "en": "Fossil Rustboro City",
+      "fr": "Fossil Rustboro City",
+      "es": "Fossil Rustboro City",
+      "it": "Fossil Rustboro City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Route 118",
+      "en": "Route 118",
+      "fr": "Route 118",
+      "es": "Route 118",
+      "it": "Route 118"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Route 119",
+      "en": "Route 119",
+      "fr": "Route 119",
+      "es": "Route 119",
+      "it": "Route 119"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Formeo Klima-Institut",
+      "en": "Castform Weather Institute",
+      "fr": "Castform Weather Institute",
+      "es": "Castform Weather Institute",
+      "it": "Castform Weather Institute"
+    },
+    "type": "static"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Kecleon Route 119",
+      "en": "Kecleon Route 119",
+      "fr": "Kecleon Route 119",
+      "es": "Kecleon Route 119",
+      "it": "Kecleon Route 119"
+    },
+    "type": "static"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Route 120",
+      "en": "Route 120",
+      "fr": "Route 120",
+      "es": "Route 120",
+      "it": "Route 120"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Kecleon Route 120",
+      "en": "Kecleon Route 120",
+      "fr": "Kecleon Route 120",
+      "es": "Kecleon Route 120",
+      "it": "Kecleon Route 120"
+    },
+    "type": "static"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Registeel Grabmal",
+      "en": "Registeel Ancient Tomb",
+      "fr": "Registeel Ancient Tomb",
+      "es": "Registeel Ancient Tomb",
+      "it": "Registeel Ancient Tomb"
+    },
+    "type": "static"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Route 121",
+      "en": "Route 121",
+      "fr": "Route 121",
+      "es": "Route 121",
+      "it": "Route 121"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Safari-Zone",
+      "en": "Safari Zone",
+      "fr": "Safari Zone",
+      "es": "Safari Zone",
+      "it": "Safari Zone"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Route 122",
+      "en": "Route 122",
+      "fr": "Route 122",
+      "es": "Route 122",
+      "it": "Route 122"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Pyroberg",
+      "en": "Mt. Pyre",
+      "fr": "Mt. Pyre",
+      "es": "Mt. Pyre",
+      "it": "Mt. Pyre"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "MAGMAs Versteck",
+      "en": "Magma Hideout",
+      "fr": "Magma Hideout",
+      "es": "Magma Hideout",
+      "it": "Magma Hideout"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 123",
+      "en": "Route 123",
+      "fr": "Route 123",
+      "es": "Route 123",
+      "it": "Route 123"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Seegrasulb City",
+      "en": "Lilycove City",
+      "fr": "Lilycove City",
+      "es": "Lilycove City",
+      "it": "Lilycove City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Lektrobal AQUAs Versteck",
+      "en": "Electrode Aqua Hideout",
+      "fr": "Electrode Aqua Hideout",
+      "es": "Electrode Aqua Hideout",
+      "it": "Electrode Aqua Hideout"
+    },
+    "type": "static"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Route 124",
+      "en": "Route 124",
+      "fr": "Route 124",
+      "es": "Route 124",
+      "it": "Route 124"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Moosbach City",
+      "en": "Mossdeep City",
+      "fr": "Mossdeep City",
+      "es": "Mossdeep City",
+      "it": "Mossdeep City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Unterwasser",
+      "en": "Underwater",
+      "fr": "Underwater",
+      "es": "Underwater",
+      "it": "Underwater"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Route 125",
+      "en": "Route 125",
+      "fr": "Route 125",
+      "es": "Route 125",
+      "it": "Route 125"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Küstenhöhle",
+      "en": "Shoal Cave",
+      "fr": "Shoal Cave",
+      "es": "Shoal Cave",
+      "it": "Shoal Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Route 127",
+      "en": "Route 127",
+      "fr": "Route 127",
+      "es": "Route 127",
+      "it": "Route 127"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Route 128",
+      "en": "Route 128",
+      "fr": "Route 128",
+      "es": "Route 128",
+      "it": "Route 128"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Tiefseehöhle",
+      "en": "Seafloor Cavern",
+      "fr": "Seafloor Cavern",
+      "es": "Seafloor Cavern",
+      "it": "Seafloor Cavern"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Route 126",
+      "en": "Route 126",
+      "fr": "Route 126",
+      "es": "Route 126",
+      "it": "Route 126"
+    },
+    "type": "route"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Xeneroville",
+      "en": "Sootopolis City",
+      "fr": "Sootopolis City",
+      "es": "Sootopolis City",
+      "it": "Sootopolis City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Urzeithöhle",
+      "en": "Cave of Origin",
+      "fr": "Cave of Origin",
+      "es": "Cave of Origin",
+      "it": "Cave of Origin"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Himmelturm",
+      "en": "Sky Pillar",
+      "fr": "Sky Pillar",
+      "es": "Sky Pillar",
+      "it": "Sky Pillar"
+    },
+    "type": "route"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Rayquaza Himmelturm",
+      "en": "Rayquaza Sky Pillar",
+      "fr": "Rayquaza Sky Pillar",
+      "es": "Rayquaza Sky Pillar",
+      "it": "Rayquaza Sky Pillar"
+    },
+    "type": "static"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Route 108",
+      "en": "Route 108",
+      "fr": "Route 108",
+      "es": "Route 108",
+      "it": "Route 108"
+    },
+    "type": "route"
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Schiffswrack",
+      "en": "Abandoned Ship",
+      "fr": "Abandoned Ship",
+      "es": "Abandoned Ship",
+      "it": "Abandoned Ship"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Route 129",
+      "en": "Route 129",
+      "fr": "Route 129",
+      "es": "Route 129",
+      "it": "Route 129"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Route 130",
+      "en": "Route 130",
+      "fr": "Route 130",
+      "es": "Route 130",
+      "it": "Route 130"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Route 131",
+      "en": "Route 131",
+      "fr": "Route 131",
+      "es": "Route 131",
+      "it": "Route 131"
+    },
+    "type": "route"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Floßbrunn",
+      "en": "Pacifidlog Town",
+      "fr": "Pacifidlog Town",
+      "es": "Pacifidlog Town",
+      "it": "Pacifidlog Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 132",
+      "en": "Route 132",
+      "fr": "Route 132",
+      "es": "Route 132",
+      "it": "Route 132"
+    },
+    "type": "route"
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Route 132 Nord",
+      "en": "Route 132 North",
+      "fr": "Route 132 North",
+      "es": "Route 132 North",
+      "it": "Route 132 North"
+    },
+    "type": "route"
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Regidrago Drachenkammer",
+      "en": "Regidrago Draco Chamber",
+      "fr": "Regidrago Draco Chamber",
+      "es": "Regidrago Draco Chamber",
+      "it": "Regidrago Draco Chamber"
+    },
+    "type": "static"
+  },
+  {
+    "id": 95,
+    "names": {
+      "de": "Zwirrfinst Drachenkammer",
+      "en": "Dusknoir Draco Chamber",
+      "fr": "Dusknoir Draco Chamber",
+      "es": "Dusknoir Draco Chamber",
+      "it": "Dusknoir Draco Chamber"
+    },
+    "type": "static"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Route 133",
+      "en": "Route 133",
+      "fr": "Route 133",
+      "es": "Route 133",
+      "it": "Route 133"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Route 134",
+      "en": "Route 134",
+      "fr": "Route 134",
+      "es": "Route 134",
+      "it": "Route 134"
+    },
+    "type": "route"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Prachtpolis City",
+      "en": "Ever Grande City",
+      "fr": "Ever Grande City",
+      "es": "Ever Grande City",
+      "it": "Ever Grande City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Siegesstrasse",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Tanhel Moosbach City",
+      "en": "Beldum Mossdeep City",
+      "fr": "Beldum Mossdeep City",
+      "es": "Beldum Mossdeep City",
+      "it": "Beldum Mossdeep City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Wurzelheim (Johto-Starter)",
+      "en": "Littleroot Town (Johto Starter)",
+      "fr": "Littleroot Town (Johto Starter)",
+      "es": "Littleroot Town (Johto Starter)",
+      "it": "Littleroot Town (Johto Starter)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Wandelhöhle",
+      "en": "Altering Cave",
+      "fr": "Altering Cave",
+      "es": "Altering Cave",
+      "it": "Altering Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Wüstentunnel",
+      "en": "Desert Underpass",
+      "fr": "Desert Underpass",
+      "es": "Desert Underpass",
+      "it": "Desert Underpass"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Höhlenatelier",
+      "en": "Artisan Cave",
+      "fr": "Artisan Cave",
+      "es": "Artisan Cave",
+      "it": "Artisan Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Mogelbaum Kampfzone",
+      "en": "Sudowoodo Battle Frontier",
+      "fr": "Sudowoodo Battle Frontier",
+      "es": "Sudowoodo Battle Frontier",
+      "it": "Sudowoodo Battle Frontier"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Groudon Terrahöhle",
+      "en": "Groudon Terra Cave",
+      "fr": "Groudon Terra Cave",
+      "es": "Groudon Terra Cave",
+      "it": "Groudon Terra Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Kyogre Ozeanhöhle",
+      "en": "Kyogre Marine Cave",
+      "fr": "Kyogre Marine Cave",
+      "es": "Kyogre Marine Cave",
+      "it": "Kyogre Marine Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Latias/Latios (umherstreifend)",
+      "en": "Latias/Latios (Roaming)",
+      "fr": "Latias/Latios (Roaming)",
+      "es": "Latias/Latios (Roaming)",
+      "it": "Latias/Latios (Roaming)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 96,
+    "names": {
+      "de": "Celebi Blütenburgwald",
+      "en": "Celebi Petalburg Woods",
+      "fr": "Celebi Petalburg Woods",
+      "es": "Celebi Petalburg Woods",
+      "it": "Celebi Petalburg Woods"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 97,
+    "names": {
+      "de": "Jirachi Moosbach City",
+      "en": "Jirachi Mossdeep City",
+      "fr": "Jirachi Mossdeep City",
+      "es": "Jirachi Mossdeep City",
+      "it": "Jirachi Mossdeep City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 98,
+    "names": {
+      "de": "Latias/Latios Insel im Süden",
+      "en": "Latias/Latios Southern Island",
+      "fr": "Latias/Latios Southern Island",
+      "es": "Latias/Latios Southern Island",
+      "it": "Latias/Latios Southern Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 99,
+    "names": {
+      "de": "Deoxys Entstehungsinsel",
+      "en": "Deoxys Birth Island",
+      "fr": "Deoxys Birth Island",
+      "es": "Deoxys Birth Island",
+      "it": "Deoxys Birth Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Mew Ferneiland",
+      "en": "Mew Faraway Island",
+      "fr": "Mew Faraway Island",
+      "es": "Mew Faraway Island",
+      "it": "Mew Faraway Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 101,
+    "names": {
+      "de": "Nabelfels",
+      "en": "Navel Rock",
+      "fr": "Navel Rock",
+      "es": "Navel Rock",
+      "it": "Navel Rock"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 102,
+    "names": {
+      "de": "Lugia Nabelfels",
+      "en": "Lugia Navel Rock",
+      "fr": "Lugia Navel Rock",
+      "es": "Lugia Navel Rock",
+      "it": "Lugia Navel Rock"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 103,
+    "names": {
+      "de": "Ho-Oh Nabelfels",
+      "en": "Ho-Oh Navel Rock",
+      "fr": "Ho-Oh Navel Rock",
+      "es": "Ho-Oh Navel Rock",
+      "it": "Ho-Oh Navel Rock"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 104,
+    "names": {
+      "de": "Arceus Nabelfels",
+      "en": "Arceus Navel Rock",
+      "fr": "Arceus Navel Rock",
+      "es": "Arceus Navel Rock",
+      "it": "Arceus Navel Rock"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 105,
+    "names": {
+      "de": "Meteorfälle (Arktos' Raum)",
+      "en": "Meteor Falls (Articuno's Room)",
+      "fr": "Meteor Falls (Articuno's Room)",
+      "es": "Meteor Falls (Articuno's Room)",
+      "it": "Meteor Falls (Articuno's Room)"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 106,
+    "names": {
+      "de": "Arktos Meteorfälle",
+      "en": "Articuno Meteor Falls",
+      "fr": "Articuno Meteor Falls",
+      "es": "Articuno Meteor Falls",
+      "it": "Articuno Meteor Falls"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 107,
+    "names": {
+      "de": "Siegesstrasse (Lavados' Raum)",
+      "en": "Victory Road (Moltres' Room)",
+      "fr": "Victory Road (Moltres' Room)",
+      "es": "Victory Road (Moltres' Room)",
+      "it": "Victory Road (Moltres' Room)"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 108,
+    "names": {
+      "de": "Lavados Siegesstrasse",
+      "en": "Moltres Victory Road",
+      "fr": "Moltres Victory Road",
+      "es": "Moltres Victory Road",
+      "it": "Moltres Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 109,
+    "names": {
+      "de": "Sonnengrotte (Zapdos' Raum)",
+      "en": "Scorched Slab (Zapdos' Room)",
+      "fr": "Scorched Slab (Zapdos' Room)",
+      "es": "Scorched Slab (Zapdos' Room)",
+      "it": "Scorched Slab (Zapdos' Room)"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 110,
+    "names": {
+      "de": "Zapdos Sonnengrotte",
+      "en": "Zapdos Scorched Slab",
+      "fr": "Zapdos Scorched Slab",
+      "es": "Zapdos Scorched Slab",
+      "it": "Zapdos Scorched Slab"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 111,
+    "names": {
+      "de": "Neu Malvenfroh (Raikous Raum)",
+      "en": "New Mauville (Raikou's Room)",
+      "fr": "New Mauville (Raikou's Room)",
+      "es": "New Mauville (Raikou's Room)",
+      "it": "New Mauville (Raikou's Room)"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 112,
+    "names": {
+      "de": "Raikou Neu Malvenfroh",
+      "en": "Raikou New Mauville",
+      "fr": "Raikou New Mauville",
+      "es": "Raikou New Mauville",
+      "it": "Raikou New Mauville"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 113,
+    "names": {
+      "de": "MAGMAs Versteck (Enteis Raum)",
+      "en": "Magma Hideout (Entei's Room)",
+      "fr": "Magma Hideout (Entei's Room)",
+      "es": "Magma Hideout (Entei's Room)",
+      "it": "Magma Hideout (Entei's Room)"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 114,
+    "names": {
+      "de": "Entei MAGMAs Versteck",
+      "en": "Entei Magma Hideout",
+      "fr": "Entei Magma Hideout",
+      "es": "Entei Magma Hideout",
+      "it": "Entei Magma Hideout"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 115,
+    "names": {
+      "de": "Küstenhöhle (Suicunes Raum)",
+      "en": "Shoal Cave (Suicune's Room)",
+      "fr": "Shoal Cave (Suicune's Room)",
+      "es": "Shoal Cave (Suicune's Room)",
+      "it": "Shoal Cave (Suicune's Room)"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 116,
+    "names": {
+      "de": "Suicune Küstenhöhle",
+      "en": "Suicune Shoal Cave",
+      "fr": "Suicune Shoal Cave",
+      "es": "Suicune Shoal Cave",
+      "it": "Suicune Shoal Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 117,
+    "names": {
+      "de": "Wandelhöhle (Mewtus Zone)",
+      "en": "Altering Cave (Mewtwo's Zone)",
+      "fr": "Altering Cave (Mewtwo's Zone)",
+      "es": "Altering Cave (Mewtwo's Zone)",
+      "it": "Altering Cave (Mewtwo's Zone)"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 118,
+    "names": {
+      "de": "Mewtu Wandelhöhle",
+      "en": "Mewtwo Altering Cave",
+      "fr": "Mewtwo Altering Cave",
+      "es": "Mewtwo Altering Cave",
+      "it": "Mewtwo Altering Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 119,
+    "names": {
+      "de": "Kanto-Fossil Metarost City",
+      "en": "Kanto Fossil Rustboro City",
+      "fr": "Kanto Fossil Rustboro City",
+      "es": "Kanto Fossil Rustboro City",
+      "it": "Kanto Fossil Rustboro City"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 120,
+    "names": {
+      "de": "Regigigas Granithöhle",
+      "en": "Regigigas Granite Cave",
+      "fr": "Regigigas Granite Cave",
+      "es": "Regigigas Granite Cave",
+      "it": "Regigigas Granite Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 121,
+    "names": {
+      "de": "Arceus-Ei Meteorfälle (Troys Höhle)",
+      "en": "Arceus Egg Meteor Falls (Steven's Cave)",
+      "fr": "Arceus Egg Meteor Falls (Steven's Cave)",
+      "es": "Arceus Egg Meteor Falls (Steven's Cave)",
+      "it": "Arceus Egg Meteor Falls (Steven's Cave)"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

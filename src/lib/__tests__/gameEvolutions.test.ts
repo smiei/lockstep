@@ -89,5 +89,18 @@ describe("no-trade evolutions", () => {
   it("show up as a switch only in the packs that have them", () => {
     expect(getEvolutionOverrideCategories("modern-emerald-de")).toEqual(["noTrade"]);
     expect(getEvolutionOverrideCategories("modern-emerald")).toEqual([]);
+    // Soullink mode turns the option on for good: no switch, always applied
+    expect(getEvolutionOverrideCategories("modern-emerald-de-soullink")).toEqual([]);
+  });
+
+  it("always apply in Modern Emerald's Soullink mode", () => {
+    const gameId = "modern-emerald-de-soullink";
+    for (const options of [{ gameId, ...allOff }, { gameId, ...allOff, noTrade: true }]) {
+      expect(getEvolutionById(65, options)?.method).toEqual({ kind: "level", level: 37 }); // Alakazam
+      expect(getEvolutionById(94, options)?.method).toEqual({ kind: "level", level: 37 }); // Gengar
+      expect(getEvolutionById(208, options)?.method).toEqual({ kind: "levelHeld", item: "metal-coat" }); // Steelix
+      expect(getEvolutionById(474, options)?.method).toEqual({ kind: "levelHeld", item: "up-grade" }); // Porygon-Z: Modern Emerald uses the Up-Grade again
+      expect(getEvolutionById(368, options)?.method).toEqual({ kind: "levelHeld", item: "deep-sea-scale" }); // Gorebyss
+    }
   });
 });

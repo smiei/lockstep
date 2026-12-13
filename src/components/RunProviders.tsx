@@ -145,7 +145,6 @@ export async function RunProviders({
             moveTypeHistory={getMoveTypeHistory()}
             effectiveness={effectiveness ?? getEffectivenessForGame(game)}
             generation={getDataGenerationForGame(game)}
-            dexLimit={game.dexLimit}
             lang={lang}
             clauseLocks={await clauseLockInfo(run, game, lang)}
             soloRun={run.players.length < 2}

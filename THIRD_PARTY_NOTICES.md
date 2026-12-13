@@ -120,6 +120,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ### ROM hack source code (Modern Emerald, German translation)
 
 - **What:** the German Modern Emerald packs (`data/games/modern-emerald-de`, `data/games/modern-emerald-hard-de`) are the Modern Emerald packs with the German texts of a fan translation, read from its source code at commit `a583073`: place names (map sections), trainer names, level-cap names and badges, and its "Ohne Tausch" option (trade evolutions on level-up). Only facts were taken; no code is part of this project.
+- **Soullink mode:** the pack `data/games/modern-emerald-de-soullink` with `data/shared/modern-emerald-classic-species.json` follows the translation's Soullink game mode (build of 2026-12-13, on top of commit `a583073`): the game's Classic types and stats (no Fairy type), its Gen III type chart with Fairy moves dealing Normal damage, the Pokémon its "up to Gen 5" option keeps, the no-trade evolutions and the random TMs. Only facts were taken.
 - **Source:** [github.com/smiei/modern-emerald-german](https://github.com/smiei/modern-emerald-german), a translation of Modern Emerald by this project's maintainer.
 - **License:** none stated, as for the hack itself.
 

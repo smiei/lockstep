@@ -1,0 +1,22 @@
+{
+  "id": "modern-emerald-de-soullink",
+  "sort": 38,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 9,
+  "dexLimit": 982,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "trainerSet": "emerald",
+  "speciesData": "modern-emerald-classic",
+  "names": {
+    "de": "Modern Emerald (Deutsch, Soullink-Modus)",
+    "en": "Modern Emerald (German, Soullink mode)",
+    "fr": "Modern Emerald (allemand, mode Soullink)",
+    "es": "Modern Emerald (alemán, modo Soullink)",
+    "it": "Modern Emerald (tedesco, modalità Soullink)"
+  },
+  "source": "game data: Modern Emerald 3.6 German translation, game mode Soullink (Classic Pokémon types and stats without Fairy, the Gen III type chart with Fairy moves as Normal, Pokémon up to Gen 5, no-trade evolutions, random TMs; Normal difficulty) from smiei/modern-emerald-german; routes, level caps, movesets and evolutions as the Modern Emerald (German) pack",
+  "textLanguage": "de"
+}

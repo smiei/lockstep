@@ -1,0 +1,403 @@
+[
+  {
+    "from": 440,
+    "to": 113,
+    "comment": "Happiny -> Chansey",
+    "method": {
+      "kind": "levelHeld",
+      "item": "lucky-egg",
+      "time": "day"
+    },
+    "category": "game"
+  },
+  {
+    "from": 458,
+    "to": 226,
+    "comment": "Mantyke -> Mantine",
+    "method": {
+      "kind": "levelMove",
+      "move": "water-pulse"
+    },
+    "category": "game"
+  },
+  {
+    "from": 406,
+    "to": 315,
+    "comment": "Budew -> Roselia",
+    "method": {
+      "kind": "happiness"
+    },
+    "category": "game"
+  },
+  {
+    "from": 315,
+    "to": 407,
+    "comment": "Roselia -> Roserade",
+    "method": {
+      "kind": "beauty"
+    },
+    "category": "game"
+  },
+  {
+    "from": 190,
+    "to": 424,
+    "comment": "Aipom -> Ambipom",
+    "method": {
+      "kind": "levelMove",
+      "move": "tickle"
+    },
+    "category": "game"
+  },
+  {
+    "from": 200,
+    "to": 429,
+    "comment": "Misdreavus -> Mismagius",
+    "method": {
+      "kind": "levelHeld",
+      "item": "spell-tag",
+      "time": "night"
+    },
+    "category": "game"
+  },
+  {
+    "from": 198,
+    "to": 430,
+    "comment": "Murkrow -> Honchkrow",
+    "method": {
+      "kind": "level",
+      "level": 30
+    },
+    "category": "game"
+  },
+  {
+    "from": 215,
+    "to": 461,
+    "comment": "Sneasel -> Weavile",
+    "method": {
+      "kind": "level",
+      "level": 35
+    },
+    "category": "game"
+  },
+  {
+    "from": 82,
+    "to": 462,
+    "comment": "Magneton -> Magnezone",
+    "method": {
+      "kind": "levelHeld",
+      "item": "thunder-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 112,
+    "to": 464,
+    "comment": "Rhydon -> Rhyperior",
+    "method": {
+      "kind": "trade",
+      "item": "hard-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 125,
+    "to": 466,
+    "comment": "Electabuzz -> Electivire",
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 126,
+    "to": 467,
+    "comment": "Magmar -> Magmortar",
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 176,
+    "to": 468,
+    "comment": "Togetic -> Togekiss",
+    "method": {
+      "kind": "levelHeld",
+      "item": "heart-scale",
+      "time": "day"
+    },
+    "category": "game"
+  },
+  {
+    "from": 133,
+    "to": 470,
+    "comment": "Eevee -> Leafeon",
+    "method": {
+      "kind": "levelHeld",
+      "item": "leaf-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 133,
+    "to": 471,
+    "comment": "Eevee -> Glaceon",
+    "method": {
+      "kind": "levelHeld",
+      "item": "water-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 207,
+    "to": 472,
+    "comment": "Gligar -> Gliscor",
+    "method": {
+      "kind": "level",
+      "level": 36
+    },
+    "category": "game"
+  },
+  {
+    "from": 233,
+    "to": 474,
+    "comment": "Porygon2 -> Porygon-Z",
+    "method": {
+      "kind": "trade",
+      "item": "up-grade"
+    },
+    "category": "game"
+  },
+  {
+    "from": 281,
+    "to": 475,
+    "comment": "Kirlia -> Gallade",
+    "method": {
+      "kind": "level",
+      "level": 30
+    },
+    "category": "game"
+  },
+  {
+    "from": 299,
+    "to": 476,
+    "comment": "Nosepass -> Probopass",
+    "method": {
+      "kind": "levelHeld",
+      "item": "thunder-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 356,
+    "to": 477,
+    "comment": "Dusclops -> Dusknoir",
+    "method": {
+      "kind": "trade",
+      "item": "spell-tag"
+    },
+    "category": "game"
+  },
+  {
+    "from": 361,
+    "to": 478,
+    "comment": "Snorunt -> Froslass",
+    "method": {
+      "kind": "level",
+      "level": 42
+    },
+    "category": "game"
+  },
+  {
+    "from": 133,
+    "to": 700,
+    "comment": "Eevee -> Sylveon",
+    "method": {
+      "kind": "levelHeld",
+      "item": "heart-scale"
+    },
+    "category": "game"
+  },
+  {
+    "from": 57,
+    "to": 979,
+    "comment": "Primeape -> Annihilape",
+    "method": {
+      "kind": "level",
+      "level": 44
+    },
+    "category": "game"
+  },
+  {
+    "from": 203,
+    "to": 981,
+    "comment": "Girafarig -> Farigiraf",
+    "method": {
+      "kind": "levelMove",
+      "move": "signal-beam"
+    },
+    "category": "game"
+  },
+  {
+    "from": 206,
+    "to": 982,
+    "comment": "Dunsparce -> Dudunsparce",
+    "method": {
+      "kind": "levelMove",
+      "move": "drill-peck"
+    },
+    "category": "game"
+  },
+  {
+    "from": 64,
+    "to": 65,
+    "comment": "Kadabra -> Alakazam (Ohne Tausch)",
+    "method": {
+      "kind": "level",
+      "level": 37
+    },
+    "category": "game"
+  },
+  {
+    "from": 67,
+    "to": 68,
+    "comment": "Machoke -> Machamp (Ohne Tausch)",
+    "method": {
+      "kind": "level",
+      "level": 37
+    },
+    "category": "game"
+  },
+  {
+    "from": 75,
+    "to": 76,
+    "comment": "Graveler -> Golem (Ohne Tausch)",
+    "method": {
+      "kind": "level",
+      "level": 37
+    },
+    "category": "game"
+  },
+  {
+    "from": 93,
+    "to": 94,
+    "comment": "Haunter -> Gengar (Ohne Tausch)",
+    "method": {
+      "kind": "level",
+      "level": 37
+    },
+    "category": "game"
+  },
+  {
+    "from": 61,
+    "to": 186,
+    "comment": "Poliwhirl -> Politoed (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "kings-rock"
+    },
+    "category": "game"
+  },
+  {
+    "from": 79,
+    "to": 199,
+    "comment": "Slowpoke -> Slowking (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "kings-rock"
+    },
+    "category": "game"
+  },
+  {
+    "from": 95,
+    "to": 208,
+    "comment": "Onix -> Steelix (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "metal-coat"
+    },
+    "category": "game"
+  },
+  {
+    "from": 112,
+    "to": 464,
+    "comment": "Rhydon -> Rhyperior (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "hard-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 117,
+    "to": 230,
+    "comment": "Seadra -> Kingdra (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "dragon-scale"
+    },
+    "category": "game"
+  },
+  {
+    "from": 123,
+    "to": 212,
+    "comment": "Scyther -> Scizor (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "metal-coat"
+    },
+    "category": "game"
+  },
+  {
+    "from": 137,
+    "to": 233,
+    "comment": "Porygon -> Porygon2 (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "up-grade"
+    },
+    "category": "game"
+  },
+  {
+    "from": 233,
+    "to": 474,
+    "comment": "Porygon2 -> Porygon-Z (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "up-grade"
+    },
+    "category": "game"
+  },
+  {
+    "from": 356,
+    "to": 477,
+    "comment": "Dusclops -> Dusknoir (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "spell-tag"
+    },
+    "category": "game"
+  },
+  {
+    "from": 366,
+    "to": 367,
+    "comment": "Clamperl -> Huntail (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "deep-sea-tooth"
+    },
+    "category": "game"
+  },
+  {
+    "from": 366,
+    "to": 368,
+    "comment": "Clamperl -> Gorebyss (Ohne Tausch)",
+    "method": {
+      "kind": "levelHeld",
+      "item": "deep-sea-scale"
+    },
+    "category": "game"
+  }
+]
