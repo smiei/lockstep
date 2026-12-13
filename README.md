@@ -280,7 +280,7 @@ Every game lists the wild Pokémon per route. Trainers: every trainer on the rou
 
 ## Version history
 
-Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks. The latest: **6.4** brings battle sets with an export to the Showdown damage calc, auto-tracking for Generation 5, and the Primary Type Rule.
+Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and every version stays available under its own tag for rollbacks. The latest: **6.5** brings a stricter team score, judged against the game's own Pokémon with both their types, and Modern Emerald (German) in its Soullink mode.
 
 <details>
 <summary>Every version</summary>
@@ -309,6 +309,7 @@ Docker tags follow `MAJOR.MINOR`: `latest` is always the newest release, and eve
 | `6.2` | Auto-tracking: catches, evolutions, nicknames, the team and badges are entered from the game running in RetroArch, or with a Lua script in mGBA, BizHawk or DeSmuME, for every Generation 3 and 4 game in any Western language; per run you choose what is entered, only suggested or left alone. A stream overlay for OBS (team, graveyard, badges, counters, for one to three players). The Lockstep website with a guide in English, German, French, Spanish and Italian. Security hardening after an audit. A demo with FireRed, Radical Red and Infinite Fusion for the public instance. Backup format v9. |
 | `6.3` | The Professor Oak Challenge as a run option: before each badge, catch and evolve every Pokémon the game lets you get by then, with Mewlax's lists for every official game and for Emerald Kaizo, Inclement Emerald and Radical Red; ticks per player, synced live, catches from the run count by themselves. Inclement Emerald's opponent levels corrected; missing opponent teams, statics and gifts added for many ROM hacks. A Games page on the website shows what Lockstep supports per game. Backup format v10. |
 | `6.4` | Battle sets for every Pokémon (moves, nature, ability, item, IVs and EVs), read from the game or typed in on the Team tab, and an export of each player's team to the Showdown damage calc in the game's generation. Auto-tracking for Generation 5 (Black, White, Black 2, White 2 and their hacks), including the fight going on. The Primary Type Rule, a team score on the Overview, and the game packs Modern Emerald (Normal and Hard, also in German, with its trade-evolution option) and Heart & Soul. Backup format v11. |
+| `6.5` | The Overview's team score judges offence against the game's own Pokémon with both their types and wants two answers per opponent, reading the battle sets' moves first; each score card names its player, and the weakness tables sit under the scores. New game pack: Modern Emerald (German) in its Soullink mode (Classic types and stats without Fairy, the Gen III type chart, Pokémon up to Gen 5, no-trade evolutions). The Pokémon card's evolution tree leaves out stages a game does not have. |
 
 </details>
 
