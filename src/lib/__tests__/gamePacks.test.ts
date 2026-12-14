@@ -285,7 +285,9 @@ describe("ROM-hack extras (move-overrides.json, speciesData)", () => {
       it(`${id}: its own type chart covers every type with real multipliers`, () => {
         const chart = read(typeChart) as Record<string, Record<string, number>>;
         // A modern chart (with Fairy) or a Gen II-V one (Modern Emerald's Soullink mode), never half of each.
-        const types = Object.keys(read(path.join(root, "data", "Fee" in chart ? "effectiveness-gen6.json" : "effectiveness.json")));
+        // A hack's own type (Pokémon Odyssey's Aether) comes on top of either.
+        const base = Object.keys(read(path.join(root, "data", "Fee" in chart ? "effectiveness-gen6.json" : "effectiveness.json")));
+        const types = [...base, ...["Aether"].filter((type) => type in chart)];
         expect(Object.keys(chart).sort()).toEqual([...types].sort());
         for (const [defender, row] of Object.entries(chart)) {
           for (const [attacker, value] of Object.entries(row)) {

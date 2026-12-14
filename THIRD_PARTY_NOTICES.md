@@ -136,6 +136,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** the hack's public Google Sheets, linked from the hack's community pages.
 - **License:** none stated. The hack and its documentation belong to its authors; they do not endorse this project.
 
+### Pokémon Odyssey documentation (PacoScarso)
+
+- **What:** the Pokémon Odyssey packs (`data/games/pokemon-odyssey`, `data/games/pokemon-odyssey-hard`, `data/shared/pokemon-odyssey-species.json` and the hack's own Pokémon in `data/fakemon.json`) were read from the game data of version 4.1.1. The hack's public spreadsheets ("Wild Encounters and Items", "Level Caps, Bosses, Naval Map, Sidequests" and "Pokémon Stats, Learnsets, Etrian Variants") give the order and names of the places, the levels of the sea encounters, the odds of the Super Rod, the full names of the hack's own moves (the game shortens them) and which bosses close each stratum; they were also used to check the values read from the game. Only facts are taken, no text; the move descriptions are the game's own.
+- **Source:** the spreadsheets linked from the hack's official thread on Eevee Expo ([eeveeexpo.com/odyssey](https://eeveeexpo.com/odyssey/)) and from [pokeodyssey.net](https://pokeodyssey.net/).
+- **License:** none stated. The hack and its documentation belong to PacoScarso and its contributors; they do not endorse this project.
+
 ### ROM hack documentation and walkthroughs (gift and legendary encounters)
 
 - **What:** which gifts, eggs and one-time encounters a hack pack lists as `type: "static"` places (`data/games/<pack>/routes.json`), where they are and whether they come after the hack's story, checked against the game data. Only facts are taken, no text:

@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Karin",
+      "en": "Karin",
+      "fr": "Karin",
+      "es": "Karin",
+      "it": "Karin"
+    },
+    "location": {
+      "de": "First Stratum",
+      "en": "First Stratum",
+      "fr": "First Stratum",
+      "es": "First Stratum",
+      "it": "First Stratum"
+    },
+    "badge": null,
+    "max_level": 18,
+    "kind": "gym"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Brody",
+      "en": "Brody",
+      "fr": "Brody",
+      "es": "Brody",
+      "it": "Brody"
+    },
+    "location": {
+      "de": "Thieves Lair",
+      "en": "Thieves Lair",
+      "fr": "Thieves Lair",
+      "es": "Thieves Lair",
+      "it": "Thieves Lair"
+    },
+    "badge": null,
+    "max_level": 28,
+    "kind": "other"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Rockey",
+      "en": "Rockey",
+      "fr": "Rockey",
+      "es": "Rockey",
+      "it": "Rockey"
+    },
+    "location": {
+      "de": "Desert of Golgonda",
+      "en": "Desert of Golgonda",
+      "fr": "Desert of Golgonda",
+      "es": "Desert of Golgonda",
+      "it": "Desert of Golgonda"
+    },
+    "badge": null,
+    "max_level": 30,
+    "kind": "gym"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Manu",
+      "en": "Manu",
+      "fr": "Manu",
+      "es": "Manu",
+      "it": "Manu"
+    },
+    "location": {
+      "de": "Third Stratum",
+      "en": "Third Stratum",
+      "fr": "Third Stratum",
+      "es": "Third Stratum",
+      "it": "Third Stratum"
+    },
+    "badge": null,
+    "max_level": 40,
+    "kind": "gym"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Ethan",
+      "en": "Ethan",
+      "fr": "Ethan",
+      "es": "Ethan",
+      "it": "Ethan"
+    },
+    "location": {
+      "de": "Third Stratum",
+      "en": "Third Stratum",
+      "fr": "Third Stratum",
+      "es": "Third Stratum",
+      "it": "Third Stratum"
+    },
+    "badge": null,
+    "max_level": 40,
+    "kind": "other"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Kozuki",
+      "en": "Kozuki",
+      "fr": "Kozuki",
+      "es": "Kozuki",
+      "it": "Kozuki"
+    },
+    "location": {
+      "de": "Third Stratum",
+      "en": "Third Stratum",
+      "fr": "Third Stratum",
+      "es": "Third Stratum",
+      "it": "Third Stratum"
+    },
+    "badge": null,
+    "max_level": 40,
+    "kind": "other"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Olympia",
+      "en": "Olympia",
+      "fr": "Olympia",
+      "es": "Olympia",
+      "it": "Olympia"
+    },
+    "location": {
+      "de": "Etria",
+      "en": "Etria",
+      "fr": "Etria",
+      "es": "Etria",
+      "it": "Etria"
+    },
+    "badge": null,
+    "max_level": 40,
+    "kind": "other"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Cassian",
+      "en": "Cassian",
+      "fr": "Cassian",
+      "es": "Cassian",
+      "it": "Cassian"
+    },
+    "location": {
+      "de": "Fourth Stratum",
+      "en": "Fourth Stratum",
+      "fr": "Fourth Stratum",
+      "es": "Fourth Stratum",
+      "it": "Fourth Stratum"
+    },
+    "badge": null,
+    "max_level": 50,
+    "kind": "gym"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Aimée",
+      "en": "Aimée",
+      "fr": "Aimée",
+      "es": "Aimée",
+      "it": "Aimée"
+    },
+    "location": {
+      "de": "Underground City",
+      "en": "Underground City",
+      "fr": "Underground City",
+      "es": "Underground City",
+      "it": "Underground City"
+    },
+    "badge": null,
+    "max_level": 50,
+    "kind": "other"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Abyssal Aberration",
+      "en": "Abyssal Aberration",
+      "fr": "Abyssal Aberration",
+      "es": "Abyssal Aberration",
+      "it": "Abyssal Aberration"
+    },
+    "location": {
+      "de": "Deep Shrine",
+      "en": "Deep Shrine",
+      "fr": "Deep Shrine",
+      "es": "Deep Shrine",
+      "it": "Deep Shrine"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "other"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Olympia",
+      "en": "Olympia",
+      "fr": "Olympia",
+      "es": "Olympia",
+      "it": "Olympia"
+    },
+    "location": {
+      "de": "Underground City",
+      "en": "Underground City",
+      "fr": "Underground City",
+      "es": "Underground City",
+      "it": "Underground City"
+    },
+    "badge": null,
+    "max_level": 60,
+    "kind": "other"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Ethan",
+      "en": "Ethan",
+      "fr": "Ethan",
+      "es": "Ethan",
+      "it": "Ethan"
+    },
+    "location": {
+      "de": "Underground City",
+      "en": "Underground City",
+      "fr": "Underground City",
+      "es": "Underground City",
+      "it": "Underground City"
+    },
+    "badge": null,
+    "max_level": 60,
+    "kind": "other"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Mathilda",
+      "en": "Mathilda",
+      "fr": "Mathilda",
+      "es": "Mathilda",
+      "it": "Mathilda"
+    },
+    "location": {
+      "de": "Fifth Stratum",
+      "en": "Fifth Stratum",
+      "fr": "Fifth Stratum",
+      "es": "Fifth Stratum",
+      "it": "Fifth Stratum"
+    },
+    "badge": null,
+    "max_level": 60,
+    "kind": "gym"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Lixin",
+      "en": "Lixin",
+      "fr": "Lixin",
+      "es": "Lixin",
+      "it": "Lixin"
+    },
+    "location": {
+      "de": "Abyssal Fortress",
+      "en": "Abyssal Fortress",
+      "fr": "Abyssal Fortress",
+      "es": "Abyssal Fortress",
+      "it": "Abyssal Fortress"
+    },
+    "badge": null,
+    "max_level": 65,
+    "kind": "other"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Kitt",
+      "en": "Kitt",
+      "fr": "Kitt",
+      "es": "Kitt",
+      "it": "Kitt"
+    },
+    "location": {
+      "de": "Sixth Stratum",
+      "en": "Sixth Stratum",
+      "fr": "Sixth Stratum",
+      "es": "Sixth Stratum",
+      "it": "Sixth Stratum"
+    },
+    "badge": null,
+    "max_level": 65,
+    "kind": "gym"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Gutrune",
+      "en": "Gutrune",
+      "fr": "Gutrune",
+      "es": "Gutrune",
+      "it": "Gutrune"
+    },
+    "location": {
+      "de": "Seventh Stratum",
+      "en": "Seventh Stratum",
+      "fr": "Seventh Stratum",
+      "es": "Seventh Stratum",
+      "it": "Seventh Stratum"
+    },
+    "badge": null,
+    "max_level": 70,
+    "kind": "gym"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Kitt",
+      "en": "Kitt",
+      "fr": "Kitt",
+      "es": "Kitt",
+      "it": "Kitt"
+    },
+    "location": {
+      "de": "Abyssal Palace",
+      "en": "Abyssal Palace",
+      "fr": "Abyssal Palace",
+      "es": "Abyssal Palace",
+      "it": "Abyssal Palace"
+    },
+    "badge": null,
+    "max_level": 75,
+    "kind": "league"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Frey",
+      "en": "Frey",
+      "fr": "Frey",
+      "es": "Frey",
+      "it": "Frey"
+    },
+    "location": {
+      "de": "Abyssal Palace",
+      "en": "Abyssal Palace",
+      "fr": "Abyssal Palace",
+      "es": "Abyssal Palace",
+      "it": "Abyssal Palace"
+    },
+    "badge": null,
+    "max_level": 75,
+    "kind": "league"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Visil",
+      "en": "Visil",
+      "fr": "Visil",
+      "es": "Visil",
+      "it": "Visil"
+    },
+    "location": {
+      "de": "Abyssal Palace",
+      "en": "Abyssal Palace",
+      "fr": "Abyssal Palace",
+      "es": "Abyssal Palace",
+      "it": "Abyssal Palace"
+    },
+    "badge": null,
+    "max_level": 75,
+    "kind": "league"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Aimée",
+      "en": "Aimée",
+      "fr": "Aimée",
+      "es": "Aimée",
+      "it": "Aimée"
+    },
+    "location": {
+      "de": "Abyssal Shard",
+      "en": "Abyssal Shard",
+      "fr": "Abyssal Shard",
+      "es": "Abyssal Shard",
+      "it": "Abyssal Shard"
+    },
+    "badge": null,
+    "max_level": 75,
+    "kind": "league"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "id": "pokemon-odyssey-hard",
+  "sort": 39,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 9,
+  "dexLimit": 1025,
+  "species": true,
+  "spriteSet": "emerald",
+  "versionGroup": "modern",
+  "trainerSet": "pokemon-odyssey",
+  "speciesData": "pokemon-odyssey",
+  "fakemonPack": "pokemon-odyssey",
+  "forms": [
+    10166
+  ],
+  "names": {
+    "de": "Pokémon Odyssey (Hard Mode)",
+    "en": "Pokémon Odyssey (Hard Mode)",
+    "fr": "Pokémon Odyssey (Hard Mode)",
+    "es": "Pokémon Odyssey (Hard Mode)",
+    "it": "Pokémon Odyssey (Hard Mode)"
+  },
+  "source": "game data: Pokémon Odyssey v4.1.1 (places, encounters, trainers, species, moves, learnsets, evolutions, type chart)",
+  "sourceVersion": "game-data"
+}

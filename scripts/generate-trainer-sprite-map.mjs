@@ -94,6 +94,12 @@ const SKIP_ON_PURPOSE = {
   "unbound/shadow-admin-marlon": "Unbound's own Marlon - Showdown's is the Black 2 / White 2 gym leader",
   "unbound/shadow-admin-marlon-grunt": "Unbound's own Marlon - Showdown's is the Black 2 / White 2 gym leader",
 };
+// Whole sets of a hack's own characters: no Showdown sprite is theirs, and a name
+// match would show somebody else (Pokémon Odyssey's Ethan and Olympia are not the
+// HeartGold/SoulSilver hero or the Kalos gym leader).
+const SKIP_SETS = {
+  "pokemon-odyssey": "Pokémon Odyssey's own character - no Showdown sprite",
+};
 
 // ROM hacks dress their bosses up: "Cynthia (Team B)", "Brock Rematch",
 // "Aqua Leader Archie", "Tabitha & Courtney". These titles are stripped from
@@ -160,8 +166,8 @@ async function main() {
   const worker = async () => {
     while (queue.length > 0) {
       const [key, t] = queue.shift();
-      if (SKIP_ON_PURPOSE[key]) {
-        unmapped[key] = SKIP_ON_PURPOSE[key];
+      if (SKIP_ON_PURPOSE[key] || SKIP_SETS[t.set]) {
+        unmapped[key] = SKIP_ON_PURPOSE[key] ?? SKIP_SETS[t.set];
         continue;
       }
       const candidates = [

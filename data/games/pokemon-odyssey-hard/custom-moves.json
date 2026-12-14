@@ -1,0 +1,1458 @@
+{
+  "5-ring-sword": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "5-Ring Sword"
+    },
+    "flavor": {
+      "en": "The user imbues its swords with etheric energy. Multi-hit attack."
+    }
+  },
+  "abyss-blaze": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Abyss Blaze"
+    },
+    "flavor": {
+      "en": "The foe is hit by an explosion of miasma that may burn the target."
+    }
+  },
+  "abyss-miasma": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Abyss Miasma"
+    },
+    "flavor": {
+      "en": "A wave of miasma hits the opponent. May also lower the target Sp. Def."
+    }
+  },
+  "abyss-wrath": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": null,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Abyss Wrath"
+    },
+    "flavor": {
+      "en": "A retaliation move that counters any hit with double the damage."
+    }
+  },
+  "ad-nihilo": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Ad Nihilo"
+    },
+    "flavor": {
+      "en": "An etheric wind that resets stat changes to zero."
+    }
+  },
+  "akashic-nova": {
+    "type": "dragon",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 90,
+    "pp": 10,
+    "names": {
+      "en": "Akashic Nova"
+    },
+    "flavor": {
+      "en": "The user unleashes Fafnir's power. Hits both enemies but causes recoil."
+    }
+  },
+  "arcane-blast": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 110,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Arcane Blast"
+    },
+    "flavor": {
+      "en": "The foe is hit by a blast of arcane energy that also hurts the user."
+    }
+  },
+  "astral-gleam": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Astral Gleam"
+    },
+    "flavor": {
+      "en": "The user emits etheric energy that hits both opponents."
+    }
+  },
+  "atrophic-eye": {
+    "type": "psychic",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Atrophic Eye"
+    },
+    "flavor": {
+      "en": "A mystic eye that lowers Def and Sp. Def of the opponents."
+    }
+  },
+  "azure-flood": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Azure Flood"
+    },
+    "flavor": {
+      "en": "Aether-charged ice particles that may inflict frostbite."
+    }
+  },
+  "baffling-step": {
+    "type": "normal",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Baffling Step"
+    },
+    "flavor": {
+      "en": "The foe is stomped on its head. It may also confuse the target."
+    }
+  },
+  "bright-song": {
+    "type": "electric",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Bright Song"
+    },
+    "flavor": {
+      "en": "A song that sharply raises the team's Accuracy and the partner's Speed."
+    }
+  },
+  "call-allies": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Call: Allies"
+    },
+    "flavor": {
+      "en": "Summons the allies for an all-out hit. The more allies, the more damage."
+    }
+  },
+  "call-lion": {
+    "type": "fire",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Call: Lion"
+    },
+    "flavor": {
+      "en": "Summons a Pyroar's spirit that may burn the opponent."
+    }
+  },
+  "call-owl": {
+    "type": "flying",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Call: Owl"
+    },
+    "flavor": {
+      "en": "Summons a Noctowl's spirit that may put the enemy to sleep."
+    }
+  },
+  "call-snake": {
+    "type": "poison",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Call: Snake"
+    },
+    "flavor": {
+      "en": "Summons an Ekans's spirit that may badly poison the opponent."
+    }
+  },
+  "cell-shield": {
+    "type": "water",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "names": {
+      "en": "Cell Shield"
+    },
+    "flavor": {
+      "en": "The user hardens its body to boost its Atk, Def and Sp.Def by 1 stage."
+    }
+  },
+  "chain-killer": {
+    "type": "flying",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Chain Killer"
+    },
+    "flavor": {
+      "en": "An attack that does double damage to a target affected by a status problem."
+    }
+  },
+  "chain-weather": {
+    "type": "normal",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Chain Weather"
+    },
+    "flavor": {
+      "en": "A violent slash that changes its type according to the weather."
+    }
+  },
+  "chime-boost": {
+    "type": "aether",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Chime Boost"
+    },
+    "flavor": {
+      "en": "A soothing bell that sharply raises user and partner's Speed stat."
+    }
+  },
+  "corkscrew": {
+    "type": "fighting",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Corkscrew"
+    },
+    "flavor": {
+      "en": "A melee bash attack that may paralyze the foe."
+    }
+  },
+  "cosmic-slash": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Cosmic Slash"
+    },
+    "flavor": {
+      "en": "An attack performed by edges or claws imbued with etheric energy."
+    }
+  },
+  "crazed-shout": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Crazed Shout"
+    },
+    "flavor": {
+      "en": "The user emits a very loud cry that may confuse the foes."
+    }
+  },
+  "darkness-fist": {
+    "type": "dark",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Darkness Fist"
+    },
+    "flavor": {
+      "en": "A cursed punch that hits both opponents and damages the user."
+    }
+  },
+  "demon-rage": {
+    "type": "ghost",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Demon Rage"
+    },
+    "flavor": {
+      "en": "No description available."
+    }
+  },
+  "demonic-rush": {
+    "type": "ghost",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 90,
+    "pp": 10,
+    "names": {
+      "en": "Demonic Rush"
+    },
+    "flavor": {
+      "en": "Slashes imbued with miasma that may paralyze the target."
+    }
+  },
+  "divine-storm": {
+    "type": "electric",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Divine Storm"
+    },
+    "flavor": {
+      "en": "The opponents are hit by a violent storm that breaks the sky. May paralyze the foes."
+    }
+  },
+  "double-hammer": {
+    "type": "steel",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Double Hammer"
+    },
+    "flavor": {
+      "en": "A sequence of 2 earth-shattering punches is thrown at the enemy."
+    }
+  },
+  "electroshock": {
+    "type": "electric",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Electroshock"
+    },
+    "flavor": {
+      "en": "A flare of electricity that may burn the opponent."
+    }
+  },
+  "energy-edge": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Energy Edge"
+    },
+    "flavor": {
+      "en": "A reckless, etheric tackle that may lower the opponent's Def stat."
+    }
+  },
+  "etheric-boon": {
+    "type": "aether",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "names": {
+      "en": "Etheric Boon"
+    },
+    "flavor": {
+      "en": "The user charges up with etheric energy. Raises its Atk and Sp. Atk stat."
+    }
+  },
+  "fiery-bulwark": {
+    "type": "fire",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Fiery Bulwark"
+    },
+    "flavor": {
+      "en": "A flame charge that raises the user's Def and Sp.Def by 1 stage."
+    }
+  },
+  "flare-mask": {
+    "type": "fire",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Flare Mask"
+    },
+    "flavor": {
+      "en": "The user wears a mask that boosts its Atk and Sp. Atk by 1 stage."
+    }
+  },
+  "freeze-mask": {
+    "type": "ice",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Freeze Mask"
+    },
+    "flavor": {
+      "en": "The user wears a mask that boosts its Def and Sp. Def by 1 stage."
+    }
+  },
+  "freeze-ripple": {
+    "type": "ice",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 95,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Freeze Ripple"
+    },
+    "flavor": {
+      "en": "The foes are hit by a freezing howl that may inflict frostbite."
+    }
+  },
+  "frost-curse": {
+    "type": "ice",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 85,
+    "pp": 15,
+    "names": {
+      "en": "Frost Curse"
+    },
+    "flavor": {
+      "en": "The user curses the opponent in order to inflict frostbite."
+    }
+  },
+  "fukubari": {
+    "type": "poison",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Fukubari"
+    },
+    "flavor": {
+      "en": "A piercing attack made with ninja tools that may put the opponent to sleep."
+    }
+  },
+  "harvest-party": {
+    "type": "ground",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Harvest Party"
+    },
+    "flavor": {
+      "en": "An attack that does double damage to a target affected by a status problem."
+    }
+  },
+  "heal": {
+    "type": "normal",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "names": {
+      "en": "Heal"
+    },
+    "flavor": {
+      "en": "The user restores 50% of its target's Max health."
+    }
+  },
+  "icy-aria": {
+    "type": "ice",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Icy Aria"
+    },
+    "flavor": {
+      "en": "A strong hailstorm hits the opponents. It may inflict frostbite."
+    }
+  },
+  "iron-drill": {
+    "type": "steel",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Iron Drill"
+    },
+    "flavor": {
+      "en": "The user spins into the target at high speed. This move always goes first."
+    }
+  },
+  "izuna": {
+    "type": "poison",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Izuna"
+    },
+    "flavor": {
+      "en": "A ninja-style slash attack that may paralyze the opponent."
+    }
+  },
+  "kumogakure": {
+    "type": "dark",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 10,
+    "names": {
+      "en": "Kumogakure"
+    },
+    "flavor": {
+      "en": "A ninja art that halves the user's HP to sharply increase its Evasion."
+    }
+  },
+  "ladybug-rush": {
+    "type": "bug",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Ladybug Rush"
+    },
+    "flavor": {
+      "en": "A reckless rush that may lower the opponent's Defense stat."
+    }
+  },
+  "leading-blow": {
+    "type": "fighting",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Leading Blow"
+    },
+    "flavor": {
+      "en": "An attack that hits another time if the target is BRN, PAR, PSN or SLP."
+    }
+  },
+  "life-ballad": {
+    "type": "psychic",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Life Ballad"
+    },
+    "flavor": {
+      "en": "A song that raises the team's Speed and heals their status condition."
+    }
+  },
+  "life-control": {
+    "type": "aether",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 5,
+    "names": {
+      "en": "Life Control"
+    },
+    "flavor": {
+      "en": "Restores half of the user's maximum HP and raises the user's Speed."
+    }
+  },
+  "light-shot": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "names": {
+      "en": "Light Shot"
+    },
+    "flavor": {
+      "en": "The enemy is hit by a weak shot of etheric energy."
+    }
+  },
+  "limit-break": {
+    "type": "dragon",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Limit Break"
+    },
+    "flavor": {
+      "en": "Raises the user's offensive stats, at the cost of its defensive stats."
+    }
+  },
+  "lullaby": {
+    "type": "normal",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 50,
+    "pp": 20,
+    "names": {
+      "en": "Lullaby"
+    },
+    "flavor": {
+      "en": "A soothing song that may put the opponents to sleep."
+    }
+  },
+  "megalodive": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Megalodive"
+    },
+    "flavor": {
+      "en": "Earth-shattering tail slap. It may make the foe flinch."
+    }
+  },
+  "mesmerize": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Mesmerize"
+    },
+    "flavor": {
+      "en": "The foe is hit by a psychic attack that may put it to sleep."
+    }
+  },
+  "meteor": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 140,
+    "accuracy": 90,
+    "pp": 5,
+    "names": {
+      "en": "Meteor"
+    },
+    "flavor": {
+      "en": "A mana meteor that also sharply reduces the user's Sp. Atk stat."
+    }
+  },
+  "mind-bash": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "names": {
+      "en": "Mind Bash"
+    },
+    "flavor": {
+      "en": "An etheric attack in which the user charges, full body, into the foe."
+    }
+  },
+  "noble-order": {
+    "type": "aether",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Noble Order"
+    },
+    "flavor": {
+      "en": "The user inspires its underlings to boost the team's Sp. Atk by 1 stage."
+    }
+  },
+  "ocean-rave": {
+    "type": "water",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "names": {
+      "en": "Ocean Rave"
+    },
+    "flavor": {
+      "en": "The foes are hit by a violent tsunami. It has a high critical-hit ratio."
+    }
+  },
+  "one-two-punch": {
+    "type": "fighting",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "One-Two Punch"
+    },
+    "flavor": {
+      "en": "A left hand jab followed by a right cross. Hits 2 times."
+    }
+  },
+  "origin-crush": {
+    "type": "dark",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Origin Crush"
+    },
+    "flavor": {
+      "en": "A primordial blow that may make the foes flinch."
+    }
+  },
+  "panic-spores": {
+    "type": "poison",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Panic Spores"
+    },
+    "flavor": {
+      "en": "A confusion inducing dust is scattered around a foe."
+    }
+  },
+  "phalanx-guard": {
+    "type": "fighting",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 20,
+    "names": {
+      "en": "Phalanx Guard"
+    },
+    "flavor": {
+      "en": "A defensive formation that boosts the team's Defense stat. Always strikes first."
+    }
+  },
+  "potion-bomb": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Potion Bomb"
+    },
+    "flavor": {
+      "en": "The user throws an explosive potion that may make the foe flinch."
+    }
+  },
+  "primal-drums": {
+    "type": "ground",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Primal Drums"
+    },
+    "flavor": {
+      "en": "An ancient song that sharply lowers the Defense of the opponents."
+    }
+  },
+  "radiant-star": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Radiant Star"
+    },
+    "flavor": {
+      "en": "A huge sphere of mana that may lower the target's Speed."
+    }
+  },
+  "rapid-fire": {
+    "type": "fire",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Rapid Fire"
+    },
+    "flavor": {
+      "en": "A piercing attack that fires 2 to 5 bullets at once at one enemy."
+    }
+  },
+  "rising-claw": {
+    "type": "steel",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Rising Claw"
+    },
+    "flavor": {
+      "en": "No description available."
+    }
+  },
+  "rock-hammer": {
+    "type": "rock",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Rock Hammer"
+    },
+    "flavor": {
+      "en": "The foe is hit by a hammer blow that may lower its Def stat by 1 stage."
+    }
+  },
+  "rotten-egg": {
+    "type": "normal",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Rotten Egg"
+    },
+    "flavor": {
+      "en": "The user throws a rotten egg that lowers Atk and Sp.Atk of the opponents."
+    }
+  },
+  "royal-order": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Royal Order"
+    },
+    "flavor": {
+      "en": "The more the target's stats have been raised, the stronger the move is."
+    }
+  },
+  "scythe-dance": {
+    "type": "bug",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 25,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Scythe Dance"
+    },
+    "flavor": {
+      "en": "The foe is slashed repeatedly with a scythe two to five times."
+    }
+  },
+  "sealing-light": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "special",
+    "power": null,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Sealing Light"
+    },
+    "flavor": {
+      "en": "The user emits an immense amount of etheric energy that halves the foe's HP."
+    }
+  },
+  "shatter-shot": {
+    "type": "rock",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Shatter Shot"
+    },
+    "flavor": {
+      "en": "The foe is hit by a violent storm of rocks that also hurts the user."
+    }
+  },
+  "shogun-decoy": {
+    "type": "aether",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Shogun Decoy"
+    },
+    "flavor": {
+      "en": "The user draws attention to itself and boosts its Attack and Defense."
+    }
+  },
+  "slash-rampage": {
+    "type": "flying",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Slash Rampage"
+    },
+    "flavor": {
+      "en": "The foe is hit by violent slashes. It has a high critical-hit ratio."
+    }
+  },
+  "solar-flame": {
+    "type": "fire",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 130,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Solar Flame"
+    },
+    "flavor": {
+      "en": "A reckless move that blasts foes with a solar tempest."
+    }
+  },
+  "sonic-raid": {
+    "type": "electric",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Sonic Raid"
+    },
+    "flavor": {
+      "en": "An almost invisibly fast attack that is certain to strike first."
+    }
+  },
+  "soul-trade": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Soul Trade"
+    },
+    "flavor": {
+      "en": "The user drains the target's energy and restores HP equal to half the damage."
+    }
+  },
+  "spore-barrage": {
+    "type": "poison",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 25,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Spore Barrage"
+    },
+    "flavor": {
+      "en": "The user shoots a barrage of spores to the enemy. 2 to 5 hits."
+    }
+  },
+  "spring-tango": {
+    "type": "grass",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Spring Tango"
+    },
+    "flavor": {
+      "en": "A dance that raises the user's Speed and the partner's Def and Sp. Def."
+    }
+  },
+  "star-drop": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": null,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Star Drop"
+    },
+    "flavor": {
+      "en": "Causes damage equal to the user's level and decreases the target's Defense."
+    }
+  },
+  "stomp-crush": {
+    "type": "rock",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Stomp Crush"
+    },
+    "flavor": {
+      "en": "The user violently stomps the ground to cause a rock slide that hits the foes."
+    }
+  },
+  "strange-seeds": {
+    "type": "grass",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Strange Seeds"
+    },
+    "flavor": {
+      "en": "The user plants seeds at the enemies' feet that lower their Speed and Evasion."
+    }
+  },
+  "struggle": {
+    "type": "normal",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 50,
+    "accuracy": null,
+    "pp": 1,
+    "names": {
+      "en": "Struggle"
+    },
+    "flavor": {
+      "en": "An attack that is used only if there is no PP. It also hurts the user."
+    }
+  },
+  "subzero-gale": {
+    "type": "ice",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Subzero Gale"
+    },
+    "flavor": {
+      "en": "An icy wind hits both opponents. It may also inflict frostbite."
+    }
+  },
+  "summer-tango": {
+    "type": "fire",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Summer Tango"
+    },
+    "flavor": {
+      "en": "A dance that raises the user's Evasion and the partner's Atk and Sp. Atk."
+    }
+  },
+  "tagen-battou": {
+    "type": "poison",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 100,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Tagen Battou"
+    },
+    "flavor": {
+      "en": "The foe is hit by violent slashes. It sharply reduces the user's Evasion."
+    }
+  },
+  "time-circle": {
+    "type": "psychic",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Time Circle"
+    },
+    "flavor": {
+      "en": "Accelerates time to boost the team's Speed by 1. Always strikes first."
+    }
+  },
+  "titan-killer": {
+    "type": "fighting",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": null,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Titan Killer"
+    },
+    "flavor": {
+      "en": "The more HP the target has, the greater the power."
+    }
+  },
+  "toxic-herb": {
+    "type": "grass",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Toxic Herb"
+    },
+    "flavor": {
+      "en": "Venom-imbued petals that may badly poison are thrown at the foes."
+    }
+  },
+  "toxic-reap": {
+    "type": "poison",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Toxic Reap"
+    },
+    "flavor": {
+      "en": "A poison-imbued scythe slash that may badly poison the foe."
+    }
+  },
+  "veil-order": {
+    "type": "aether",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Veil Order"
+    },
+    "flavor": {
+      "en": "The user inspires its underlings to boost the team's Sp. Def by 1 stage."
+    }
+  },
+  "venom-gust": {
+    "type": "poison",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Venom Gust"
+    },
+    "flavor": {
+      "en": "A poisonous wind hits both opponents. It may also badly poison the foes."
+    }
+  },
+  "volt-mask": {
+    "type": "electric",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Volt Mask"
+    },
+    "flavor": {
+      "en": "The user wears a mask that boosts its Speed and Accuracy by 1 stage."
+    }
+  },
+  "volt-wings": {
+    "type": "electric",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Volt Wings"
+    },
+    "flavor": {
+      "en": "The foe is struck with large, electric wings that may also inflict paralysis."
+    }
+  },
+  "waking-chakra": {
+    "type": "psychic",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Waking Chakra"
+    },
+    "flavor": {
+      "en": "The user recovers HP every turn and raises its speed by 1 stage."
+    }
+  },
+  "warding-mist": {
+    "type": "aether",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": 100,
+    "pp": 10,
+    "names": {
+      "en": "Warding Mist"
+    },
+    "flavor": {
+      "en": "An etheric mist that protects and heals the party from status problems."
+    }
+  },
+  "water-bomb": {
+    "type": "water",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Water Bomb"
+    },
+    "flavor": {
+      "en": "The user summons a tempest to hit the enemy with a water bomb."
+    }
+  },
+  "water-tackle": {
+    "type": "water",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 65,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Water Tackle"
+    },
+    "flavor": {
+      "en": "The user hits the enemy while surfing on a wave."
+    }
+  },
+  "weird-potion": {
+    "type": "grass",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Weird Potion"
+    },
+    "flavor": {
+      "en": "A potion that causes damage to the foe. If it targets an ally, it heals instead."
+    }
+  },
+  "whip-ripper": {
+    "type": "ground",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 80,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Whip Ripper"
+    },
+    "flavor": {
+      "en": "The user violently whirls its vines to lash the foe. May inflict paralysis."
+    }
+  },
+  "wilting-miasma": {
+    "type": "dark",
+    "damaging": false,
+    "damageClass": "status",
+    "power": null,
+    "accuracy": null,
+    "pp": 15,
+    "names": {
+      "en": "Wilting Miasma"
+    },
+    "flavor": {
+      "en": "A wave of miasma hits both opponents and reduces their Accuracy and Evasion."
+    }
+  },
+  "wing-talon": {
+    "type": "flying",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 85,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Wing Talon"
+    },
+    "flavor": {
+      "en": "Strikes the foe with sharp wing claws that may paralyze the target."
+    }
+  },
+  "wobbushield": {
+    "type": "psychic",
+    "damaging": true,
+    "damageClass": "special",
+    "power": null,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Wobbushield"
+    },
+    "flavor": {
+      "en": "A retaliation move that counters any hit with double the damage."
+    }
+  },
+  "yggdrain": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Yggdrain"
+    },
+    "flavor": {
+      "en": "An attack imbued with sacred power. Heals by half the damage done."
+    }
+  },
+  "yggdraslash": {
+    "type": "aether",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 90,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Yggdraslash"
+    },
+    "flavor": {
+      "en": "An attack imbued with sacred power. Always strikes first."
+    }
+  }
+}

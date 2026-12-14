@@ -37,7 +37,7 @@ trainerSet SUBFOLDERS (one per base game; ROM hacks share their base game's
 folder, so a picture there serves all of them):
   red-blue/               Red / Blue, Yellow
   gold-silver/            Gold, Silver, Crystal
-  emerald/                Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (German), Modern Emerald (Hard), Modern Emerald (Hard, German)
+  emerald/                Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (German), Modern Emerald (German, Soullink mode), Modern Emerald (Hard), Modern Emerald (Hard, German)
   firered/                FireRed / LeafGreen, New Generations, Radical Red
   platinum/               Diamond / Pearl, Platinum, Platinum Kaizo, Renegade Platinum
   heartgold-soulsilver/   HeartGold, SoulSilver, Heart & Soul, Sacred Gold, Storm Silver
@@ -51,6 +51,7 @@ folder, so a picture there serves all of them):
   brilliant-diamond-shining-pearl/Brilliant Diamond / Shining Pearl
   scarlet-violet/         Scarlet / Violet
   unbound/                Unbound
+  pokemon-odyssey/        Pokémon Odyssey, Pokémon Odyssey (Hard Mode)
   infinite-fusion/        Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)
 
 NOTE ON THE RIVAL: every game calls its rival "Rivale" -> slug "rivale", but
@@ -62,7 +63,7 @@ games: one file in the root is enough, unless you want generation-accurate art
 - then drop a per-game copy in that game folder.
 
 BY FOLDER - the games using it, then every trainer in journey order
-(406 distinct slugs, 117 entries marked * without an automatic picture).
+(421 distinct slugs, 133 entries marked * without an automatic picture).
 A name listed under several folders can live once in the root instead.
 
   Red / Blue, Yellow  ->  red-blue/   (14)
@@ -106,7 +107,7 @@ A name listed under several folders can live once in the root instead.
     blau.png                    Blau (Blue)
     rot.png                     Rot (Red)
 
-  Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (German), Modern Emerald (Hard), Modern Emerald (Hard, German)  ->  emerald/   (93)
+  Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (German), Modern Emerald (German, Soullink mode), Modern Emerald (Hard), Modern Emerald (Hard, German)  ->  emerald/   (93)
     brix.png                    Rivale (Rival)
     maike.png                   Rivale (Rival)
     felizia.png                 Felizia (Roxanne)
@@ -643,6 +644,24 @@ A name listed under several folders can live once in the root instead.
     arabella.png                Arabella   *
     penny.png                   Penny
     jax.png                     Jax   *
+
+  Pokémon Odyssey, Pokémon Odyssey (Hard Mode)  ->  pokemon-odyssey/   (16)
+    karin.png                   Karin   *
+    brody.png                   Brody   *
+    rockey.png                  Rockey   *
+    manu.png                    Manu   *
+    ethan.png                   Ethan   *
+    kozuki.png                  Kozuki   *
+    olympia.png                 Olympia   *
+    cassian.png                 Cassian   *
+    aimee.png                   Aimée   *
+    abyssal-aberration.png      Abyssal Aberration   *
+    mathilda.png                Mathilda   *
+    lixin.png                   Lixin   *
+    kitt.png                    Kitt   *
+    gutrune.png                 Gutrune   *
+    frey.png                    Frey   *
+    visil.png                   Visil   *
 
   Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)  ->  infinite-fusion/   (21)
     brock.png                   Brock

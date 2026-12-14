@@ -1,0 +1,9279 @@
+{
+  "3": [
+    {
+      "name": {
+        "en": "Teo"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 273,
+          "level": 18,
+          "moves": [
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 273,
+          "level": 18,
+          "moves": [
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 273,
+          "level": 18,
+          "moves": [
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 273,
+          "level": 18,
+          "moves": [
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 273,
+          "level": 18,
+          "moves": [
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 273,
+          "level": 18,
+          "moves": [
+            "explosion"
+          ]
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "name": {
+        "en": "Brody"
+      },
+      "class": {
+        "en": "Roughneck"
+      },
+      "team": [
+        {
+          "pokemonId": 88,
+          "level": 11,
+          "moves": [
+            "sludge",
+            "mud-slap",
+            "bite"
+          ]
+        },
+        {
+          "pokemonId": 48,
+          "level": 11,
+          "moves": [
+            "string-shot",
+            "confusion",
+            "acid"
+          ]
+        },
+        {
+          "pokemonId": 215,
+          "level": 12,
+          "moves": [
+            "fake-out",
+            "ice-shard",
+            "izuna"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Bob"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 19,
+          "level": 6,
+          "moves": [
+            "tackle",
+            "tail-whip",
+            "trailblaze",
+            "quick-attack"
+          ]
+        },
+        {
+          "pokemonId": 23,
+          "level": 6,
+          "moves": [
+            "mind-bash",
+            "etheric-boon",
+            "poison-sting"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dane"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 109,
+          "level": 6,
+          "moves": [
+            "poison-gas",
+            "tackle",
+            "smog"
+          ]
+        },
+        {
+          "pokemonId": 56,
+          "level": 7,
+          "moves": [
+            "scratch",
+            "leer",
+            "fury-swipes"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Gabe"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 19,
+          "level": 6,
+          "moves": [
+            "tackle",
+            "tail-whip",
+            "trailblaze",
+            "quick-attack"
+          ]
+        },
+        {
+          "pokemonId": 41,
+          "level": 7,
+          "moves": [
+            "absorb",
+            "supersonic",
+            "astonish"
+          ]
+        },
+        {
+          "pokemonId": 316,
+          "level": 7,
+          "moves": [
+            "water-gun",
+            "smog",
+            "yawn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Kenny"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 88,
+          "level": 8,
+          "moves": [
+            "poison-gas",
+            "pound",
+            "harden"
+          ]
+        },
+        {
+          "pokemonId": 23,
+          "level": 8,
+          "moves": [
+            "mind-bash",
+            "etheric-boon",
+            "poison-sting"
+          ]
+        }
+      ]
+    }
+  ],
+  "12": [
+    {
+      "name": {
+        "en": "Olympia"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "double": true,
+      "team": [
+        {
+          "pokemonId": 303,
+          "level": 5,
+          "moves": [
+            "astonish",
+            "bite"
+          ]
+        },
+        {
+          "pokemonId": 137,
+          "level": 5,
+          "moves": [
+            "tackle",
+            "icy-wind"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ethan"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "double": true,
+      "team": [
+        {
+          "pokemonId": 352,
+          "level": 5,
+          "moves": [
+            "scratch",
+            "shadow-sneak"
+          ]
+        },
+        {
+          "pokemonId": 285,
+          "level": 5,
+          "moves": [
+            "sludge",
+            "leech-seed"
+          ]
+        }
+      ]
+    }
+  ],
+  "13": [
+    {
+      "name": {
+        "en": "Ben"
+      },
+      "class": {
+        "en": "Rich Boy"
+      },
+      "team": [
+        {
+          "pokemonId": 263,
+          "level": 10,
+          "moves": [
+            "tackle",
+            "growl",
+            "sand-attack",
+            "headbutt"
+          ]
+        },
+        {
+          "pokemonId": 252,
+          "level": 10,
+          "moves": [
+            "pound",
+            "leer",
+            "quick-attack",
+            "mega-drain"
+          ]
+        },
+        {
+          "pokemonId": 228,
+          "level": 11,
+          "moves": [
+            "leer",
+            "ember",
+            "howl",
+            "smog"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Rick"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 63,
+          "level": 12,
+          "moves": [
+            "confusion"
+          ]
+        },
+        {
+          "pokemonId": 79,
+          "level": 12,
+          "moves": [
+            "tackle",
+            "water-gun",
+            "yawn",
+            "confusion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Amelia"
+      },
+      "class": {
+        "en": "Camper"
+      },
+      "team": [
+        {
+          "pokemonId": 261,
+          "level": 11,
+          "moves": [
+            "tackle",
+            "howl",
+            "icicle-spear",
+            "bite"
+          ]
+        },
+        {
+          "pokemonId": 187,
+          "level": 11,
+          "moves": [
+            "synthesis",
+            "absorb",
+            "tail-whip",
+            "tackle"
+          ]
+        },
+        {
+          "pokemonId": 238,
+          "level": 12,
+          "moves": [
+            "pound",
+            "water-gun",
+            "absorb",
+            "lovely-kiss"
+          ]
+        }
+      ]
+    }
+  ],
+  "20": [
+    {
+      "name": {
+        "en": "Brady"
+      },
+      "class": {
+        "en": "Pir. Captain"
+      },
+      "optional": true,
+      "team": [
+        {
+          "pokemonId": 342,
+          "level": 50,
+          "moves": [
+            "aqua-jet",
+            "crabhammer",
+            "crunch",
+            "dragon-dance"
+          ],
+          "item": "mystic-water"
+        },
+        {
+          "pokemonId": 110,
+          "level": 50,
+          "moves": [
+            "sludge-bomb",
+            "thunderbolt",
+            "flamethrower",
+            "dark-pulse"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 319,
+          "level": 50,
+          "moves": [
+            "crunch",
+            "waterfall",
+            "aqua-jet",
+            "poison-fang"
+          ],
+          "item": "expert-belt"
+        },
+        {
+          "pokemonId": 130,
+          "level": 50,
+          "moves": [
+            "earthquake",
+            "waterfall",
+            "icicle-crash"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 229,
+          "level": 50,
+          "moves": [
+            "dark-pulse",
+            "heat-wave"
+          ],
+          "item": "choice-specs"
+        },
+        {
+          "pokemonId": 430,
+          "level": 50,
+          "moves": [
+            "heat-wave",
+            "nasty-plot",
+            "dark-pulse",
+            "hurricane"
+          ],
+          "item": "wide-lens"
+        }
+      ]
+    }
+  ],
+  "22": [
+    {
+      "name": {
+        "en": "John"
+      },
+      "class": {
+        "en": "Pirate"
+      },
+      "team": [
+        {
+          "pokemonId": 318,
+          "level": 12,
+          "moves": [
+            "aqua-jet",
+            "leer",
+            "poison-fang",
+            "scary-face"
+          ]
+        },
+        {
+          "pokemonId": 228,
+          "level": 12,
+          "moves": [
+            "leer",
+            "ember",
+            "howl",
+            "smog"
+          ]
+        },
+        {
+          "pokemonId": 41,
+          "level": 13,
+          "moves": [
+            "absorb",
+            "supersonic",
+            "astonish",
+            "confuse-ray"
+          ]
+        },
+        {
+          "pokemonId": 341,
+          "level": 13,
+          "moves": [
+            "water-gun",
+            "harden",
+            "leer",
+            "bubble-beam"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Pete"
+      },
+      "class": {
+        "en": "Pirate"
+      },
+      "team": [
+        {
+          "pokemonId": 318,
+          "level": 20,
+          "moves": [
+            "poison-fang",
+            "scary-face",
+            "bite",
+            "ice-fang"
+          ]
+        },
+        {
+          "pokemonId": 262,
+          "level": 20,
+          "moves": [
+            "icicle-spear",
+            "bite",
+            "snarl",
+            "swagger"
+          ]
+        },
+        {
+          "pokemonId": 278,
+          "level": 21,
+          "moves": [
+            "quick-attack",
+            "supersonic",
+            "air-cutter",
+            "water-pulse"
+          ]
+        },
+        {
+          "pokemonId": 228,
+          "level": 21,
+          "moves": [
+            "howl",
+            "smog",
+            "bite",
+            "taunt"
+          ]
+        },
+        {
+          "pokemonId": 42,
+          "level": 22,
+          "moves": [
+            "astonish",
+            "confuse-ray",
+            "poison-fang",
+            "bite"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jack"
+      },
+      "class": {
+        "en": "Pirate"
+      },
+      "team": [
+        {
+          "pokemonId": 318,
+          "level": 22,
+          "moves": [
+            "poison-fang",
+            "aqua-jet",
+            "bite",
+            "water-tackle"
+          ]
+        },
+        {
+          "pokemonId": 262,
+          "level": 22,
+          "moves": [
+            "bite",
+            "icicle-spear",
+            "snarl"
+          ]
+        },
+        {
+          "pokemonId": 320,
+          "level": 22,
+          "moves": [
+            "water-pulse",
+            "yawn"
+          ]
+        },
+        {
+          "pokemonId": 363,
+          "level": 23,
+          "moves": [
+            "powder-snow",
+            "water-pulse",
+            "frost-curse"
+          ]
+        },
+        {
+          "pokemonId": 42,
+          "level": 23,
+          "moves": [
+            "wing-attack",
+            "poison-fang",
+            "bite"
+          ]
+        },
+        {
+          "pokemonId": 229,
+          "level": 24,
+          "moves": [
+            "mystical-fire",
+            "snarl"
+          ],
+          "item": "sitrus-berry"
+        }
+      ]
+    }
+  ],
+  "30": [
+    {
+      "name": {
+        "en": "Karin"
+      },
+      "class": {
+        "en": "Captain"
+      },
+      "levelCapId": 1,
+      "team": [
+        {
+          "pokemonId": 40,
+          "level": 18,
+          "moves": [
+            "rotten-egg",
+            "strange-seeds",
+            "bulldoze",
+            "covet"
+          ],
+          "item": "silk-scarf"
+        },
+        {
+          "pokemonId": 345,
+          "level": 18,
+          "moves": [
+            "leech-seed",
+            "ancient-power",
+            "mega-drain",
+            "confuse-ray"
+          ],
+          "item": "eviolite"
+        },
+        {
+          "pokemonId": 314,
+          "level": 18,
+          "moves": [
+            "fury-cutter",
+            "spring-tango",
+            "confusion"
+          ],
+          "item": "oran-berry"
+        },
+        {
+          "pokemonId": 313,
+          "level": 18,
+          "moves": [
+            "shock-wave",
+            "fury-cutter",
+            "bright-song"
+          ],
+          "item": "magnet"
+        },
+        {
+          "pokemonId": 123,
+          "level": 18,
+          "moves": [
+            "wing-attack",
+            "fury-cutter",
+            "trailblaze"
+          ],
+          "item": "sitrus-berry"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Joey"
+      },
+      "class": {
+        "en": "Bird Keeper"
+      },
+      "team": [
+        {
+          "pokemonId": 16,
+          "level": 9,
+          "moves": [
+            "gust",
+            "growl",
+            "sand-attack"
+          ]
+        },
+        {
+          "pokemonId": 21,
+          "level": 9,
+          "moves": [
+            "peck",
+            "growl",
+            "leer"
+          ]
+        },
+        {
+          "pokemonId": 276,
+          "level": 9,
+          "moves": [
+            "peck",
+            "growl",
+            "quick-attack"
+          ]
+        },
+        {
+          "pokemonId": 163,
+          "level": 10,
+          "moves": [
+            "gust",
+            "growl",
+            "tackle",
+            "confusion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dan"
+      },
+      "class": {
+        "en": "Bug Catcher"
+      },
+      "team": [
+        {
+          "pokemonId": 10,
+          "level": 8,
+          "moves": [
+            "tackle",
+            "string-shot"
+          ]
+        },
+        {
+          "pokemonId": 13,
+          "level": 8,
+          "moves": [
+            "poison-sting",
+            "string-shot"
+          ]
+        },
+        {
+          "pokemonId": 11,
+          "level": 9,
+          "moves": [
+            "water-tackle",
+            "harden"
+          ]
+        },
+        {
+          "pokemonId": 12,
+          "level": 10,
+          "moves": [
+            "tackle",
+            "harden",
+            "confusion",
+            "gust"
+          ]
+        },
+        {
+          "pokemonId": 48,
+          "level": 10,
+          "moves": [
+            "tackle",
+            "disable",
+            "acid",
+            "confusion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Chad"
+      },
+      "class": {
+        "en": "Bug Catcher"
+      },
+      "team": [
+        {
+          "pokemonId": 313,
+          "level": 11,
+          "moves": [
+            "fury-cutter",
+            "confuse-ray",
+            "bright-song",
+            "shock-wave"
+          ]
+        },
+        {
+          "pokemonId": 314,
+          "level": 11,
+          "moves": [
+            "charm",
+            "fury-cutter",
+            "spring-tango",
+            "confusion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Abby"
+      },
+      "class": {
+        "en": "Pokémon Breeder"
+      },
+      "team": [
+        {
+          "pokemonId": 183,
+          "level": 13,
+          "moves": [
+            "water-gun",
+            "rollout",
+            "bubble-beam",
+            "charm"
+          ]
+        },
+        {
+          "pokemonId": 163,
+          "level": 13,
+          "moves": [
+            "gust",
+            "growl",
+            "tackle",
+            "confusion"
+          ]
+        },
+        {
+          "pokemonId": 179,
+          "level": 13,
+          "moves": [
+            "tackle",
+            "confusion",
+            "thunder-wave",
+            "thunder-shock"
+          ]
+        },
+        {
+          "pokemonId": 315,
+          "level": 14,
+          "moves": [
+            "poison-sting",
+            "stun-spore",
+            "mega-drain",
+            "leech-seed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Lucile"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 307,
+          "level": 12,
+          "moves": [
+            "pound",
+            "karate-chop",
+            "confusion",
+            "heal"
+          ]
+        },
+        {
+          "pokemonId": 10166,
+          "level": 13,
+          "moves": [
+            "peck",
+            "sand-attack",
+            "leer",
+            "fury-cutter"
+          ]
+        },
+        {
+          "pokemonId": 66,
+          "level": 13,
+          "moves": [
+            "one-two-punch",
+            "leer",
+            "focus-energy",
+            "corkscrew"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dillon"
+      },
+      "class": {
+        "en": "Veteran"
+      },
+      "team": [
+        {
+          "pokemonId": 63,
+          "level": 13,
+          "moves": [
+            "confusion"
+          ]
+        },
+        {
+          "pokemonId": 63,
+          "level": 13,
+          "moves": [
+            "confusion"
+          ]
+        },
+        {
+          "pokemonId": 96,
+          "level": 14,
+          "moves": [
+            "pound",
+            "hypnosis",
+            "disable",
+            "confusion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Yasu"
+      },
+      "class": {
+        "en": "Bug Catcher"
+      },
+      "team": [
+        {
+          "pokemonId": 204,
+          "level": 11,
+          "moves": [
+            "pin-missile",
+            "rock-blast",
+            "protect",
+            "self-destruct"
+          ]
+        },
+        {
+          "pokemonId": 167,
+          "level": 11,
+          "moves": [
+            "bite",
+            "string-shot",
+            "trailblaze",
+            "infestation"
+          ]
+        },
+        {
+          "pokemonId": 267,
+          "level": 12,
+          "moves": [
+            "electroweb",
+            "absorb",
+            "powder-snow",
+            "gust"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dave"
+      },
+      "class": {
+        "en": "Bug Catcher"
+      },
+      "team": [
+        {
+          "pokemonId": 15,
+          "level": 14,
+          "moves": [
+            "first-impression",
+            "tackle",
+            "harden",
+            "fury-cutter"
+          ]
+        },
+        {
+          "pokemonId": 46,
+          "level": 14,
+          "moves": [
+            "scratch",
+            "stun-spore",
+            "poison-powder",
+            "absorb"
+          ]
+        },
+        {
+          "pokemonId": 269,
+          "level": 15,
+          "moves": [
+            "extrasensory",
+            "gust",
+            "sludge",
+            "poison-powder"
+          ]
+        }
+      ]
+    }
+  ],
+  "32": [
+    {
+      "name": {
+        "en": "Sammy"
+      },
+      "class": {
+        "en": "Hiker"
+      },
+      "team": [
+        {
+          "pokemonId": 74,
+          "level": 20,
+          "moves": [
+            "sandstorm",
+            "rollout",
+            "rock-throw",
+            "bulldoze"
+          ]
+        },
+        {
+          "pokemonId": 299,
+          "level": 20,
+          "moves": [
+            "thunder-shock",
+            "rock-throw",
+            "thunder-wave",
+            "spark"
+          ]
+        },
+        {
+          "pokemonId": 95,
+          "level": 21,
+          "moves": [
+            "rock-throw",
+            "rock-polish",
+            "curse",
+            "rock-slide"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Colton"
+      },
+      "class": {
+        "en": "Karateka"
+      },
+      "team": [
+        {
+          "pokemonId": 66,
+          "level": 20,
+          "moves": [
+            "focus-energy",
+            "corkscrew",
+            "knock-off",
+            "thunder-punch"
+          ]
+        },
+        {
+          "pokemonId": 296,
+          "level": 20,
+          "moves": [
+            "sand-attack",
+            "fake-out",
+            "karate-chop",
+            "knock-off"
+          ]
+        },
+        {
+          "pokemonId": 296,
+          "level": 21,
+          "moves": [
+            "sand-attack",
+            "fake-out",
+            "karate-chop",
+            "knock-off"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Greg"
+      },
+      "class": {
+        "en": "Adventurer"
+      },
+      "team": [
+        {
+          "pokemonId": 343,
+          "level": 20,
+          "moves": [
+            "harden",
+            "rock-tomb",
+            "ancient-power",
+            "magnet-bomb"
+          ]
+        },
+        {
+          "pokemonId": 27,
+          "level": 20,
+          "moves": [
+            "metal-claw",
+            "rollout",
+            "rapid-spin",
+            "bulldoze"
+          ]
+        },
+        {
+          "pokemonId": 50,
+          "level": 21,
+          "moves": [
+            "growl",
+            "astonish",
+            "bulldoze",
+            "night-slash"
+          ]
+        },
+        {
+          "pokemonId": 302,
+          "level": 22,
+          "moves": [
+            "confuse-ray",
+            "shadow-sneak",
+            "fake-out",
+            "night-shade"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mercy"
+      },
+      "class": {
+        "en": "Veteran"
+      },
+      "team": [
+        {
+          "pokemonId": 30,
+          "level": 22,
+          "moves": [
+            "scratch",
+            "tail-whip",
+            "sludge",
+            "snarl"
+          ]
+        },
+        {
+          "pokemonId": 274,
+          "level": 22,
+          "moves": [
+            "fake-out",
+            "mega-drain",
+            "feint-attack",
+            "trailblaze"
+          ]
+        }
+      ]
+    }
+  ],
+  "34": [
+    {
+      "name": {
+        "en": "Kent"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 17,
+          "level": 18,
+          "moves": [
+            "growl",
+            "sand-attack",
+            "quick-attack",
+            "air-cutter"
+          ]
+        },
+        {
+          "pokemonId": 274,
+          "level": 18,
+          "moves": [
+            "astonish",
+            "growth",
+            "fake-out",
+            "mega-drain"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Roberta"
+      },
+      "class": {
+        "en": "Pokémon Breeder"
+      },
+      "team": [
+        {
+          "pokemonId": 153,
+          "level": 18,
+          "moves": [
+            "growl",
+            "magical-leaf",
+            "razor-leaf",
+            "synthesis"
+          ]
+        },
+        {
+          "pokemonId": 180,
+          "level": 18,
+          "moves": [
+            "thunder-wave",
+            "thunder-shock",
+            "shock-wave",
+            "charge"
+          ]
+        },
+        {
+          "pokemonId": 184,
+          "level": 19,
+          "moves": [
+            "rollout",
+            "bubble-beam",
+            "charm",
+            "body-slam"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Kale"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 66,
+          "level": 18,
+          "moves": [
+            "leer",
+            "focus-energy",
+            "corkscrew",
+            "knock-off"
+          ]
+        },
+        {
+          "pokemonId": 296,
+          "level": 18,
+          "moves": [
+            "focus-energy",
+            "sand-attack",
+            "fake-out",
+            "karate-chop"
+          ]
+        },
+        {
+          "pokemonId": 307,
+          "level": 19,
+          "moves": [
+            "karate-chop",
+            "confusion",
+            "heal",
+            "drain-punch"
+          ]
+        },
+        {
+          "pokemonId": 237,
+          "level": 20,
+          "moves": [
+            "quick-attack",
+            "detect",
+            "revenge",
+            "triple-kick"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Gualtiero"
+      },
+      "class": {
+        "en": "Hiker"
+      },
+      "team": [
+        {
+          "pokemonId": 74,
+          "level": 22,
+          "moves": [
+            "sandstorm",
+            "rollout",
+            "rock-throw",
+            "bulldoze"
+          ]
+        },
+        {
+          "pokemonId": 322,
+          "level": 22,
+          "moves": [
+            "ember",
+            "bulldoze",
+            "flame-wheel",
+            "amnesia"
+          ]
+        },
+        {
+          "pokemonId": 207,
+          "level": 23,
+          "moves": [
+            "sand-attack",
+            "knock-off",
+            "fury-cutter",
+            "aerial-ace"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Sally"
+      },
+      "class": {
+        "en": "Camper"
+      },
+      "team": [
+        {
+          "pokemonId": 44,
+          "level": 22,
+          "moves": [
+            "mega-drain",
+            "poison-powder",
+            "sleep-powder",
+            "sludge"
+          ]
+        },
+        {
+          "pokemonId": 222,
+          "level": 22,
+          "moves": [
+            "leech-seed",
+            "ancient-power",
+            "mega-drain",
+            "bubble-beam"
+          ]
+        },
+        {
+          "pokemonId": 301,
+          "level": 23,
+          "moves": [
+            "sing",
+            "confusion",
+            "attract",
+            "feint-attack"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Robin"
+      },
+      "class": {
+        "en": "Guitarist"
+      },
+      "team": [
+        {
+          "pokemonId": 25,
+          "level": 24,
+          "moves": [
+            "thunder-wave",
+            "double-team",
+            "fake-out",
+            "shock-wave"
+          ]
+        },
+        {
+          "pokemonId": 294,
+          "level": 24,
+          "moves": [
+            "astonish",
+            "howl",
+            "rest",
+            "bite"
+          ]
+        }
+      ]
+    }
+  ],
+  "36": [
+    {
+      "name": {
+        "en": "Keigo"
+      },
+      "class": {
+        "en": "Adventurer"
+      },
+      "team": [
+        {
+          "pokemonId": 343,
+          "level": 20,
+          "moves": [
+            "harden",
+            "rock-tomb",
+            "ancient-power",
+            "magnet-bomb"
+          ]
+        },
+        {
+          "pokemonId": 27,
+          "level": 20,
+          "moves": [
+            "metal-claw",
+            "rollout",
+            "rapid-spin",
+            "bulldoze"
+          ]
+        },
+        {
+          "pokemonId": 299,
+          "level": 21,
+          "moves": [
+            "thunder-shock",
+            "rock-throw",
+            "thunder-wave",
+            "spark"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Elijah"
+      },
+      "class": {
+        "en": "Pokéfanatic"
+      },
+      "team": [
+        {
+          "pokemonId": 79,
+          "level": 20,
+          "moves": [
+            "yawn",
+            "confusion",
+            "disable",
+            "water-pulse"
+          ]
+        },
+        {
+          "pokemonId": 81,
+          "level": 21,
+          "moves": [
+            "supersonic",
+            "thunder-wave",
+            "magnet-bomb",
+            "shock-wave"
+          ]
+        },
+        {
+          "pokemonId": 96,
+          "level": 21,
+          "moves": [
+            "disable",
+            "confusion",
+            "headbutt",
+            "poison-gas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Judy"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 2,
+          "level": 23,
+          "moves": [
+            "mega-drain",
+            "poison-powder",
+            "sludge",
+            "growth"
+          ]
+        },
+        {
+          "pokemonId": 8,
+          "level": 23,
+          "moves": [
+            "water-gun",
+            "bite",
+            "aqua-jet",
+            "water-pulse"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Roze"
+      },
+      "class": {
+        "en": "Lass"
+      },
+      "team": [
+        {
+          "pokemonId": 37,
+          "level": 22,
+          "moves": [
+            "thunder-shock",
+            "charge",
+            "confuse-ray",
+            "will-o-wisp"
+          ]
+        },
+        {
+          "pokemonId": 30,
+          "level": 22,
+          "moves": [
+            "scratch",
+            "tail-whip",
+            "sludge",
+            "snarl"
+          ]
+        },
+        {
+          "pokemonId": 40,
+          "level": 23,
+          "moves": [
+            "strange-seeds",
+            "rotten-egg",
+            "bulldoze",
+            "stockpile"
+          ]
+        }
+      ]
+    }
+  ],
+  "40": [
+    {
+      "name": {
+        "en": "Tad"
+      },
+      "class": {
+        "en": "Hiker"
+      },
+      "team": [
+        {
+          "pokemonId": 95,
+          "level": 24,
+          "moves": [
+            "rock-throw",
+            "rock-polish",
+            "curse",
+            "rock-slide"
+          ]
+        },
+        {
+          "pokemonId": 74,
+          "level": 24,
+          "moves": [
+            "sandstorm",
+            "rollout",
+            "rock-throw",
+            "bulldoze"
+          ]
+        },
+        {
+          "pokemonId": 75,
+          "level": 25,
+          "moves": [
+            "rollout",
+            "rock-throw",
+            "bulldoze",
+            "rock-polish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Miriam"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 77,
+          "level": 24,
+          "moves": [
+            "icicle-spear",
+            "flame-charge",
+            "quick-attack",
+            "agility"
+          ]
+        },
+        {
+          "pokemonId": 320,
+          "level": 24,
+          "moves": [
+            "astonish",
+            "aurora-beam",
+            "mist",
+            "water-pulse"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Iris"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 102,
+          "level": 24,
+          "moves": [
+            "mud-slap",
+            "leech-seed",
+            "mega-drain",
+            "bulldoze"
+          ]
+        },
+        {
+          "pokemonId": 238,
+          "level": 25,
+          "moves": [
+            "lovely-kiss",
+            "mega-drain",
+            "water-pulse",
+            "frost-curse"
+          ]
+        },
+        {
+          "pokemonId": 196,
+          "level": 25,
+          "moves": [
+            "quick-attack",
+            "confusion",
+            "swift",
+            "psybeam"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Isaac"
+      },
+      "class": {
+        "en": "Veteran"
+      },
+      "team": [
+        {
+          "pokemonId": 61,
+          "level": 25,
+          "moves": [
+            "mud-shot",
+            "bubble-beam",
+            "rain-dance",
+            "aqua-jet"
+          ]
+        },
+        {
+          "pokemonId": 107,
+          "level": 25,
+          "moves": [
+            "drain-punch",
+            "fire-punch",
+            "thunder-punch",
+            "ice-punch"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Edmund"
+      },
+      "class": {
+        "en": "Camper"
+      },
+      "team": [
+        {
+          "pokemonId": 264,
+          "level": 24,
+          "moves": [
+            "sand-attack",
+            "headbutt",
+            "trailblaze",
+            "slash"
+          ]
+        },
+        {
+          "pokemonId": 309,
+          "level": 24,
+          "moves": [
+            "leer",
+            "quick-attack",
+            "shock-wave",
+            "snarl"
+          ]
+        },
+        {
+          "pokemonId": 288,
+          "level": 25,
+          "moves": [
+            "slack-off",
+            "headbutt",
+            "bulldoze",
+            "slash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Haley"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 307,
+          "level": 24,
+          "moves": [
+            "confusion",
+            "heal",
+            "drain-punch",
+            "waking-chakra"
+          ]
+        },
+        {
+          "pokemonId": 281,
+          "level": 24,
+          "moves": [
+            "psybeam",
+            "double-team",
+            "noble-order",
+            "astral-gleam"
+          ]
+        },
+        {
+          "pokemonId": 64,
+          "level": 25,
+          "moves": [
+            "reflect",
+            "light-screen",
+            "psybeam",
+            "recover"
+          ]
+        }
+      ]
+    }
+  ],
+  "42": [
+    {
+      "name": {
+        "en": "Gino"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 30,
+          "level": 26,
+          "moves": [
+            "tail-whip",
+            "sludge",
+            "snarl",
+            "trailblaze"
+          ]
+        },
+        {
+          "pokemonId": 109,
+          "level": 26,
+          "moves": [
+            "smokescreen",
+            "sludge",
+            "haze",
+            "self-destruct"
+          ]
+        }
+      ]
+    }
+  ],
+  "45": [
+    {
+      "name": {
+        "en": "Rockey"
+      },
+      "class": {
+        "en": "Captain"
+      },
+      "levelCapId": 3,
+      "team": [
+        {
+          "pokemonId": 227,
+          "level": 30,
+          "moves": [
+            "shift-gear",
+            "roost",
+            "steel-wing",
+            "wing-attack"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 28,
+          "level": 30,
+          "moves": [
+            "bulldoze",
+            "knock-off",
+            "rock-slide"
+          ],
+          "item": "soft-sand"
+        },
+        {
+          "pokemonId": 195,
+          "level": 30,
+          "moves": [
+            "water-tackle",
+            "rock-slide",
+            "bulldoze"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 34,
+          "level": 30,
+          "moves": [
+            "shock-wave",
+            "earth-power",
+            "sludge-bomb"
+          ],
+          "item": "poison-barb"
+        },
+        {
+          "pokemonId": 232,
+          "level": 30,
+          "moves": [
+            "rock-tomb",
+            "high-horsepower",
+            "ice-shard"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 142,
+          "level": 30,
+          "moves": [
+            "rock-slide",
+            "wing-attack",
+            "bulldoze",
+            "dragon-claw"
+          ],
+          "item": "sitrus-berry"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Brody"
+      },
+      "class": {
+        "en": "Roughneck"
+      },
+      "levelCapId": 2,
+      "team": [
+        {
+          "pokemonId": 105,
+          "level": 28,
+          "moves": [
+            "bulldoze",
+            "headbutt",
+            "call-snake"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 262,
+          "level": 28,
+          "moves": [
+            "feint-attack",
+            "icicle-spear",
+            "poison-fang",
+            "iron-tail"
+          ],
+          "item": "never-melt-ice"
+        },
+        {
+          "pokemonId": 42,
+          "level": 28,
+          "moves": [
+            "poison-fang",
+            "bite",
+            "wing-attack",
+            "roost"
+          ],
+          "item": "eviolite"
+        },
+        {
+          "pokemonId": 336,
+          "level": 29,
+          "moves": [
+            "poison-tail",
+            "night-slash",
+            "shadow-sneak",
+            "iron-tail"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 215,
+          "level": 29,
+          "moves": [
+            "fake-out",
+            "ice-shard",
+            "ice-punch",
+            "fukubari"
+          ],
+          "item": "sitrus-berry"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Bob"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 20080,
+          "level": 27,
+          "moves": [
+            "razor-leaf",
+            "hyper-fang",
+            "bulldoze",
+            "crunch"
+          ]
+        },
+        {
+          "pokemonId": 24,
+          "level": 27,
+          "moves": [
+            "poison-fang",
+            "fire-fang",
+            "ice-fang",
+            "thunder-fang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dane"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 109,
+          "level": 28,
+          "moves": [
+            "smokescreen",
+            "sludge",
+            "haze",
+            "self-destruct"
+          ]
+        },
+        {
+          "pokemonId": 57,
+          "level": 28,
+          "moves": [
+            "karate-chop",
+            "swagger",
+            "cross-chop",
+            "feint-attack"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Gabe"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 20080,
+          "level": 27,
+          "moves": [
+            "razor-leaf",
+            "hyper-fang",
+            "bulldoze",
+            "crunch"
+          ]
+        },
+        {
+          "pokemonId": 42,
+          "level": 27,
+          "moves": [
+            "confuse-ray",
+            "poison-fang",
+            "bite",
+            "wing-attack"
+          ]
+        },
+        {
+          "pokemonId": 317,
+          "level": 28,
+          "moves": [
+            "sludge",
+            "bubble-beam",
+            "encore",
+            "toxic"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Kenny"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 88,
+          "level": 27,
+          "moves": [
+            "bite",
+            "poison-fang",
+            "minimize",
+            "toxic"
+          ]
+        },
+        {
+          "pokemonId": 88,
+          "level": 27,
+          "moves": [
+            "bite",
+            "poison-fang",
+            "minimize",
+            "toxic"
+          ]
+        },
+        {
+          "pokemonId": 109,
+          "level": 27,
+          "moves": [
+            "smokescreen",
+            "sludge",
+            "haze",
+            "self-destruct"
+          ]
+        },
+        {
+          "pokemonId": 24,
+          "level": 28,
+          "moves": [
+            "poison-fang",
+            "fire-fang",
+            "ice-fang",
+            "thunder-fang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Julia"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 36,
+          "level": 28,
+          "moves": [
+            "light-shot",
+            "follow-me",
+            "minimize",
+            "astral-gleam"
+          ]
+        },
+        {
+          "pokemonId": 44,
+          "level": 28,
+          "moves": [
+            "poison-powder",
+            "sleep-powder",
+            "sludge",
+            "toxic-herb"
+          ]
+        },
+        {
+          "pokemonId": 58,
+          "level": 28,
+          "moves": [
+            "flame-wheel",
+            "helping-hand",
+            "agility",
+            "snarl"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "George"
+      },
+      "class": {
+        "en": "Bird Keeper"
+      },
+      "team": [
+        {
+          "pokemonId": 277,
+          "level": 28,
+          "moves": [
+            "quick-attack",
+            "wing-attack",
+            "double-team",
+            "aerial-ace"
+          ]
+        },
+        {
+          "pokemonId": 198,
+          "level": 28,
+          "moves": [
+            "haze",
+            "wing-attack",
+            "night-shade",
+            "feint-attack"
+          ]
+        },
+        {
+          "pokemonId": 17,
+          "level": 28,
+          "moves": [
+            "quick-attack",
+            "air-cutter",
+            "twister",
+            "agility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Lisa"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 297,
+          "level": 28,
+          "moves": [
+            "fake-out",
+            "karate-chop",
+            "knock-off",
+            "vital-throw"
+          ]
+        },
+        {
+          "pokemonId": 67,
+          "level": 28,
+          "moves": [
+            "corkscrew",
+            "knock-off",
+            "scary-face",
+            "bullet-punch"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Edmond"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 64,
+          "level": 28,
+          "moves": [
+            "reflect",
+            "light-screen",
+            "psybeam",
+            "recover"
+          ]
+        },
+        {
+          "pokemonId": 358,
+          "level": 28,
+          "moves": [
+            "confusion",
+            "yawn",
+            "astral-gleam",
+            "extrasensory"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Trevor"
+      },
+      "class": {
+        "en": "Pokéfanatic"
+      },
+      "team": [
+        {
+          "pokemonId": 79,
+          "level": 28,
+          "moves": [
+            "confusion",
+            "disable",
+            "water-pulse",
+            "psybeam"
+          ]
+        },
+        {
+          "pokemonId": 111,
+          "level": 28,
+          "moves": [
+            "bulldoze",
+            "horn-attack",
+            "scary-face",
+            "stomp"
+          ]
+        },
+        {
+          "pokemonId": 288,
+          "level": 28,
+          "moves": [
+            "slack-off",
+            "headbutt",
+            "bulldoze",
+            "slash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Leonard"
+      },
+      "class": {
+        "en": "Bug Catcher"
+      },
+      "team": [
+        {
+          "pokemonId": 269,
+          "level": 28,
+          "moves": [
+            "sludge",
+            "poison-powder",
+            "moonlight",
+            "psybeam"
+          ]
+        },
+        {
+          "pokemonId": 267,
+          "level": 28,
+          "moves": [
+            "gust",
+            "icy-wind",
+            "signal-beam",
+            "frost-curse"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Olivia"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 203,
+          "level": 28,
+          "moves": [
+            "feint-attack",
+            "stomp",
+            "psybeam",
+            "agility"
+          ]
+        },
+        {
+          "pokemonId": 93,
+          "level": 28,
+          "moves": [
+            "hypnosis",
+            "shadow-sneak",
+            "hex",
+            "frost-curse"
+          ]
+        },
+        {
+          "pokemonId": 123,
+          "level": 28,
+          "moves": [
+            "wing-attack",
+            "trailblaze",
+            "slash",
+            "double-team"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Huey"
+      },
+      "class": {
+        "en": "Karateka"
+      },
+      "team": [
+        {
+          "pokemonId": 107,
+          "level": 28,
+          "moves": [
+            "drain-punch",
+            "fire-punch",
+            "thunder-punch",
+            "ice-punch"
+          ]
+        },
+        {
+          "pokemonId": 106,
+          "level": 28,
+          "moves": [
+            "endure",
+            "revenge",
+            "jump-kick",
+            "blaze-kick"
+          ]
+        }
+      ]
+    }
+  ],
+  "46": [
+    {
+      "name": {
+        "en": "Malna"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "optional": true,
+      "team": [
+        {
+          "pokemonId": 237,
+          "level": 34,
+          "moves": [
+            "fake-out",
+            "mach-punch",
+            "bullet-punch"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 476,
+          "level": 34,
+          "moves": [
+            "thunder-wave",
+            "thunderbolt",
+            "power-gem",
+            "flash-cannon"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 357,
+          "level": 35,
+          "moves": [
+            "leech-seed",
+            "protect",
+            "seed-bomb"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 324,
+          "level": 35,
+          "moves": [
+            "solar-beam",
+            "flamethrower"
+          ],
+          "item": "charcoal"
+        },
+        {
+          "pokemonId": 219,
+          "level": 36,
+          "moves": [
+            "flamethrower",
+            "power-gem",
+            "earth-power"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 83,
+          "level": 36,
+          "moves": [
+            "chain-killer",
+            "chain-weather",
+            "knock-off"
+          ],
+          "item": "bread"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dirg"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "optional": true,
+      "team": [
+        {
+          "pokemonId": 264,
+          "level": 34,
+          "moves": [
+            "seed-bomb",
+            "belly-drum",
+            "headbutt"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 36,
+          "level": 34,
+          "moves": [
+            "follow-me"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 305,
+          "level": 35,
+          "moves": [
+            "iron-head",
+            "bulldoze",
+            "rock-slide",
+            "phalanx-guard"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 80,
+          "level": 35,
+          "moves": [
+            "extrasensory",
+            "slack-off",
+            "scald"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 334,
+          "level": 36,
+          "moves": [
+            "dragon-breath",
+            "air-cutter"
+          ],
+          "item": "mago-berry"
+        },
+        {
+          "pokemonId": 127,
+          "level": 36,
+          "moves": [
+            "bulk-up",
+            "x-scissor",
+            "brick-break",
+            "first-impression"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Zero"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "optional": true,
+      "team": [
+        {
+          "pokemonId": 25,
+          "level": 34,
+          "moves": [
+            "electroweb",
+            "thunderbolt",
+            "extreme-speed",
+            "fake-out"
+          ],
+          "item": "light-ball"
+        },
+        {
+          "pokemonId": 319,
+          "level": 35,
+          "moves": [
+            "water-tackle",
+            "crunch",
+            "poison-fang",
+            "aqua-jet"
+          ],
+          "item": "mystic-water"
+        },
+        {
+          "pokemonId": 196,
+          "level": 35,
+          "moves": [
+            "psybeam",
+            "shadow-ball",
+            "mystical-fire",
+            "helping-hand"
+          ]
+        },
+        {
+          "pokemonId": 123,
+          "level": 34,
+          "moves": [
+            "roost",
+            "quick-attack",
+            "x-scissor",
+            "knock-off"
+          ],
+          "item": "eviolite"
+        },
+        {
+          "pokemonId": 472,
+          "level": 36,
+          "moves": [
+            "rock-slide",
+            "swords-dance",
+            "bulldoze"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 157,
+          "level": 36,
+          "moves": [
+            "mystical-fire",
+            "extrasensory",
+            "will-o-wisp",
+            "shadow-ball"
+          ],
+          "item": "charcoal"
+        }
+      ]
+    }
+  ],
+  "48": [
+    {
+      "name": {
+        "en": "Carly"
+      },
+      "class": {
+        "en": "Hex Maniac"
+      },
+      "team": [
+        {
+          "pokemonId": 353,
+          "level": 31,
+          "moves": [
+            "will-o-wisp",
+            "pain-split",
+            "snarl",
+            "shadow-ball"
+          ]
+        },
+        {
+          "pokemonId": 355,
+          "level": 31,
+          "moves": [
+            "confuse-ray",
+            "night-shade",
+            "will-o-wisp",
+            "cosmic-slash"
+          ]
+        },
+        {
+          "pokemonId": 93,
+          "level": 32,
+          "moves": [
+            "shadow-sneak",
+            "hex",
+            "frost-curse",
+            "night-shade"
+          ]
+        }
+      ]
+    }
+  ],
+  "50": [
+    {
+      "name": {
+        "en": "Frobby"
+      },
+      "class": {
+        "en": "Scientist"
+      },
+      "team": [
+        {
+          "pokemonId": 288,
+          "level": 32,
+          "moves": [
+            "headbutt",
+            "bulldoze",
+            "slash",
+            "bulk-up"
+          ]
+        },
+        {
+          "pokemonId": 307,
+          "level": 32,
+          "moves": [
+            "drain-punch",
+            "waking-chakra",
+            "bullet-punch",
+            "high-jump-kick"
+          ]
+        },
+        {
+          "pokemonId": 424,
+          "level": 33,
+          "moves": [
+            "tickle",
+            "tail-slap",
+            "screech",
+            "agility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Blasto"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 40,
+          "level": 32,
+          "moves": [
+            "bulldoze",
+            "stockpile",
+            "body-slam",
+            "lullaby"
+          ]
+        },
+        {
+          "pokemonId": 40,
+          "level": 32,
+          "moves": [
+            "bulldoze",
+            "stockpile",
+            "body-slam",
+            "lullaby"
+          ]
+        },
+        {
+          "pokemonId": 40,
+          "level": 32,
+          "moves": [
+            "bulldoze",
+            "stockpile",
+            "body-slam",
+            "lullaby"
+          ]
+        },
+        {
+          "pokemonId": 40,
+          "level": 33,
+          "moves": [
+            "bulldoze",
+            "stockpile",
+            "body-slam",
+            "lullaby"
+          ]
+        }
+      ]
+    }
+  ],
+  "51": [
+    {
+      "name": {
+        "en": "Ophelia"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 8,
+          "level": 33,
+          "moves": [
+            "aqua-jet",
+            "water-pulse",
+            "fake-out",
+            "protect"
+          ]
+        },
+        {
+          "pokemonId": 121,
+          "level": 33,
+          "moves": [
+            "rapid-spin",
+            "swift",
+            "psybeam",
+            "light-screen"
+          ]
+        },
+        {
+          "pokemonId": 342,
+          "level": 34,
+          "moves": [
+            "knock-off",
+            "slash",
+            "protect",
+            "crabhammer"
+          ]
+        },
+        {
+          "pokemonId": 195,
+          "level": 34,
+          "moves": [
+            "body-slam",
+            "yawn",
+            "bulldoze",
+            "water-tackle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "May"
+      },
+      "class": {
+        "en": "Camper"
+      },
+      "team": [
+        {
+          "pokemonId": 262,
+          "level": 35,
+          "moves": [
+            "swagger",
+            "ice-fang",
+            "frost-curse",
+            "crunch"
+          ]
+        },
+        {
+          "pokemonId": 301,
+          "level": 35,
+          "moves": [
+            "feint-attack",
+            "zen-headbutt",
+            "facade",
+            "heal-bell"
+          ]
+        },
+        {
+          "pokemonId": 162,
+          "level": 35,
+          "moves": [
+            "follow-me",
+            "body-slam",
+            "rest",
+            "u-turn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Randa"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 307,
+          "level": 33,
+          "moves": [
+            "drain-punch",
+            "waking-chakra",
+            "bullet-punch",
+            "high-jump-kick"
+          ]
+        },
+        {
+          "pokemonId": 297,
+          "level": 33,
+          "moves": [
+            "karate-chop",
+            "knock-off",
+            "vital-throw",
+            "belly-drum"
+          ]
+        },
+        {
+          "pokemonId": 67,
+          "level": 34,
+          "moves": [
+            "knock-off",
+            "scary-face",
+            "bullet-punch",
+            "leading-blow"
+          ]
+        },
+        {
+          "pokemonId": 57,
+          "level": 34,
+          "moves": [
+            "swagger",
+            "cross-chop",
+            "feint-attack",
+            "thrash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Diana"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 12,
+          "level": 34,
+          "moves": [
+            "sleep-powder",
+            "psybeam",
+            "air-cutter",
+            "bug-buzz"
+          ]
+        },
+        {
+          "pokemonId": 241,
+          "level": 34,
+          "moves": [
+            "stomp",
+            "trailblaze",
+            "headbutt",
+            "zen-headbutt"
+          ]
+        },
+        {
+          "pokemonId": 364,
+          "level": 35,
+          "moves": [
+            "frost-curse",
+            "water-pulse",
+            "aurora-beam",
+            "encore"
+          ]
+        },
+        {
+          "pokemonId": 305,
+          "level": 35,
+          "moves": [
+            "headbutt",
+            "phalanx-guard",
+            "brick-break",
+            "iron-head"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jacob"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 164,
+          "level": 35,
+          "moves": [
+            "air-cutter",
+            "mesmerize",
+            "roost",
+            "air-slash"
+          ]
+        },
+        {
+          "pokemonId": 64,
+          "level": 36,
+          "moves": [
+            "psybeam",
+            "recover",
+            "encore",
+            "psychic"
+          ]
+        },
+        {
+          "pokemonId": 122,
+          "level": 36,
+          "moves": [
+            "reflect",
+            "psybeam",
+            "magical-leaf",
+            "safeguard"
+          ]
+        },
+        {
+          "pokemonId": 308,
+          "level": 36,
+          "moves": [
+            "waking-chakra",
+            "bullet-punch",
+            "high-jump-kick",
+            "mach-punch"
+          ]
+        }
+      ]
+    }
+  ],
+  "56": [
+    {
+      "name": {
+        "en": "Isabelle"
+      },
+      "class": {
+        "en": "Pokémon Breeder"
+      },
+      "team": [
+        {
+          "pokemonId": 148,
+          "level": 36,
+          "moves": [
+            "agility",
+            "body-slam",
+            "water-tackle",
+            "dragon-rush"
+          ]
+        },
+        {
+          "pokemonId": 125,
+          "level": 36,
+          "moves": [
+            "slash",
+            "thunder-punch",
+            "dragon-claw",
+            "volt-switch"
+          ]
+        },
+        {
+          "pokemonId": 269,
+          "level": 37,
+          "moves": [
+            "moonlight",
+            "psybeam",
+            "toxic",
+            "bug-buzz"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Allan"
+      },
+      "class": {
+        "en": "Camper"
+      },
+      "team": [
+        {
+          "pokemonId": 34,
+          "level": 37,
+          "moves": [
+            "bite",
+            "bulldoze",
+            "poison-jab",
+            "toxic"
+          ]
+        },
+        {
+          "pokemonId": 31,
+          "level": 37,
+          "moves": [
+            "snarl",
+            "trailblaze",
+            "sludge-bomb",
+            "helping-hand"
+          ]
+        },
+        {
+          "pokemonId": 28,
+          "level": 37,
+          "moves": [
+            "bulldoze",
+            "agility",
+            "slash",
+            "iron-head"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jim"
+      },
+      "class": {
+        "en": "Pokéfanatic"
+      },
+      "team": [
+        {
+          "pokemonId": 79,
+          "level": 35,
+          "moves": [
+            "water-pulse",
+            "psybeam",
+            "muddy-water",
+            "psychic"
+          ]
+        },
+        {
+          "pokemonId": 79,
+          "level": 35,
+          "moves": [
+            "water-pulse",
+            "psybeam",
+            "muddy-water",
+            "psychic"
+          ]
+        },
+        {
+          "pokemonId": 47,
+          "level": 36,
+          "moves": [
+            "spore",
+            "slash",
+            "growth",
+            "seed-bomb"
+          ]
+        },
+        {
+          "pokemonId": 71,
+          "level": 36,
+          "moves": [
+            "stun-spore",
+            "acid",
+            "knock-off",
+            "seed-bomb"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Alicia"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 326,
+          "level": 36,
+          "moves": [
+            "confuse-ray",
+            "uproar",
+            "power-gem",
+            "psych-up"
+          ]
+        },
+        {
+          "pokemonId": 375,
+          "level": 36,
+          "moves": [
+            "metal-claw",
+            "zen-headbutt",
+            "psychic",
+            "scary-face"
+          ]
+        },
+        {
+          "pokemonId": 65,
+          "level": 37,
+          "moves": [
+            "light-screen",
+            "reflect",
+            "recover",
+            "encore"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Myles"
+      },
+      "class": {
+        "en": "Guitarist"
+      },
+      "team": [
+        {
+          "pokemonId": 310,
+          "level": 37,
+          "moves": [
+            "shock-wave",
+            "snarl",
+            "volt-switch",
+            "hyper-voice"
+          ]
+        },
+        {
+          "pokemonId": 82,
+          "level": 37,
+          "moves": [
+            "water-bomb",
+            "tri-attack",
+            "flash-cannon",
+            "electroshock"
+          ]
+        },
+        {
+          "pokemonId": 26,
+          "level": 38,
+          "moves": [
+            "shock-wave",
+            "water-bomb",
+            "electroshock",
+            "thunderbolt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Carol"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 478,
+          "level": 38,
+          "moves": [
+            "psybeam",
+            "frost-curse",
+            "ice-beam",
+            "confuse-ray"
+          ]
+        },
+        {
+          "pokemonId": 197,
+          "level": 38,
+          "moves": [
+            "confuse-ray",
+            "feint-attack",
+            "moonlight",
+            "skill-swap"
+          ]
+        },
+        {
+          "pokemonId": 354,
+          "level": 38,
+          "moves": [
+            "will-o-wisp",
+            "pain-split",
+            "snarl",
+            "shadow-claw"
+          ]
+        },
+        {
+          "pokemonId": 286,
+          "level": 38,
+          "moves": [
+            "spore-barrage",
+            "mach-punch",
+            "brick-break",
+            "poison-jab"
+          ]
+        }
+      ]
+    }
+  ],
+  "58": [
+    {
+      "name": {
+        "en": "Ethan"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "levelCapId": 5,
+      "team": [
+        {
+          "pokemonId": 286,
+          "level": 40,
+          "moves": [
+            "spore",
+            "mach-punch",
+            "bullet-seed",
+            "spore-barrage"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 26,
+          "level": 40,
+          "moves": [
+            "fake-out",
+            "thunderbolt",
+            "light-screen"
+          ],
+          "item": "magnet"
+        },
+        {
+          "pokemonId": 59,
+          "level": 40,
+          "moves": [
+            "flare-blitz",
+            "wild-charge",
+            "extreme-speed"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 128,
+          "level": 40,
+          "moves": [
+            "double-edge",
+            "zen-headbutt"
+          ],
+          "item": "choice-band"
+        },
+        {
+          "pokemonId": 9,
+          "level": 40,
+          "moves": [
+            "scald",
+            "fake-out",
+            "ice-beam",
+            "aura-sphere"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 352,
+          "level": 40,
+          "moves": [
+            "fake-out",
+            "shadow-sneak",
+            "night-slash",
+            "slash"
+          ],
+          "item": "assault-vest"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Manu"
+      },
+      "class": {
+        "en": "Captain"
+      },
+      "levelCapId": 4,
+      "team": [
+        {
+          "pokemonId": 38,
+          "level": 40,
+          "moves": [
+            "heat-wave",
+            "solar-beam",
+            "volt-switch",
+            "electroshock"
+          ],
+          "item": "expert-belt"
+        },
+        {
+          "pokemonId": 3,
+          "level": 40,
+          "moves": [
+            "earth-power",
+            "sludge-bomb",
+            "weather-ball",
+            "giga-drain"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 157,
+          "level": 40,
+          "moves": [
+            "eruption"
+          ],
+          "item": "choice-scarf"
+        },
+        {
+          "pokemonId": 407,
+          "level": 40,
+          "moves": [
+            "giga-drain",
+            "sludge-bomb",
+            "weather-ball",
+            "extrasensory"
+          ],
+          "item": "petaya-berry"
+        },
+        {
+          "pokemonId": 302,
+          "level": 40,
+          "moves": [
+            "sunny-day",
+            "fake-out",
+            "shadow-sneak",
+            "will-o-wisp"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 244,
+          "level": 40,
+          "moves": [
+            "sacred-fire",
+            "extreme-speed",
+            "bulldoze",
+            "crunch"
+          ],
+          "item": "assault-vest"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Kozuki"
+      },
+      "class": {
+        "en": "AbyssGeneral"
+      },
+      "levelCapId": 6,
+      "team": [
+        {
+          "pokemonId": 297,
+          "level": 40,
+          "moves": [
+            "fake-out",
+            "bullet-punch",
+            "drain-punch"
+          ],
+          "item": "aguav-berry"
+        },
+        {
+          "pokemonId": 217,
+          "level": 40,
+          "moves": [
+            "facade",
+            "drain-punch",
+            "night-slash"
+          ],
+          "item": "flame-orb"
+        },
+        {
+          "pokemonId": 199,
+          "level": 40,
+          "moves": [
+            "flamethrower",
+            "scald",
+            "ice-beam",
+            "slack-off"
+          ],
+          "item": "mago-berry"
+        },
+        {
+          "pokemonId": 365,
+          "level": 40,
+          "moves": [
+            "muddy-water",
+            "ice-beam"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 989,
+          "level": 40,
+          "moves": [
+            "flash-cannon",
+            "thunderbolt",
+            "earth-power",
+            "power-gem"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 979,
+          "level": 40,
+          "moves": [
+            "rage-fist",
+            "drain-punch"
+          ],
+          "item": "choice-scarf"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Willow"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 256,
+          "level": 33,
+          "moves": [
+            "double-kick",
+            "flame-charge",
+            "flame-wheel",
+            "slash"
+          ]
+        },
+        {
+          "pokemonId": 229,
+          "level": 33,
+          "moves": [
+            "bite",
+            "taunt",
+            "mystical-fire",
+            "snarl"
+          ]
+        },
+        {
+          "pokemonId": 323,
+          "level": 34,
+          "moves": [
+            "flame-wheel",
+            "amnesia",
+            "earth-power",
+            "power-gem"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Xariod"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 58,
+          "level": 33,
+          "moves": [
+            "helping-hand",
+            "agility",
+            "snarl",
+            "crunch"
+          ]
+        },
+        {
+          "pokemonId": 93,
+          "level": 33,
+          "moves": [
+            "shadow-sneak",
+            "hex",
+            "frost-curse",
+            "night-shade"
+          ]
+        },
+        {
+          "pokemonId": 350,
+          "level": 34,
+          "moves": [
+            "attract",
+            "water-pulse",
+            "icy-wind",
+            "recover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mabel"
+      },
+      "class": {
+        "en": "Veteran"
+      },
+      "team": [
+        {
+          "pokemonId": 200,
+          "level": 33,
+          "moves": [
+            "power-gem",
+            "hex",
+            "psybeam",
+            "frost-curse"
+          ]
+        },
+        {
+          "pokemonId": 121,
+          "level": 33,
+          "moves": [
+            "rapid-spin",
+            "swift",
+            "psybeam",
+            "light-screen"
+          ]
+        },
+        {
+          "pokemonId": 124,
+          "level": 34,
+          "moves": [
+            "mega-drain",
+            "water-pulse",
+            "frost-curse",
+            "giga-drain"
+          ]
+        },
+        {
+          "pokemonId": 181,
+          "level": 34,
+          "moves": [
+            "charge",
+            "psybeam",
+            "confuse-ray",
+            "power-gem"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ricky"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 305,
+          "level": 33,
+          "moves": [
+            "double-kick",
+            "headbutt",
+            "phalanx-guard",
+            "brick-break"
+          ]
+        },
+        {
+          "pokemonId": 185,
+          "level": 34,
+          "moves": [
+            "ancient-power",
+            "mega-drain",
+            "power-gem",
+            "giga-drain"
+          ]
+        },
+        {
+          "pokemonId": 160,
+          "level": 34,
+          "moves": [
+            "ice-punch",
+            "aqua-jet",
+            "poison-fang",
+            "crunch"
+          ]
+        },
+        {
+          "pokemonId": 130,
+          "level": 34,
+          "moves": [
+            "flail",
+            "bite",
+            "ice-fang",
+            "waterfall"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jeff"
+      },
+      "class": {
+        "en": "Bird Keeper"
+      },
+      "team": [
+        {
+          "pokemonId": 164,
+          "level": 35,
+          "moves": [
+            "air-cutter",
+            "mesmerize",
+            "roost",
+            "air-slash"
+          ]
+        },
+        {
+          "pokemonId": 357,
+          "level": 35,
+          "moves": [
+            "air-cutter",
+            "seed-bomb",
+            "dragon-dance",
+            "dual-wingbeat"
+          ]
+        },
+        {
+          "pokemonId": 277,
+          "level": 36,
+          "moves": [
+            "double-team",
+            "aerial-ace",
+            "agility",
+            "wing-talon"
+          ]
+        },
+        {
+          "pokemonId": 22,
+          "level": 36,
+          "moves": [
+            "spark",
+            "agility",
+            "volt-wings",
+            "drill-peck"
+          ]
+        }
+      ]
+    }
+  ],
+  "59": [
+    {
+      "name": {
+        "en": "Mark"
+      },
+      "class": {
+        "en": "Bug Catcher"
+      },
+      "team": [
+        {
+          "pokemonId": 123,
+          "level": 40,
+          "moves": [
+            "double-team",
+            "wing-talon",
+            "x-scissor",
+            "swords-dance"
+          ]
+        },
+        {
+          "pokemonId": 127,
+          "level": 40,
+          "moves": [
+            "take-down",
+            "x-scissor",
+            "thrash",
+            "swords-dance"
+          ]
+        },
+        {
+          "pokemonId": 214,
+          "level": 41,
+          "moves": [
+            "trailblaze",
+            "brick-break",
+            "x-scissor",
+            "night-slash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Martha"
+      },
+      "class": {
+        "en": "Camper"
+      },
+      "team": [
+        {
+          "pokemonId": 301,
+          "level": 40,
+          "moves": [
+            "zen-headbutt",
+            "facade",
+            "heal-bell",
+            "double-edge"
+          ]
+        },
+        {
+          "pokemonId": 981,
+          "level": 41,
+          "moves": [
+            "agility",
+            "zen-headbutt",
+            "crunch",
+            "baton-pass"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Tina"
+      },
+      "class": {
+        "en": "Hex Maniac"
+      },
+      "team": [
+        {
+          "pokemonId": 478,
+          "level": 41,
+          "moves": [
+            "frost-curse",
+            "ice-beam",
+            "confuse-ray",
+            "hail"
+          ]
+        },
+        {
+          "pokemonId": 429,
+          "level": 41,
+          "moves": [
+            "hex",
+            "mystical-fire",
+            "shadow-ball",
+            "flamethrower"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Herman"
+      },
+      "class": {
+        "en": "Scientist"
+      },
+      "team": [
+        {
+          "pokemonId": 82,
+          "level": 39,
+          "moves": [
+            "water-bomb",
+            "tri-attack",
+            "flash-cannon",
+            "electroshock"
+          ]
+        },
+        {
+          "pokemonId": 137,
+          "level": 39,
+          "moves": [
+            "shock-wave",
+            "signal-beam",
+            "electroshock",
+            "tri-attack"
+          ]
+        },
+        {
+          "pokemonId": 101,
+          "level": 40,
+          "moves": [
+            "self-destruct",
+            "giga-drain",
+            "electroshock",
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 64,
+          "level": 40,
+          "moves": [
+            "recover",
+            "encore",
+            "psychic",
+            "tri-attack"
+          ]
+        },
+        {
+          "pokemonId": 110,
+          "level": 41,
+          "moves": [
+            "self-destruct",
+            "sludge-bomb",
+            "toxic",
+            "explosion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Cooper"
+      },
+      "class": {
+        "en": "Adventurer"
+      },
+      "team": [
+        {
+          "pokemonId": 105,
+          "level": 42,
+          "moves": [
+            "cosmic-slash",
+            "call-owl",
+            "energy-edge",
+            "call-lion"
+          ]
+        },
+        {
+          "pokemonId": 476,
+          "level": 42,
+          "moves": [
+            "power-gem",
+            "electroshock",
+            "sandstorm",
+            "earth-power"
+          ]
+        }
+      ]
+    }
+  ],
+  "61": [
+    {
+      "name": {
+        "en": "Dawson"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 18,
+          "level": 41,
+          "moves": [
+            "twister",
+            "agility",
+            "air-slash",
+            "roost"
+          ]
+        },
+        {
+          "pokemonId": 166,
+          "level": 41,
+          "moves": [
+            "power-up-punch",
+            "ladybug-rush",
+            "baton-pass",
+            "agility"
+          ]
+        },
+        {
+          "pokemonId": 344,
+          "level": 41,
+          "moves": [
+            "freeze-mask",
+            "volt-mask",
+            "earth-power",
+            "flash-cannon"
+          ]
+        }
+      ]
+    }
+  ],
+  "62": [
+    {
+      "name": {
+        "en": "Ashton"
+      },
+      "class": {
+        "en": "Bug Catcher"
+      },
+      "team": [
+        {
+          "pokemonId": 269,
+          "level": 42,
+          "moves": [
+            "psybeam",
+            "toxic",
+            "bug-buzz",
+            "sludge-bomb"
+          ]
+        },
+        {
+          "pokemonId": 469,
+          "level": 42,
+          "moves": [
+            "silver-wind",
+            "ancient-power",
+            "hypnosis",
+            "air-slash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jovan"
+      },
+      "class": {
+        "en": "Pokéfanatic"
+      },
+      "team": [
+        {
+          "pokemonId": 101,
+          "level": 42,
+          "moves": [
+            "self-destruct",
+            "giga-drain",
+            "electroshock",
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 241,
+          "level": 42,
+          "moves": [
+            "headbutt",
+            "zen-headbutt",
+            "milk-drink",
+            "body-slam"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jovi"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 237,
+          "level": 42,
+          "moves": [
+            "bullet-punch",
+            "triple-axel",
+            "drill-run",
+            "mach-punch"
+          ]
+        },
+        {
+          "pokemonId": 67,
+          "level": 42,
+          "moves": [
+            "bullet-punch",
+            "leading-blow",
+            "bulk-up",
+            "shadow-punch"
+          ]
+        },
+        {
+          "pokemonId": 865,
+          "level": 43,
+          "moves": [
+            "knock-off",
+            "detect",
+            "slash",
+            "swords-dance"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Aidan"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 329,
+          "level": 42,
+          "moves": [
+            "dig",
+            "crunch",
+            "dragon-breath",
+            "earth-power"
+          ]
+        },
+        {
+          "pokemonId": 372,
+          "level": 42,
+          "moves": [
+            "crunch",
+            "protect",
+            "dragon-claw",
+            "zen-headbutt"
+          ]
+        },
+        {
+          "pokemonId": 148,
+          "level": 43,
+          "moves": [
+            "body-slam",
+            "water-tackle",
+            "dragon-rush",
+            "safeguard"
+          ]
+        },
+        {
+          "pokemonId": 148,
+          "level": 43,
+          "moves": [
+            "body-slam",
+            "water-tackle",
+            "dragon-rush",
+            "safeguard"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Alicia"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 78,
+          "level": 43,
+          "moves": [
+            "flame-wheel",
+            "icicle-crash",
+            "drill-run",
+            "blaze-kick"
+          ]
+        },
+        {
+          "pokemonId": 310,
+          "level": 44,
+          "moves": [
+            "snarl",
+            "volt-switch",
+            "hyper-voice",
+            "thunderbolt"
+          ]
+        },
+        {
+          "pokemonId": 982,
+          "level": 44,
+          "moves": [
+            "drill-run",
+            "body-slam",
+            "coil",
+            "dragon-rush"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Brice"
+      },
+      "class": {
+        "en": "Guitarist"
+      },
+      "team": [
+        {
+          "pokemonId": 295,
+          "level": 48,
+          "moves": [
+            "snarl",
+            "uproar",
+            "dark-pulse",
+            "confuse-ray"
+          ]
+        },
+        {
+          "pokemonId": 462,
+          "level": 48,
+          "moves": [
+            "tri-attack",
+            "flash-cannon",
+            "electroshock",
+            "volt-switch"
+          ]
+        },
+        {
+          "pokemonId": 26,
+          "level": 48,
+          "moves": [
+            "electroshock",
+            "thunderbolt",
+            "light-screen",
+            "thunder"
+          ]
+        }
+      ]
+    }
+  ],
+  "64": [
+    {
+      "name": {
+        "en": "Leslie"
+      },
+      "class": {
+        "en": "Guitarist"
+      },
+      "team": [
+        {
+          "pokemonId": 82,
+          "level": 44,
+          "moves": [
+            "tri-attack",
+            "flash-cannon",
+            "electroshock",
+            "volt-switch"
+          ]
+        },
+        {
+          "pokemonId": 101,
+          "level": 44,
+          "moves": [
+            "self-destruct",
+            "giga-drain",
+            "electroshock",
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 295,
+          "level": 44,
+          "moves": [
+            "stomp",
+            "snarl",
+            "uproar",
+            "dark-pulse"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Alan"
+      },
+      "class": {
+        "en": "Veteran"
+      },
+      "team": [
+        {
+          "pokemonId": 205,
+          "level": 44,
+          "moves": [
+            "rock-polish",
+            "iron-head",
+            "spikes",
+            "iron-defense"
+          ]
+        },
+        {
+          "pokemonId": 135,
+          "level": 45,
+          "moves": [
+            "thunder-wave",
+            "signal-beam",
+            "electroshock",
+            "volt-switch"
+          ]
+        },
+        {
+          "pokemonId": 342,
+          "level": 45,
+          "moves": [
+            "crabhammer",
+            "crunch",
+            "swords-dance",
+            "night-slash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Steve"
+      },
+      "class": {
+        "en": "Thief"
+      },
+      "team": [
+        {
+          "pokemonId": 97,
+          "level": 44,
+          "moves": [
+            "psybeam",
+            "psych-up",
+            "dream-eater",
+            "frost-curse"
+          ]
+        },
+        {
+          "pokemonId": 20080,
+          "level": 44,
+          "moves": [
+            "crunch",
+            "super-fang",
+            "leaf-blade",
+            "u-turn"
+          ]
+        },
+        {
+          "pokemonId": 89,
+          "level": 45,
+          "moves": [
+            "knock-off",
+            "crunch",
+            "poison-jab",
+            "acid-armor"
+          ]
+        },
+        {
+          "pokemonId": 110,
+          "level": 45,
+          "moves": [
+            "sludge-bomb",
+            "toxic",
+            "explosion",
+            "spikes"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Sasha"
+      },
+      "class": {
+        "en": "Camper"
+      },
+      "team": [
+        {
+          "pokemonId": 471,
+          "level": 46,
+          "moves": [
+            "frost-curse",
+            "hail",
+            "ice-beam",
+            "flash-cannon"
+          ]
+        },
+        {
+          "pokemonId": 53,
+          "level": 46,
+          "moves": [
+            "feint-attack",
+            "slash",
+            "u-turn",
+            "night-slash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Erik"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 338,
+          "level": 46,
+          "moves": [
+            "energy-edge",
+            "rock-hammer",
+            "morning-sun",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 337,
+          "level": 46,
+          "moves": [
+            "radiant-star",
+            "dark-pulse",
+            "moonlight",
+            "shatter-shot"
+          ]
+        },
+        {
+          "pokemonId": 178,
+          "level": 47,
+          "moves": [
+            "electroshock",
+            "radiant-star",
+            "thunderbolt",
+            "roost"
+          ]
+        }
+      ]
+    }
+  ],
+  "66": [
+    {
+      "name": {
+        "en": "Cassian"
+      },
+      "class": {
+        "en": "Captain"
+      },
+      "levelCapId": 8,
+      "team": [
+        {
+          "pokemonId": 186,
+          "level": 50,
+          "moves": [
+            "helping-hand",
+            "muddy-water",
+            "icy-wind",
+            "fake-out"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 272,
+          "level": 50,
+          "moves": [
+            "hydro-pump",
+            "giga-drain",
+            "ice-beam"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 26,
+          "level": 50,
+          "moves": [
+            "fake-out",
+            "thunder",
+            "weather-ball",
+            "light-screen"
+          ],
+          "item": "magnet"
+        },
+        {
+          "pokemonId": 306,
+          "level": 50,
+          "moves": [
+            "follow-me",
+            "phalanx-guard",
+            "iron-head",
+            "bulldoze"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 230,
+          "level": 50,
+          "moves": [
+            "hydro-pump",
+            "ice-beam",
+            "dragon-pulse"
+          ],
+          "item": "petaya-berry"
+        },
+        {
+          "pokemonId": 245,
+          "level": 50,
+          "moves": [
+            "muddy-water",
+            "extrasensory",
+            "ice-beam"
+          ],
+          "item": "assault-vest"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Aimée"
+      },
+      "class": {
+        "en": "AbyssGeneral"
+      },
+      "levelCapId": 9,
+      "team": [
+        {
+          "pokemonId": 987,
+          "level": 50,
+          "moves": [
+            "shadow-ball",
+            "psychic",
+            "mystical-fire",
+            "thunderbolt"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 468,
+          "level": 50,
+          "moves": [
+            "follow-me",
+            "heat-wave",
+            "roost",
+            "air-slash"
+          ],
+          "item": "mago-berry"
+        },
+        {
+          "pokemonId": 169,
+          "level": 50,
+          "moves": [
+            "brave-bird",
+            "u-turn"
+          ],
+          "item": "choice-band"
+        },
+        {
+          "pokemonId": 350,
+          "level": 50,
+          "moves": [
+            "muddy-water",
+            "recover",
+            "toxic",
+            "icy-wind"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 466,
+          "level": 50,
+          "moves": [
+            "akashic-nova"
+          ],
+          "item": "choice-scarf"
+        },
+        {
+          "pokemonId": 257,
+          "level": 50,
+          "moves": [
+            "swords-dance",
+            "high-jump-kick",
+            "blaze-kick",
+            "thunder-punch"
+          ],
+          "item": "wide-lens"
+        }
+      ]
+    }
+  ],
+  "69": [
+    {
+      "name": {
+        "en": "Abbey"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 154,
+          "level": 40,
+          "moves": [
+            "dragon-pulse",
+            "giga-drain",
+            "light-screen",
+            "seed-bomb"
+          ]
+        },
+        {
+          "pokemonId": 329,
+          "level": 41,
+          "moves": [
+            "dig",
+            "crunch",
+            "dragon-breath",
+            "earth-power"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Cooper"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 375,
+          "level": 40,
+          "moves": [
+            "zen-headbutt",
+            "psychic",
+            "scary-face",
+            "iron-defense"
+          ]
+        },
+        {
+          "pokemonId": 64,
+          "level": 40,
+          "moves": [
+            "recover",
+            "encore",
+            "psychic",
+            "tri-attack"
+          ]
+        },
+        {
+          "pokemonId": 326,
+          "level": 41,
+          "moves": [
+            "uproar",
+            "power-gem",
+            "psych-up",
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Steve"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 6,
+          "level": 41,
+          "moves": [
+            "scary-face",
+            "night-slash",
+            "air-slash",
+            "flamethrower"
+          ]
+        },
+        {
+          "pokemonId": 463,
+          "level": 41,
+          "moves": [
+            "iron-head",
+            "rollout",
+            "screech",
+            "body-slam"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Renae"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 308,
+          "level": 41,
+          "moves": [
+            "bullet-punch",
+            "high-jump-kick",
+            "mach-punch",
+            "zen-headbutt"
+          ]
+        },
+        {
+          "pokemonId": 122,
+          "level": 41,
+          "moves": [
+            "psybeam",
+            "magical-leaf",
+            "safeguard",
+            "psychic"
+          ]
+        },
+        {
+          "pokemonId": 282,
+          "level": 42,
+          "moves": [
+            "charm",
+            "calm-mind",
+            "psychic",
+            "confuse-ray"
+          ]
+        },
+        {
+          "pokemonId": 80,
+          "level": 42,
+          "moves": [
+            "water-pulse",
+            "psybeam",
+            "muddy-water",
+            "psychic"
+          ]
+        }
+      ]
+    }
+  ],
+  "70": [
+    {
+      "name": {
+        "en": "Mali"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 28,
+          "level": 46,
+          "moves": [
+            "slash",
+            "iron-head",
+            "swords-dance",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 472,
+          "level": 46,
+          "moves": [
+            "wing-talon",
+            "poison-jab",
+            "x-scissor",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 34,
+          "level": 47,
+          "moves": [
+            "poison-jab",
+            "toxic",
+            "crunch",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 260,
+          "level": 47,
+          "moves": [
+            "protect",
+            "muddy-water",
+            "take-down",
+            "amnesia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Derek"
+      },
+      "class": {
+        "en": "Adventurer"
+      },
+      "team": [
+        {
+          "pokemonId": 332,
+          "level": 47,
+          "moves": [
+            "needle-arm",
+            "sucker-punch",
+            "giga-drain",
+            "cotton-spore"
+          ]
+        },
+        {
+          "pokemonId": 306,
+          "level": 47,
+          "moves": [
+            "phalanx-guard",
+            "brick-break",
+            "iron-head",
+            "follow-me"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Rosalin"
+      },
+      "class": {
+        "en": "Pokémon Breeder"
+      },
+      "team": [
+        {
+          "pokemonId": 189,
+          "level": 48,
+          "moves": [
+            "air-cutter",
+            "rage-powder",
+            "cotton-spore",
+            "giga-drain"
+          ]
+        },
+        {
+          "pokemonId": 284,
+          "level": 47,
+          "moves": [
+            "silver-wind",
+            "giga-drain",
+            "bug-buzz",
+            "agility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Trina"
+      },
+      "class": {
+        "en": "Veteran"
+      },
+      "team": [
+        {
+          "pokemonId": 465,
+          "level": 48,
+          "moves": [
+            "shadow-ball",
+            "ancient-power",
+            "weather-ball",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 112,
+          "level": 48,
+          "moves": [
+            "drill-run",
+            "rock-hammer",
+            "power-up-punch",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 224,
+          "level": 48,
+          "moves": [
+            "ice-beam",
+            "dark-pulse",
+            "hydro-pump",
+            "aura-sphere"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Franklin"
+      },
+      "class": {
+        "en": "Guitarist"
+      },
+      "team": [
+        {
+          "pokemonId": 466,
+          "level": 49,
+          "moves": [
+            "dragon-claw",
+            "volt-switch",
+            "outrage",
+            "wild-charge"
+          ]
+        },
+        {
+          "pokemonId": 295,
+          "level": 49,
+          "moves": [
+            "snarl",
+            "uproar",
+            "dark-pulse",
+            "confuse-ray"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Nob"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 282,
+          "level": 48,
+          "moves": [
+            "calm-mind",
+            "psychic",
+            "confuse-ray",
+            "radiant-star"
+          ]
+        },
+        {
+          "pokemonId": 475,
+          "level": 48,
+          "moves": [
+            "shadow-sneak",
+            "swords-dance",
+            "5-ring-sword",
+            "drain-punch"
+          ]
+        },
+        {
+          "pokemonId": 196,
+          "level": 49,
+          "moves": [
+            "morning-sun",
+            "skill-swap",
+            "psychic",
+            "frost-curse"
+          ]
+        },
+        {
+          "pokemonId": 199,
+          "level": 49,
+          "moves": [
+            "psybeam",
+            "muddy-water",
+            "psychic",
+            "slack-off"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jen"
+      },
+      "class": {
+        "en": "Hex Maniac"
+      },
+      "team": [
+        {
+          "pokemonId": 292,
+          "level": 49,
+          "moves": [
+            "shadow-sneak",
+            "swords-dance",
+            "x-scissor",
+            "will-o-wisp"
+          ]
+        },
+        {
+          "pokemonId": 477,
+          "level": 49,
+          "moves": [
+            "will-o-wisp",
+            "cosmic-slash",
+            "shadow-punch",
+            "energy-edge"
+          ]
+        }
+      ]
+    }
+  ],
+  "72": [
+    {
+      "name": {
+        "en": "Olympia"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "levelCapId": 7,
+      "team": [
+        {
+          "pokemonId": 233,
+          "level": 40,
+          "moves": [
+            "icy-wind",
+            "recover",
+            "tri-attack",
+            "psychic"
+          ],
+          "item": "eviolite"
+        },
+        {
+          "pokemonId": 212,
+          "level": 40,
+          "moves": [
+            "bullet-punch",
+            "x-scissor",
+            "iron-head"
+          ],
+          "item": "metal-coat"
+        },
+        {
+          "pokemonId": 369,
+          "level": 41,
+          "moves": [
+            "head-smash",
+            "waterfall",
+            "shadow-claw",
+            "aqua-jet"
+          ],
+          "item": "choice-band"
+        },
+        {
+          "pokemonId": 467,
+          "level": 41,
+          "moves": [
+            "heat-wave",
+            "scald",
+            "psychic"
+          ],
+          "item": "choice-scarf"
+        },
+        {
+          "pokemonId": 321,
+          "level": 42,
+          "moves": [
+            "scald",
+            "ice-beam",
+            "frost-curse",
+            "hyper-voice"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 303,
+          "level": 42,
+          "moves": [
+            "shadow-sneak",
+            "iron-head",
+            "crunch"
+          ],
+          "item": "rocky-helmet"
+        }
+      ]
+    }
+  ],
+  "74": [
+    {
+      "name": {
+        "en": "Oliver"
+      },
+      "class": {
+        "en": "Hiker"
+      },
+      "team": [
+        {
+          "pokemonId": 76,
+          "level": 53,
+          "moves": [
+            "rock-slide",
+            "earthquake",
+            "explosion",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 232,
+          "level": 53,
+          "moves": [
+            "body-slam",
+            "rock-slide",
+            "earthquake",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 28,
+          "level": 54,
+          "moves": [
+            "iron-head",
+            "swords-dance",
+            "earthquake",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 340,
+          "level": 54,
+          "moves": [
+            "thrash",
+            "earthquake",
+            "rock-slide",
+            "waterfall"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dot"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 9,
+          "level": 53,
+          "moves": [
+            "aura-sphere",
+            "scald",
+            "flip-turn",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 227,
+          "level": 53,
+          "moves": [
+            "drill-peck",
+            "shift-gear",
+            "x-scissor",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 310,
+          "level": 54,
+          "moves": [
+            "hyper-voice",
+            "thunderbolt",
+            "water-bomb",
+            "thunder"
+          ]
+        },
+        {
+          "pokemonId": 78,
+          "level": 54,
+          "moves": [
+            "drill-run",
+            "blaze-kick",
+            "frost-curse",
+            "flare-blitz"
+          ]
+        },
+        {
+          "pokemonId": 71,
+          "level": 55,
+          "moves": [
+            "seed-bomb",
+            "leaf-blade",
+            "poison-jab",
+            "leaf-storm"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jared"
+      },
+      "class": {
+        "en": "Veteran"
+      },
+      "team": [
+        {
+          "pokemonId": 115,
+          "level": 54,
+          "moves": [
+            "crunch",
+            "sucker-punch",
+            "outrage",
+            "double-edge"
+          ]
+        },
+        {
+          "pokemonId": 275,
+          "level": 54,
+          "moves": [
+            "leaf-blade",
+            "sunny-day",
+            "night-slash",
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 317,
+          "level": 55,
+          "moves": [
+            "recover",
+            "muddy-water",
+            "frost-curse",
+            "hydro-pump"
+          ]
+        }
+      ]
+    }
+  ],
+  "76": [
+    {
+      "name": {
+        "en": "Lily"
+      },
+      "class": {
+        "en": "Hex Maniac"
+      },
+      "team": [
+        {
+          "pokemonId": 93,
+          "level": 50,
+          "moves": [
+            "will-o-wisp",
+            "dark-pulse",
+            "shadow-ball",
+            "sludge-bomb"
+          ]
+        },
+        {
+          "pokemonId": 354,
+          "level": 50,
+          "moves": [
+            "snarl",
+            "shadow-claw",
+            "night-slash",
+            "sucker-punch"
+          ]
+        },
+        {
+          "pokemonId": 356,
+          "level": 51,
+          "moves": [
+            "shadow-punch",
+            "shadow-ball",
+            "energy-edge",
+            "pain-split"
+          ]
+        },
+        {
+          "pokemonId": 94,
+          "level": 51,
+          "moves": [
+            "will-o-wisp",
+            "dark-pulse",
+            "shadow-ball",
+            "sludge-bomb"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Trent"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 226,
+          "level": 50,
+          "moves": [
+            "roost",
+            "radiant-star",
+            "hurricane",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 45,
+          "level": 50,
+          "moves": [
+            "giga-drain",
+            "sludge-bomb",
+            "moonlight",
+            "petal-dance"
+          ]
+        },
+        {
+          "pokemonId": 323,
+          "level": 51,
+          "moves": [
+            "curse",
+            "yawn",
+            "flash-cannon",
+            "flamethrower"
+          ]
+        },
+        {
+          "pokemonId": 461,
+          "level": 51,
+          "moves": [
+            "substitute",
+            "kumogakure",
+            "poison-jab",
+            "night-slash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Gertie"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 80,
+          "level": 52,
+          "moves": [
+            "muddy-water",
+            "psychic",
+            "slack-off",
+            "rain-dance"
+          ]
+        },
+        {
+          "pokemonId": 358,
+          "level": 52,
+          "moves": [
+            "chime-boost",
+            "radiant-star",
+            "psychic",
+            "recover"
+          ]
+        },
+        {
+          "pokemonId": 65,
+          "level": 53,
+          "moves": [
+            "encore",
+            "psychic",
+            "tri-attack",
+            "calm-mind"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Pattie"
+      },
+      "class": {
+        "en": "Pokémon Breeder"
+      },
+      "team": [
+        {
+          "pokemonId": 182,
+          "level": 53,
+          "moves": [
+            "psychic",
+            "weird-potion",
+            "potion-bomb",
+            "petal-dance"
+          ]
+        },
+        {
+          "pokemonId": 184,
+          "level": 53,
+          "moves": [
+            "flip-turn",
+            "double-edge",
+            "waterfall",
+            "superpower"
+          ]
+        },
+        {
+          "pokemonId": 242,
+          "level": 54,
+          "moves": [
+            "light-screen",
+            "hyper-voice",
+            "radiant-star",
+            "reflect"
+          ]
+        },
+        {
+          "pokemonId": 136,
+          "level": 54,
+          "moves": [
+            "will-o-wisp",
+            "blaze-kick",
+            "scary-face",
+            "flare-blitz"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Zoe"
+      },
+      "class": {
+        "en": "Lass"
+      },
+      "team": [
+        {
+          "pokemonId": 465,
+          "level": 54,
+          "moves": [
+            "ancient-power",
+            "weather-ball",
+            "leaf-storm",
+            "earth-power"
+          ]
+        },
+        {
+          "pokemonId": 324,
+          "level": 54,
+          "moves": [
+            "iron-defense",
+            "flamethrower",
+            "curse",
+            "heat-wave"
+          ]
+        },
+        {
+          "pokemonId": 197,
+          "level": 55,
+          "moves": [
+            "skill-swap",
+            "foul-play",
+            "screech",
+            "sucker-punch"
+          ]
+        },
+        {
+          "pokemonId": 282,
+          "level": 55,
+          "moves": [
+            "confuse-ray",
+            "radiant-star",
+            "dream-eater",
+            "ad-nihilo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Tatiana"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 308,
+          "level": 53,
+          "moves": [
+            "mach-punch",
+            "zen-headbutt",
+            "darkness-fist",
+            "recover"
+          ]
+        },
+        {
+          "pokemonId": 68,
+          "level": 53,
+          "moves": [
+            "bulk-up",
+            "shadow-punch",
+            "dynamic-punch",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 297,
+          "level": 53,
+          "moves": [
+            "drain-punch",
+            "endure",
+            "reversal",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 475,
+          "level": 54,
+          "moves": [
+            "swords-dance",
+            "5-ring-sword",
+            "drain-punch",
+            "night-slash"
+          ]
+        }
+      ]
+    }
+  ],
+  "79": [
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 168,
+          "level": 59,
+          "moves": [
+            "night-slash",
+            "poison-jab",
+            "leech-life",
+            "megahorn"
+          ]
+        },
+        {
+          "pokemonId": 192,
+          "level": 59,
+          "moves": [
+            "solar-beam",
+            "heat-wave",
+            "leaf-storm",
+            "solar-flame"
+          ]
+        },
+        {
+          "pokemonId": 139,
+          "level": 60,
+          "moves": [
+            "cell-shield",
+            "demonic-rush",
+            "recover",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 468,
+          "level": 60,
+          "moves": [
+            "air-slash",
+            "follow-me",
+            "baton-pass",
+            "wish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 20080,
+          "level": 60,
+          "moves": [
+            "leaf-blade",
+            "u-turn",
+            "sucker-punch",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 171,
+          "level": 60,
+          "moves": [
+            "electroshock",
+            "muddy-water",
+            "frost-curse",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 284,
+          "level": 60,
+          "moves": [
+            "bug-buzz",
+            "agility",
+            "hydro-pump",
+            "hurricane"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 326,
+          "level": 60,
+          "moves": [
+            "psych-up",
+            "rest",
+            "psychic",
+            "calm-mind"
+          ]
+        },
+        {
+          "pokemonId": 232,
+          "level": 60,
+          "moves": [
+            "body-slam",
+            "rock-slide",
+            "earthquake",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 214,
+          "level": 60,
+          "moves": [
+            "thrash",
+            "swords-dance",
+            "megahorn",
+            "close-combat"
+          ]
+        }
+      ]
+    }
+  ],
+  "80": [
+    {
+      "name": {
+        "en": "Aberration"
+      },
+      "class": {
+        "en": "Abyssal"
+      },
+      "levelCapId": 10,
+      "team": [
+        {
+          "pokemonId": 346,
+          "level": 58,
+          "moves": [
+            "leech-seed",
+            "giga-drain",
+            "power-gem",
+            "toxic"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 40,
+          "level": 58,
+          "moves": [
+            "strange-seeds",
+            "rotten-egg",
+            "lullaby",
+            "harvest-party"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 465,
+          "level": 58,
+          "moves": [
+            "phantom-force",
+            "knock-off",
+            "leaf-blade",
+            "shadow-sneak"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 314,
+          "level": 59,
+          "moves": [
+            "summer-tango",
+            "bug-buzz",
+            "psychic",
+            "spring-tango"
+          ],
+          "item": "aguav-berry"
+        },
+        {
+          "pokemonId": 313,
+          "level": 59,
+          "moves": [
+            "quiver-dance",
+            "bug-buzz",
+            "thunderbolt",
+            "life-ballad"
+          ],
+          "item": "mago-berry"
+        },
+        {
+          "pokemonId": 900,
+          "level": 59,
+          "moves": [
+            "stone-axe",
+            "x-scissor",
+            "knock-off",
+            "trailblaze"
+          ],
+          "item": "life-orb"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mathilda"
+      },
+      "class": {
+        "en": "Corrupted"
+      },
+      "levelCapId": 13,
+      "team": [
+        {
+          "pokemonId": 22,
+          "level": 60,
+          "moves": [
+            "brave-bird",
+            "drill-run",
+            "leaf-blade",
+            "wild-charge"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 237,
+          "level": 60,
+          "moves": [
+            "fake-out",
+            "mach-punch",
+            "close-combat",
+            "sucker-punch"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 181,
+          "level": 60,
+          "moves": [
+            "thunderbolt",
+            "crazed-shout",
+            "light-screen",
+            "reflect"
+          ],
+          "item": "light-clay"
+        },
+        {
+          "pokemonId": 68,
+          "level": 60,
+          "moves": [
+            "close-combat",
+            "ice-punch",
+            "mach-punch",
+            "fake-out"
+          ],
+          "item": "flame-orb"
+        },
+        {
+          "pokemonId": 308,
+          "level": 60,
+          "moves": [
+            "close-combat",
+            "darkness-fist"
+          ],
+          "item": "choice-scarf"
+        },
+        {
+          "pokemonId": 243,
+          "level": 60,
+          "moves": [
+            "thunderbolt",
+            "aura-sphere",
+            "substitute",
+            "calm-mind"
+          ],
+          "item": "leftovers"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Olympia"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "levelCapId": 11,
+      "team": [
+        {
+          "pokemonId": 474,
+          "level": 60,
+          "moves": [
+            "tri-attack",
+            "ice-beam",
+            "thunderbolt"
+          ],
+          "item": "choice-specs"
+        },
+        {
+          "pokemonId": 212,
+          "level": 60,
+          "moves": [
+            "bullet-punch",
+            "x-scissor",
+            "iron-head",
+            "swords-dance"
+          ],
+          "item": "metal-coat"
+        },
+        {
+          "pokemonId": 369,
+          "level": 60,
+          "moves": [
+            "head-smash",
+            "phantom-force"
+          ],
+          "item": "choice-band"
+        },
+        {
+          "pokemonId": 149,
+          "level": 60,
+          "moves": [
+            "roost",
+            "dragon-dance",
+            "extreme-speed",
+            "outrage"
+          ]
+        },
+        {
+          "pokemonId": 321,
+          "level": 60,
+          "moves": [
+            "ocean-rave",
+            "freeze-ripple"
+          ],
+          "item": "choice-scarf"
+        },
+        {
+          "pokemonId": 20094,
+          "level": 60,
+          "moves": [
+            "yggdrain",
+            "sucker-punch",
+            "iron-head",
+            "shadow-sneak"
+          ],
+          "item": "assault-vest"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ethan"
+      },
+      "class": {
+        "en": "Pokémon Trainer"
+      },
+      "levelCapId": 12,
+      "team": [
+        {
+          "pokemonId": 286,
+          "level": 60,
+          "moves": [
+            "spore-barrage",
+            "spore",
+            "substitute",
+            "mach-punch"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 20081,
+          "level": 60,
+          "moves": [
+            "fake-out",
+            "thunderbolt",
+            "light-screen",
+            "aura-sphere"
+          ],
+          "item": "magnet"
+        },
+        {
+          "pokemonId": 59,
+          "level": 60,
+          "moves": [
+            "flare-blitz",
+            "extreme-speed",
+            "wild-charge"
+          ],
+          "item": "mago-berry"
+        },
+        {
+          "pokemonId": 330,
+          "level": 60,
+          "moves": [
+            "bug-buzz",
+            "earth-power",
+            "dragon-pulse",
+            "flamethrower"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 9,
+          "level": 60,
+          "moves": [
+            "fake-out",
+            "scald",
+            "aura-sphere",
+            "ice-beam"
+          ],
+          "item": "rocky-helmet"
+        },
+        {
+          "pokemonId": 20093,
+          "level": 60,
+          "moves": [
+            "yggdraslash",
+            "shadow-sneak",
+            "sucker-punch",
+            "power-up-punch"
+          ],
+          "item": "assault-vest"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 254,
+          "level": 55,
+          "moves": [
+            "double-team",
+            "seed-bomb",
+            "dragon-pulse",
+            "u-turn"
+          ]
+        },
+        {
+          "pokemonId": 127,
+          "level": 56,
+          "moves": [
+            "thrash",
+            "swords-dance",
+            "superpower",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 38,
+          "level": 56,
+          "moves": [
+            "nasty-plot",
+            "heat-wave",
+            "hypnosis",
+            "divine-storm"
+          ]
+        },
+        {
+          "pokemonId": 369,
+          "level": 56,
+          "moves": [
+            "frost-curse",
+            "waterfall",
+            "shatter-shot",
+            "phantom-force"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 182,
+          "level": 55,
+          "moves": [
+            "psychic",
+            "weird-potion",
+            "potion-bomb",
+            "petal-dance"
+          ]
+        },
+        {
+          "pokemonId": 26,
+          "level": 55,
+          "moves": [
+            "electroshock",
+            "thunderbolt",
+            "light-screen",
+            "thunder"
+          ]
+        },
+        {
+          "pokemonId": 171,
+          "level": 56,
+          "moves": [
+            "electroshock",
+            "muddy-water",
+            "frost-curse",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 136,
+          "level": 56,
+          "moves": [
+            "will-o-wisp",
+            "blaze-kick",
+            "scary-face",
+            "flare-blitz"
+          ]
+        },
+        {
+          "pokemonId": 344,
+          "level": 57,
+          "moves": [
+            "flash-cannon",
+            "reflect",
+            "light-screen",
+            "earthquake"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 186,
+          "level": 56,
+          "moves": [
+            "earth-power",
+            "hydro-pump",
+            "extrasensory",
+            "frost-curse"
+          ]
+        },
+        {
+          "pokemonId": 135,
+          "level": 56,
+          "moves": [
+            "signal-beam",
+            "electroshock",
+            "volt-switch",
+            "thunder"
+          ]
+        },
+        {
+          "pokemonId": 407,
+          "level": 57,
+          "moves": [
+            "sludge-bomb",
+            "petal-dance",
+            "aromatherapy",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 301,
+          "level": 57,
+          "moves": [
+            "heal-bell",
+            "double-edge",
+            "psychic",
+            "sucker-punch"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 335,
+          "level": 56,
+          "moves": [
+            "detect",
+            "x-scissor",
+            "swords-dance",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 336,
+          "level": 56,
+          "moves": [
+            "swords-dance",
+            "crunch",
+            "sludge-bomb",
+            "sucker-punch"
+          ]
+        },
+        {
+          "pokemonId": 162,
+          "level": 57,
+          "moves": [
+            "u-turn",
+            "baton-pass",
+            "sucker-punch",
+            "double-edge"
+          ]
+        },
+        {
+          "pokemonId": 205,
+          "level": 58,
+          "moves": [
+            "spikes",
+            "iron-defense",
+            "first-impression",
+            "explosion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 356,
+          "level": 55,
+          "moves": [
+            "shadow-punch",
+            "shadow-ball",
+            "energy-edge",
+            "pain-split"
+          ]
+        },
+        {
+          "pokemonId": 103,
+          "level": 55,
+          "moves": [
+            "earth-power",
+            "weather-ball",
+            "solar-beam",
+            "shatter-shot"
+          ]
+        },
+        {
+          "pokemonId": 106,
+          "level": 55,
+          "moves": [
+            "low-kick",
+            "reversal",
+            "high-jump-kick",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 134,
+          "level": 57,
+          "moves": [
+            "acid-armor",
+            "muddy-water",
+            "frost-curse",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 357,
+          "level": 57,
+          "moves": [
+            "dual-wingbeat",
+            "synthesis",
+            "solar-blade",
+            "outrage"
+          ]
+        },
+        {
+          "pokemonId": 291,
+          "level": 57,
+          "moves": [
+            "slash",
+            "swords-dance",
+            "x-scissor",
+            "baton-pass"
+          ]
+        },
+        {
+          "pokemonId": 306,
+          "level": 58,
+          "moves": [
+            "iron-head",
+            "follow-me",
+            "wild-charge",
+            "rock-polish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 192,
+          "level": 57,
+          "moves": [
+            "solar-beam",
+            "heat-wave",
+            "leaf-storm",
+            "solar-flame"
+          ]
+        },
+        {
+          "pokemonId": 229,
+          "level": 57,
+          "moves": [
+            "flamethrower",
+            "nasty-plot",
+            "heat-wave",
+            "dark-pulse"
+          ]
+        },
+        {
+          "pokemonId": 51,
+          "level": 57,
+          "moves": [
+            "sandstorm",
+            "rock-slide",
+            "earthquake",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 338,
+          "level": 58,
+          "moves": [
+            "rock-hammer",
+            "morning-sun",
+            "stone-edge",
+            "shell-smash"
+          ]
+        }
+      ]
+    }
+  ],
+  "85": [
+    {
+      "name": {
+        "en": "Blanche"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 260,
+          "level": 58,
+          "moves": [
+            "take-down",
+            "amnesia",
+            "hydro-pump",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 182,
+          "level": 58,
+          "moves": [
+            "psychic",
+            "weird-potion",
+            "potion-bomb",
+            "petal-dance"
+          ]
+        },
+        {
+          "pokemonId": 219,
+          "level": 59,
+          "moves": [
+            "body-slam",
+            "recover",
+            "earth-power",
+            "fire-blast"
+          ]
+        },
+        {
+          "pokemonId": 310,
+          "level": 59,
+          "moves": [
+            "hyper-voice",
+            "thunderbolt",
+            "water-bomb",
+            "thunder"
+          ]
+        },
+        {
+          "pokemonId": 317,
+          "level": 60,
+          "moves": [
+            "recover",
+            "muddy-water",
+            "frost-curse",
+            "hydro-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Lukas"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 71,
+          "level": 59,
+          "moves": [
+            "seed-bomb",
+            "leaf-blade",
+            "poison-jab",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 51,
+          "level": 59,
+          "moves": [
+            "sandstorm",
+            "rock-slide",
+            "earthquake",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 226,
+          "level": 60,
+          "moves": [
+            "radiant-star",
+            "hurricane",
+            "hydro-pump",
+            "azure-flood"
+          ]
+        },
+        {
+          "pokemonId": 469,
+          "level": 60,
+          "moves": [
+            "hypnosis",
+            "air-slash",
+            "extrasensory",
+            "bug-buzz"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Jill"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 297,
+          "level": 61,
+          "moves": [
+            "endure",
+            "reversal",
+            "close-combat",
+            "seismic-toss"
+          ]
+        },
+        {
+          "pokemonId": 257,
+          "level": 62,
+          "moves": [
+            "swords-dance",
+            "bulk-up",
+            "close-combat",
+            "flare-blitz"
+          ]
+        },
+        {
+          "pokemonId": 107,
+          "level": 62,
+          "moves": [
+            "mega-punch",
+            "counter",
+            "dynamic-punch",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Gerald"
+      },
+      "class": {
+        "en": "Adventurer"
+      },
+      "team": [
+        {
+          "pokemonId": 344,
+          "level": 62,
+          "moves": [
+            "flash-cannon",
+            "reflect",
+            "light-screen",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 338,
+          "level": 62,
+          "moves": [
+            "rock-hammer",
+            "morning-sun",
+            "stone-edge",
+            "shell-smash"
+          ]
+        },
+        {
+          "pokemonId": 354,
+          "level": 63,
+          "moves": [
+            "shadow-claw",
+            "night-slash",
+            "sucker-punch",
+            "phantom-force"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Marion"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 65,
+          "level": 62,
+          "moves": [
+            "encore",
+            "psychic",
+            "tri-attack",
+            "calm-mind"
+          ]
+        },
+        {
+          "pokemonId": 199,
+          "level": 62,
+          "moves": [
+            "muddy-water",
+            "psychic",
+            "slack-off",
+            "nasty-plot"
+          ]
+        },
+        {
+          "pokemonId": 122,
+          "level": 63,
+          "moves": [
+            "safeguard",
+            "psychic",
+            "trick",
+            "baton-pass"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 465,
+          "level": 64,
+          "moves": [
+            "weather-ball",
+            "leaf-storm",
+            "earth-power",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 260,
+          "level": 64,
+          "moves": [
+            "amnesia",
+            "hydro-pump",
+            "earthquake",
+            "flip-turn"
+          ]
+        },
+        {
+          "pokemonId": 78,
+          "level": 65,
+          "moves": [
+            "drill-run",
+            "blaze-kick",
+            "frost-curse",
+            "flare-blitz"
+          ]
+        },
+        {
+          "pokemonId": 310,
+          "level": 65,
+          "moves": [
+            "hyper-voice",
+            "thunderbolt",
+            "water-bomb",
+            "thunder"
+          ]
+        }
+      ]
+    }
+  ],
+  "87": [
+    {
+      "name": {
+        "en": "Rylee"
+      },
+      "class": {
+        "en": "Painter"
+      },
+      "team": [
+        {
+          "pokemonId": 45,
+          "level": 62,
+          "moves": [
+            "giga-drain",
+            "sludge-bomb",
+            "moonlight",
+            "petal-dance"
+          ]
+        },
+        {
+          "pokemonId": 73,
+          "level": 62,
+          "moves": [
+            "poison-jab",
+            "giga-drain",
+            "hydro-pump",
+            "sludge-bomb"
+          ]
+        },
+        {
+          "pokemonId": 38,
+          "level": 63,
+          "moves": [
+            "nasty-plot",
+            "heat-wave",
+            "hypnosis",
+            "divine-storm"
+          ]
+        },
+        {
+          "pokemonId": 277,
+          "level": 63,
+          "moves": [
+            "agility",
+            "wing-talon",
+            "endeavor",
+            "brave-bird"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Lark"
+      },
+      "class": {
+        "en": "Hex Maniac"
+      },
+      "team": [
+        {
+          "pokemonId": 356,
+          "level": 63,
+          "moves": [
+            "shadow-punch",
+            "shadow-ball",
+            "energy-edge",
+            "pain-split"
+          ]
+        },
+        {
+          "pokemonId": 477,
+          "level": 63,
+          "moves": [
+            "energy-edge",
+            "pain-split",
+            "soul-trade",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 94,
+          "level": 63,
+          "moves": [
+            "dark-pulse",
+            "shadow-ball",
+            "sludge-bomb",
+            "dream-eater"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Haven"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 28,
+          "level": 63,
+          "moves": [
+            "iron-head",
+            "swords-dance",
+            "earthquake",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 407,
+          "level": 63,
+          "moves": [
+            "sludge-bomb",
+            "petal-dance",
+            "aromatherapy",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 9,
+          "level": 64,
+          "moves": [
+            "scald",
+            "flip-turn",
+            "hydro-pump",
+            "rain-dance"
+          ]
+        }
+      ]
+    }
+  ],
+  "89": [
+    {
+      "name": {
+        "en": "Simon"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 326,
+          "level": 63,
+          "moves": [
+            "psych-up",
+            "rest",
+            "psychic",
+            "calm-mind"
+          ]
+        },
+        {
+          "pokemonId": 196,
+          "level": 64,
+          "moves": [
+            "skill-swap",
+            "psychic",
+            "frost-curse",
+            "calm-mind"
+          ]
+        },
+        {
+          "pokemonId": 475,
+          "level": 64,
+          "moves": [
+            "drain-punch",
+            "night-slash",
+            "shogun-decoy",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Lewis"
+      },
+      "class": {
+        "en": "Karateka"
+      },
+      "team": [
+        {
+          "pokemonId": 68,
+          "level": 65,
+          "moves": [
+            "dynamic-punch",
+            "stone-edge",
+            "titan-killer",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 237,
+          "level": 65,
+          "moves": [
+            "drill-run",
+            "mach-punch",
+            "sucker-punch",
+            "close-combat"
+          ]
+        }
+      ]
+    }
+  ],
+  "90": [
+    {
+      "name": {
+        "en": "Kitt"
+      },
+      "class": {
+        "en": "Nephilim"
+      },
+      "levelCapId": 15,
+      "team": [
+        {
+          "pokemonId": 248,
+          "level": 65,
+          "moves": [
+            "rock-slide",
+            "fire-punch",
+            "crunch",
+            "dragon-dance"
+          ],
+          "item": "lum-berry"
+        },
+        {
+          "pokemonId": 344,
+          "level": 65,
+          "moves": [
+            "earth-power",
+            "flash-cannon",
+            "reflect",
+            "light-screen"
+          ],
+          "item": "light-clay"
+        },
+        {
+          "pokemonId": 985,
+          "level": 65,
+          "moves": [
+            "fake-out",
+            "helping-hand",
+            "psychic",
+            "icy-wind"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 94,
+          "level": 65,
+          "moves": [
+            "shadow-ball",
+            "sludge-bomb"
+          ],
+          "item": "choice-specs"
+        },
+        {
+          "pokemonId": 101,
+          "level": 65,
+          "moves": [
+            "giga-drain",
+            "thunderbolt",
+            "electroweb"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 376,
+          "level": 65,
+          "moves": [
+            "meteor-mash",
+            "zen-headbutt",
+            "ice-punch",
+            "bullet-punch"
+          ],
+          "item": "life-orb"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Lixin"
+      },
+      "class": {
+        "en": "Corrupted"
+      },
+      "levelCapId": 14,
+      "team": [
+        {
+          "pokemonId": 362,
+          "level": 65,
+          "moves": [
+            "super-fang",
+            "icy-wind",
+            "helping-hand",
+            "toxic"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 478,
+          "level": 65,
+          "moves": [
+            "blizzard"
+          ],
+          "item": "choice-specs"
+        },
+        {
+          "pokemonId": 124,
+          "level": 65,
+          "moves": [
+            "scald",
+            "blizzard",
+            "giga-drain"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 473,
+          "level": 65,
+          "moves": [
+            "stone-edge",
+            "icicle-crash",
+            "ice-shard",
+            "bulldoze"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 143,
+          "level": 65,
+          "moves": [
+            "body-slam",
+            "slack-off",
+            "power-up-punch",
+            "curse"
+          ],
+          "item": "aguav-berry"
+        },
+        {
+          "pokemonId": 78,
+          "level": 65,
+          "moves": [
+            "flare-blitz",
+            "icicle-crash",
+            "wild-charge"
+          ],
+          "item": "expert-belt"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dusty"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 289,
+          "level": 62,
+          "moves": [
+            "drain-punch",
+            "double-edge",
+            "earthquake",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 282,
+          "level": 63,
+          "moves": [
+            "radiant-star",
+            "dream-eater",
+            "ad-nihilo",
+            "royal-order"
+          ]
+        },
+        {
+          "pokemonId": 254,
+          "level": 63,
+          "moves": [
+            "seed-bomb",
+            "dragon-pulse",
+            "u-turn",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 321,
+          "level": 64,
+          "moves": [
+            "ice-beam",
+            "ocean-rave",
+            "water-spout",
+            "freeze-ripple"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Danielle"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 229,
+          "level": 63,
+          "moves": [
+            "flamethrower",
+            "nasty-plot",
+            "heat-wave",
+            "dark-pulse"
+          ]
+        },
+        {
+          "pokemonId": 99,
+          "level": 64,
+          "moves": [
+            "iron-head",
+            "swords-dance",
+            "cross-chop",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 103,
+          "level": 64,
+          "moves": [
+            "earth-power",
+            "weather-ball",
+            "solar-beam",
+            "shatter-shot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Felicia"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 22,
+          "level": 63,
+          "moves": [
+            "drill-peck",
+            "drill-run",
+            "wild-charge",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 470,
+          "level": 64,
+          "moves": [
+            "sunny-day",
+            "leaf-blade",
+            "swords-dance",
+            "solar-blade"
+          ]
+        },
+        {
+          "pokemonId": 157,
+          "level": 64,
+          "moves": [
+            "extrasensory",
+            "flamethrower",
+            "dark-pulse",
+            "heat-wave"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Axel"
+      },
+      "class": {
+        "en": "Bird Keeper"
+      },
+      "team": [
+        {
+          "pokemonId": 227,
+          "level": 63,
+          "moves": [
+            "drill-peck",
+            "shift-gear",
+            "x-scissor",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 472,
+          "level": 63,
+          "moves": [
+            "poison-jab",
+            "x-scissor",
+            "earthquake",
+            "swords-dance"
+          ]
+        },
+        {
+          "pokemonId": 164,
+          "level": 64,
+          "moves": [
+            "air-slash",
+            "psychic",
+            "dream-eater",
+            "hurricane"
+          ]
+        },
+        {
+          "pokemonId": 178,
+          "level": 64,
+          "moves": [
+            "thunderbolt",
+            "roost",
+            "hurricane",
+            "meteor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 3,
+          "level": 64,
+          "moves": [
+            "synthesis",
+            "sludge-bomb",
+            "solar-beam",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 136,
+          "level": 64,
+          "moves": [
+            "will-o-wisp",
+            "blaze-kick",
+            "scary-face",
+            "flare-blitz"
+          ]
+        },
+        {
+          "pokemonId": 227,
+          "level": 65,
+          "moves": [
+            "drill-peck",
+            "shift-gear",
+            "x-scissor",
+            "brave-bird"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 119,
+          "level": 64,
+          "moves": [
+            "waterfall",
+            "flip-turn",
+            "megahorn",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 24,
+          "level": 64,
+          "moves": [
+            "toxic",
+            "sucker-punch",
+            "megalodive",
+            "gunk-shot"
+          ]
+        },
+        {
+          "pokemonId": 71,
+          "level": 65,
+          "moves": [
+            "seed-bomb",
+            "leaf-blade",
+            "poison-jab",
+            "leaf-storm"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 91,
+          "level": 64,
+          "moves": [
+            "iron-defense",
+            "ice-beam",
+            "hydro-pump",
+            "shell-smash"
+          ]
+        },
+        {
+          "pokemonId": 162,
+          "level": 64,
+          "moves": [
+            "u-turn",
+            "baton-pass",
+            "sucker-punch",
+            "double-edge"
+          ]
+        },
+        {
+          "pokemonId": 232,
+          "level": 65,
+          "moves": [
+            "body-slam",
+            "rock-slide",
+            "earthquake",
+            "stone-edge"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 105,
+          "level": 64,
+          "moves": [
+            "call-lion",
+            "primal-drums",
+            "earthquake",
+            "call-allies"
+          ]
+        },
+        {
+          "pokemonId": 134,
+          "level": 64,
+          "moves": [
+            "acid-armor",
+            "muddy-water",
+            "frost-curse",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 357,
+          "level": 65,
+          "moves": [
+            "dual-wingbeat",
+            "synthesis",
+            "solar-blade",
+            "outrage"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 900,
+          "level": 64,
+          "moves": [
+            "stone-axe",
+            "rock-slide",
+            "swords-dance",
+            "stone-edge"
+          ]
+        },
+        {
+          "pokemonId": 219,
+          "level": 64,
+          "moves": [
+            "recover",
+            "earth-power",
+            "fire-blast",
+            "shatter-shot"
+          ]
+        },
+        {
+          "pokemonId": 476,
+          "level": 65,
+          "moves": [
+            "electroshock",
+            "sandstorm",
+            "earth-power",
+            "shatter-shot"
+          ]
+        }
+      ]
+    }
+  ],
+  "97": [
+    {
+      "name": {
+        "en": "Zinnia"
+      },
+      "class": {
+        "en": "Lorekeeper"
+      },
+      "optional": true,
+      "team": [
+        {
+          "pokemonId": 295,
+          "level": 60,
+          "moves": [
+            "boomburst",
+            "flamethrower",
+            "ice-beam",
+            "thunderbolt"
+          ],
+          "item": "expert-belt"
+        },
+        {
+          "pokemonId": 230,
+          "level": 60,
+          "moves": [
+            "hydro-pump",
+            "dragon-pulse",
+            "ice-beam",
+            "sludge-bomb"
+          ],
+          "item": "scope-lens"
+        },
+        {
+          "pokemonId": 334,
+          "level": 60,
+          "moves": [
+            "toxic",
+            "protect",
+            "roost",
+            "dragon-pulse"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 149,
+          "level": 60,
+          "moves": [
+            "extreme-speed",
+            "outrage",
+            "fire-punch",
+            "thunder-punch"
+          ]
+        },
+        {
+          "pokemonId": 330,
+          "level": 60,
+          "moves": [
+            "quiver-dance",
+            "dragon-pulse",
+            "earth-power",
+            "bug-buzz"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 373,
+          "level": 60,
+          "moves": [
+            "dragon-dance",
+            "outrage",
+            "earthquake",
+            "iron-head"
+          ],
+          "item": "lum-berry"
+        }
+      ]
+    }
+  ],
+  "99": [
+    {
+      "name": {
+        "en": "Asher"
+      },
+      "class": {
+        "en": "Lost Soul"
+      },
+      "team": [
+        {
+          "pokemonId": 18,
+          "level": 83,
+          "moves": [
+            "air-slash",
+            "roost",
+            "hurricane",
+            "heat-wave"
+          ]
+        },
+        {
+          "pokemonId": 282,
+          "level": 83,
+          "moves": [
+            "radiant-star",
+            "dream-eater",
+            "ad-nihilo",
+            "royal-order"
+          ]
+        },
+        {
+          "pokemonId": 467,
+          "level": 83,
+          "moves": [
+            "flamethrower",
+            "dark-pulse",
+            "fire-blast",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 468,
+          "level": 83,
+          "moves": [
+            "air-slash",
+            "follow-me",
+            "baton-pass",
+            "wish"
+          ]
+        },
+        {
+          "pokemonId": 224,
+          "level": 83,
+          "moves": [
+            "dark-pulse",
+            "hydro-pump",
+            "aura-sphere",
+            "hyper-beam"
+          ]
+        },
+        {
+          "pokemonId": 466,
+          "level": 83,
+          "moves": [
+            "wild-charge",
+            "akashic-nova",
+            "limit-break",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Gwenda"
+      },
+      "class": {
+        "en": "Combat Girl"
+      },
+      "team": [
+        {
+          "pokemonId": 308,
+          "level": 65,
+          "moves": [
+            "zen-headbutt",
+            "darkness-fist",
+            "recover",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 83,
+          "level": 65,
+          "moves": [
+            "swords-dance",
+            "leaf-blade",
+            "agility",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 297,
+          "level": 65,
+          "moves": [
+            "endure",
+            "reversal",
+            "close-combat",
+            "seismic-toss"
+          ]
+        },
+        {
+          "pokemonId": 68,
+          "level": 65,
+          "moves": [
+            "dynamic-punch",
+            "stone-edge",
+            "titan-killer",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Elliot"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 192,
+          "level": 65,
+          "moves": [
+            "solar-beam",
+            "heat-wave",
+            "leaf-storm",
+            "solar-flame"
+          ]
+        },
+        {
+          "pokemonId": 351,
+          "level": 65,
+          "moves": [
+            "hydro-pump",
+            "hyper-voice",
+            "radiant-star",
+            "hurricane"
+          ]
+        },
+        {
+          "pokemonId": 136,
+          "level": 65,
+          "moves": [
+            "will-o-wisp",
+            "blaze-kick",
+            "scary-face",
+            "flare-blitz"
+          ]
+        },
+        {
+          "pokemonId": 277,
+          "level": 65,
+          "moves": [
+            "agility",
+            "wing-talon",
+            "endeavor",
+            "brave-bird"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Ronald"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 80,
+          "level": 65,
+          "moves": [
+            "muddy-water",
+            "psychic",
+            "slack-off",
+            "rain-dance"
+          ]
+        },
+        {
+          "pokemonId": 65,
+          "level": 65,
+          "moves": [
+            "encore",
+            "psychic",
+            "tri-attack",
+            "calm-mind"
+          ]
+        },
+        {
+          "pokemonId": 358,
+          "level": 65,
+          "moves": [
+            "chime-boost",
+            "radiant-star",
+            "psychic",
+            "recover"
+          ]
+        },
+        {
+          "pokemonId": 164,
+          "level": 65,
+          "moves": [
+            "air-slash",
+            "psychic",
+            "dream-eater",
+            "hurricane"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Claudia"
+      },
+      "class": {
+        "en": "Ace Trainer"
+      },
+      "team": [
+        {
+          "pokemonId": 40,
+          "level": 66,
+          "moves": [
+            "high-horsepower",
+            "heal",
+            "harvest-party",
+            "double-edge"
+          ]
+        },
+        {
+          "pokemonId": 78,
+          "level": 66,
+          "moves": [
+            "drill-run",
+            "blaze-kick",
+            "frost-curse",
+            "flare-blitz"
+          ]
+        },
+        {
+          "pokemonId": 286,
+          "level": 66,
+          "moves": [
+            "poison-jab",
+            "drain-punch",
+            "seed-bomb",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Margie"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 282,
+          "level": 65,
+          "moves": [
+            "radiant-star",
+            "dream-eater",
+            "ad-nihilo",
+            "royal-order"
+          ]
+        },
+        {
+          "pokemonId": 160,
+          "level": 65,
+          "moves": [
+            "poison-jab",
+            "thrash",
+            "waterfall",
+            "superpower"
+          ]
+        },
+        {
+          "pokemonId": 73,
+          "level": 65,
+          "moves": [
+            "poison-jab",
+            "giga-drain",
+            "hydro-pump",
+            "sludge-bomb"
+          ]
+        },
+        {
+          "pokemonId": 467,
+          "level": 65,
+          "moves": [
+            "flamethrower",
+            "dark-pulse",
+            "fire-blast",
+            "hydro-pump"
+          ]
+        }
+      ]
+    }
+  ],
+  "101": [
+    {
+      "name": {
+        "en": "Leta"
+      },
+      "class": {
+        "en": "Hex Maniac"
+      },
+      "team": [
+        {
+          "pokemonId": 465,
+          "level": 66,
+          "moves": [
+            "weather-ball",
+            "leaf-storm",
+            "earth-power",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 354,
+          "level": 66,
+          "moves": [
+            "shadow-claw",
+            "night-slash",
+            "sucker-punch",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 94,
+          "level": 66,
+          "moves": [
+            "dark-pulse",
+            "shadow-ball",
+            "sludge-bomb",
+            "dream-eater"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Andrew"
+      },
+      "class": {
+        "en": "Bird Keeper"
+      },
+      "team": [
+        {
+          "pokemonId": 227,
+          "level": 66,
+          "moves": [
+            "drill-peck",
+            "shift-gear",
+            "x-scissor",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 85,
+          "level": 66,
+          "moves": [
+            "drill-peck",
+            "high-horsepower",
+            "thrash",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 279,
+          "level": 67,
+          "moves": [
+            "air-slash",
+            "roost",
+            "hurricane",
+            "hydro-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Tera"
+      },
+      "class": {
+        "en": "Psychic"
+      },
+      "team": [
+        {
+          "pokemonId": 202,
+          "level": 66,
+          "moves": [
+            "psychic",
+            "foul-play",
+            "wobbushield",
+            "wish"
+          ]
+        },
+        {
+          "pokemonId": 122,
+          "level": 66,
+          "moves": [
+            "safeguard",
+            "psychic",
+            "trick",
+            "baton-pass"
+          ]
+        },
+        {
+          "pokemonId": 376,
+          "level": 67,
+          "moves": [
+            "iron-defense",
+            "bullet-punch",
+            "meteor-mash",
+            "agility"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Richard"
+      },
+      "class": {
+        "en": "Guitarist"
+      },
+      "team": [
+        {
+          "pokemonId": 20081,
+          "level": 67,
+          "moves": [
+            "light-screen",
+            "thunder",
+            "wild-charge",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 462,
+          "level": 67,
+          "moves": [
+            "electroshock",
+            "volt-switch",
+            "light-screen",
+            "thunder"
+          ]
+        },
+        {
+          "pokemonId": 466,
+          "level": 67,
+          "moves": [
+            "wild-charge",
+            "akashic-nova",
+            "limit-break",
+            "close-combat"
+          ]
+        }
+      ]
+    }
+  ],
+  "103": [
+    {
+      "name": {
+        "en": "Gutrune"
+      },
+      "class": {
+        "en": "Captain"
+      },
+      "levelCapId": 16,
+      "team": [
+        {
+          "pokemonId": 475,
+          "level": 70,
+          "moves": [
+            "shogun-decoy",
+            "5-ring-sword",
+            "close-combat",
+            "zen-headbutt"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 24,
+          "level": 70,
+          "moves": [
+            "megalodive",
+            "sucker-punch",
+            "gunk-shot"
+          ]
+        },
+        {
+          "pokemonId": 317,
+          "level": 70,
+          "moves": [
+            "scald",
+            "ice-beam",
+            "sludge-bomb"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 242,
+          "level": 70,
+          "moves": [
+            "star-drop",
+            "reflect",
+            "light-screen"
+          ],
+          "item": "light-clay"
+        },
+        {
+          "pokemonId": 359,
+          "level": 70,
+          "moves": [
+            "toxic-reap",
+            "sucker-punch",
+            "zen-headbutt",
+            "night-slash"
+          ],
+          "item": "scope-lens"
+        },
+        {
+          "pokemonId": 282,
+          "level": 70,
+          "moves": [
+            "ad-nihilo",
+            "psychic",
+            "aura-sphere"
+          ],
+          "item": "life-orb"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Orla"
+      },
+      "class": {
+        "en": "Painter"
+      },
+      "team": [
+        {
+          "pokemonId": 131,
+          "level": 68,
+          "moves": [
+            "rain-dance",
+            "frost-curse",
+            "ice-beam",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 168,
+          "level": 68,
+          "moves": [
+            "night-slash",
+            "poison-jab",
+            "leech-life",
+            "megahorn"
+          ]
+        },
+        {
+          "pokemonId": 407,
+          "level": 68,
+          "moves": [
+            "sludge-bomb",
+            "petal-dance",
+            "aromatherapy",
+            "leaf-storm"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Mattew"
+      },
+      "class": {
+        "en": "Ranger"
+      },
+      "team": [
+        {
+          "pokemonId": 210,
+          "level": 67,
+          "moves": [
+            "crunch",
+            "submission",
+            "double-edge",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 141,
+          "level": 67,
+          "moves": [
+            "night-slash",
+            "scythe-dance",
+            "slash-rampage",
+            "leech-life"
+          ]
+        },
+        {
+          "pokemonId": 310,
+          "level": 68,
+          "moves": [
+            "hyper-voice",
+            "thunderbolt",
+            "water-bomb",
+            "thunder"
+          ]
+        },
+        {
+          "pokemonId": 336,
+          "level": 68,
+          "moves": [
+            "swords-dance",
+            "crunch",
+            "sludge-bomb",
+            "sucker-punch"
+          ]
+        }
+      ]
+    }
+  ],
+  "108": [
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 121,
+          "level": 70,
+          "moves": [
+            "power-gem",
+            "psychic",
+            "hydro-pump",
+            "recover"
+          ]
+        },
+        {
+          "pokemonId": 470,
+          "level": 70,
+          "moves": [
+            "sunny-day",
+            "leaf-blade",
+            "swords-dance",
+            "solar-blade"
+          ]
+        },
+        {
+          "pokemonId": 128,
+          "level": 70,
+          "moves": [
+            "iron-head",
+            "swagger",
+            "double-edge",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 106,
+          "level": 71,
+          "moves": [
+            "low-kick",
+            "reversal",
+            "high-jump-kick",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 227,
+          "level": 70,
+          "moves": [
+            "drill-peck",
+            "shift-gear",
+            "x-scissor",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 429,
+          "level": 70,
+          "moves": [
+            "shadow-ball",
+            "flamethrower",
+            "will-o-wisp",
+            "fire-blast"
+          ]
+        },
+        {
+          "pokemonId": 76,
+          "level": 70,
+          "moves": [
+            "earthquake",
+            "explosion",
+            "stone-edge",
+            "head-smash"
+          ]
+        },
+        {
+          "pokemonId": 262,
+          "level": 71,
+          "moves": [
+            "icicle-crash",
+            "poison-fang",
+            "sucker-punch",
+            "yawn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 18,
+          "level": 70,
+          "moves": [
+            "air-slash",
+            "roost",
+            "hurricane",
+            "heat-wave"
+          ]
+        },
+        {
+          "pokemonId": 465,
+          "level": 70,
+          "moves": [
+            "weather-ball",
+            "leaf-storm",
+            "earth-power",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 210,
+          "level": 70,
+          "moves": [
+            "crunch",
+            "submission",
+            "double-edge",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 103,
+          "level": 70,
+          "moves": [
+            "earth-power",
+            "weather-ball",
+            "solar-beam",
+            "shatter-shot"
+          ]
+        },
+        {
+          "pokemonId": 473,
+          "level": 70,
+          "moves": [
+            "amnesia",
+            "double-edge",
+            "earthquake",
+            "thrash"
+          ]
+        }
+      ]
+    }
+  ],
+  "110": [
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 254,
+          "level": 70,
+          "moves": [
+            "seed-bomb",
+            "dragon-pulse",
+            "u-turn",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 162,
+          "level": 71,
+          "moves": [
+            "u-turn",
+            "baton-pass",
+            "sucker-punch",
+            "double-edge"
+          ]
+        },
+        {
+          "pokemonId": 139,
+          "level": 71,
+          "moves": [
+            "cell-shield",
+            "demonic-rush",
+            "recover",
+            "phantom-force"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 141,
+          "level": 71,
+          "moves": [
+            "night-slash",
+            "scythe-dance",
+            "slash-rampage",
+            "leech-life"
+          ]
+        },
+        {
+          "pokemonId": 330,
+          "level": 71,
+          "moves": [
+            "earthquake",
+            "bug-buzz",
+            "dragon-rush",
+            "boomburst"
+          ]
+        },
+        {
+          "pokemonId": 277,
+          "level": 72,
+          "moves": [
+            "agility",
+            "wing-talon",
+            "endeavor",
+            "brave-bird"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 264,
+          "level": 70,
+          "moves": [
+            "shadow-claw",
+            "double-edge",
+            "belly-drum",
+            "extreme-speed"
+          ]
+        },
+        {
+          "pokemonId": 230,
+          "level": 70,
+          "moves": [
+            "dragon-pulse",
+            "hydro-pump",
+            "dragon-dance",
+            "outrage"
+          ]
+        },
+        {
+          "pokemonId": 197,
+          "level": 71,
+          "moves": [
+            "skill-swap",
+            "foul-play",
+            "screech",
+            "sucker-punch"
+          ]
+        },
+        {
+          "pokemonId": 115,
+          "level": 72,
+          "moves": [
+            "crunch",
+            "sucker-punch",
+            "outrage",
+            "double-edge"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 99,
+          "level": 71,
+          "moves": [
+            "iron-head",
+            "swords-dance",
+            "cross-chop",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 354,
+          "level": 72,
+          "moves": [
+            "shadow-claw",
+            "night-slash",
+            "sucker-punch",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 338,
+          "level": 72,
+          "moves": [
+            "rock-hammer",
+            "morning-sun",
+            "stone-edge",
+            "shell-smash"
+          ]
+        },
+        {
+          "pokemonId": 289,
+          "level": 72,
+          "moves": [
+            "drain-punch",
+            "double-edge",
+            "earthquake",
+            "close-combat"
+          ]
+        }
+      ]
+    }
+  ],
+  "112": [
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 184,
+          "level": 72,
+          "moves": [
+            "flip-turn",
+            "double-edge",
+            "waterfall",
+            "superpower"
+          ]
+        },
+        {
+          "pokemonId": 202,
+          "level": 72,
+          "moves": [
+            "psychic",
+            "foul-play",
+            "wobbushield",
+            "wish"
+          ]
+        },
+        {
+          "pokemonId": 464,
+          "level": 72,
+          "moves": [
+            "power-up-punch",
+            "earthquake",
+            "stone-edge",
+            "megahorn"
+          ]
+        },
+        {
+          "pokemonId": 335,
+          "level": 72,
+          "moves": [
+            "detect",
+            "x-scissor",
+            "swords-dance",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 334,
+          "level": 72,
+          "moves": [
+            "heal-bell",
+            "dragon-dance",
+            "dragon-claw",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 224,
+          "level": 72,
+          "moves": [
+            "dark-pulse",
+            "hydro-pump",
+            "aura-sphere",
+            "hyper-beam"
+          ]
+        },
+        {
+          "pokemonId": 178,
+          "level": 73,
+          "moves": [
+            "thunderbolt",
+            "roost",
+            "hurricane",
+            "meteor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 168,
+          "level": 72,
+          "moves": [
+            "night-slash",
+            "poison-jab",
+            "leech-life",
+            "megahorn"
+          ]
+        },
+        {
+          "pokemonId": 160,
+          "level": 72,
+          "moves": [
+            "poison-jab",
+            "thrash",
+            "waterfall",
+            "superpower"
+          ]
+        },
+        {
+          "pokemonId": 20080,
+          "level": 72,
+          "moves": [
+            "leaf-blade",
+            "u-turn",
+            "sucker-punch",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 143,
+          "level": 73,
+          "moves": [
+            "iron-head",
+            "high-horsepower",
+            "belly-drum",
+            "double-edge"
+          ]
+        }
+      ]
+    }
+  ],
+  "116": [
+    {
+      "name": {
+        "en": "Frey"
+      },
+      "class": {
+        "en": "AbyssGeneral"
+      },
+      "levelCapId": 18,
+      "team": [
+        {
+          "pokemonId": 130,
+          "level": 75,
+          "moves": [
+            "icicle-crash",
+            "waterfall",
+            "dragon-dance"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 254,
+          "level": 75,
+          "moves": [
+            "leaf-blade",
+            "thunder-punch",
+            "u-turn"
+          ]
+        },
+        {
+          "pokemonId": 234,
+          "level": 75,
+          "moves": [
+            "zen-headbutt",
+            "high-jump-kick",
+            "confuse-ray",
+            "double-edge"
+          ],
+          "item": "mago-berry"
+        },
+        {
+          "pokemonId": 429,
+          "level": 75,
+          "moves": [
+            "shadow-ball",
+            "heat-wave"
+          ],
+          "item": "choice-specs"
+        },
+        {
+          "pokemonId": 306,
+          "level": 75,
+          "moves": [
+            "phalanx-guard",
+            "follow-me",
+            "iron-head",
+            "brick-break"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 984,
+          "level": 75,
+          "moves": [
+            "high-horsepower",
+            "close-combat",
+            "megahorn",
+            "head-smash"
+          ],
+          "item": "assault-vest"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Visil"
+      },
+      "class": {
+        "en": "AbyssGeneral"
+      },
+      "levelCapId": 19,
+      "team": [
+        {
+          "pokemonId": 289,
+          "level": 75,
+          "moves": [
+            "high-horsepower",
+            "body-slam",
+            "drain-punch",
+            "sucker-punch"
+          ],
+          "item": "assault-vest"
+        },
+        {
+          "pokemonId": 1005,
+          "level": 75,
+          "moves": [
+            "night-slash",
+            "brave-bird",
+            "dragon-dance",
+            "dragon-rush"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 262,
+          "level": 75,
+          "moves": [
+            "snarl",
+            "sucker-punch",
+            "icicle-crash",
+            "frost-curse"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 462,
+          "level": 75,
+          "moves": [
+            "thunderbolt",
+            "flash-cannon",
+            "reflect",
+            "light-screen"
+          ],
+          "item": "light-clay"
+        },
+        {
+          "pokemonId": 139,
+          "level": 75,
+          "moves": [
+            "aqua-jet",
+            "demonic-rush",
+            "waterfall",
+            "shadow-sneak"
+          ],
+          "item": "mago-berry"
+        },
+        {
+          "pokemonId": 477,
+          "level": 75,
+          "moves": [
+            "phantom-force",
+            "will-o-wisp",
+            "soul-trade",
+            "shadow-sneak"
+          ],
+          "item": "rocky-helmet"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Kitt"
+      },
+      "class": {
+        "en": "AbyssGeneral"
+      },
+      "levelCapId": 17,
+      "team": [
+        {
+          "pokemonId": 248,
+          "level": 75,
+          "moves": [
+            "rock-slide",
+            "fire-punch",
+            "crunch",
+            "dragon-dance"
+          ],
+          "item": "lum-berry"
+        },
+        {
+          "pokemonId": 344,
+          "level": 75,
+          "moves": [
+            "earth-power",
+            "flash-cannon",
+            "reflect",
+            "light-screen"
+          ],
+          "item": "light-clay"
+        },
+        {
+          "pokemonId": 985,
+          "level": 75,
+          "moves": [
+            "fake-out",
+            "helping-hand",
+            "psychic",
+            "icy-wind"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 94,
+          "level": 75,
+          "moves": [
+            "shadow-ball",
+            "sludge-bomb"
+          ],
+          "item": "choice-specs"
+        },
+        {
+          "pokemonId": 105,
+          "level": 75,
+          "moves": [
+            "call-lion",
+            "call-allies",
+            "high-horsepower",
+            "primal-drums"
+          ]
+        },
+        {
+          "pokemonId": 376,
+          "level": 75,
+          "moves": [
+            "meteor-mash",
+            "zen-headbutt",
+            "ice-punch",
+            "bullet-punch"
+          ],
+          "item": "life-orb"
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Aimée"
+      },
+      "class": {
+        "en": "Progenitor"
+      },
+      "levelCapId": 20,
+      "team": [
+        {
+          "pokemonId": 987,
+          "level": 75,
+          "moves": [
+            "shadow-ball",
+            "mystical-fire",
+            "thunderbolt",
+            "psychic"
+          ],
+          "item": "life-orb"
+        },
+        {
+          "pokemonId": 468,
+          "level": 75,
+          "moves": [
+            "follow-me"
+          ],
+          "item": "sitrus-berry"
+        },
+        {
+          "pokemonId": 169,
+          "level": 75,
+          "moves": [
+            "brave-bird"
+          ],
+          "item": "choice-band"
+        },
+        {
+          "pokemonId": 350,
+          "level": 75,
+          "moves": [
+            "toxic",
+            "recover",
+            "protect",
+            "icy-wind"
+          ],
+          "item": "leftovers"
+        },
+        {
+          "pokemonId": 466,
+          "level": 75,
+          "moves": [
+            "akashic-nova"
+          ],
+          "item": "choice-scarf"
+        },
+        {
+          "pokemonId": 20095,
+          "level": 75,
+          "moves": [
+            "close-combat",
+            "flare-blitz",
+            "abyss-blaze"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 71,
+          "level": 73,
+          "moves": [
+            "seed-bomb",
+            "leaf-blade",
+            "poison-jab",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 219,
+          "level": 73,
+          "moves": [
+            "recover",
+            "earth-power",
+            "fire-blast",
+            "shatter-shot"
+          ]
+        },
+        {
+          "pokemonId": 308,
+          "level": 74,
+          "moves": [
+            "zen-headbutt",
+            "darkness-fist",
+            "recover",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 430,
+          "level": 72,
+          "moves": [
+            "air-slash",
+            "wing-talon",
+            "night-slash",
+            "brave-bird"
+          ]
+        },
+        {
+          "pokemonId": 310,
+          "level": 73,
+          "moves": [
+            "hyper-voice",
+            "thunderbolt",
+            "water-bomb",
+            "thunder"
+          ]
+        },
+        {
+          "pokemonId": 260,
+          "level": 73,
+          "moves": [
+            "amnesia",
+            "hydro-pump",
+            "earthquake",
+            "flip-turn"
+          ]
+        },
+        {
+          "pokemonId": 229,
+          "level": 74,
+          "moves": [
+            "flamethrower",
+            "nasty-plot",
+            "heat-wave",
+            "dark-pulse"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 979,
+          "level": 73,
+          "moves": [
+            "rock-slide",
+            "earthquake",
+            "outrage",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 344,
+          "level": 74,
+          "moves": [
+            "flash-cannon",
+            "reflect",
+            "light-screen",
+            "earthquake"
+          ]
+        },
+        {
+          "pokemonId": 321,
+          "level": 74,
+          "moves": [
+            "ice-beam",
+            "ocean-rave",
+            "water-spout",
+            "freeze-ripple"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 34,
+          "level": 73,
+          "moves": [
+            "crunch",
+            "stone-edge",
+            "earthquake",
+            "gunk-shot"
+          ]
+        },
+        {
+          "pokemonId": 407,
+          "level": 74,
+          "moves": [
+            "sludge-bomb",
+            "petal-dance",
+            "aromatherapy",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 292,
+          "level": 74,
+          "moves": [
+            "swords-dance",
+            "x-scissor",
+            "will-o-wisp",
+            "phantom-force"
+          ]
+        },
+        {
+          "pokemonId": 130,
+          "level": 74,
+          "moves": [
+            "rain-dance",
+            "outrage",
+            "dragon-dance",
+            "icicle-crash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 3,
+          "level": 75,
+          "moves": [
+            "synthesis",
+            "sludge-bomb",
+            "solar-beam",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 476,
+          "level": 75,
+          "moves": [
+            "electroshock",
+            "sandstorm",
+            "earth-power",
+            "shatter-shot"
+          ]
+        },
+        {
+          "pokemonId": 358,
+          "level": 75,
+          "moves": [
+            "chime-boost",
+            "radiant-star",
+            "psychic",
+            "recover"
+          ]
+        },
+        {
+          "pokemonId": 365,
+          "level": 75,
+          "moves": [
+            "ice-beam",
+            "hydro-pump",
+            "blizzard",
+            "hail"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 286,
+          "level": 75,
+          "moves": [
+            "poison-jab",
+            "drain-punch",
+            "seed-bomb",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 199,
+          "level": 75,
+          "moves": [
+            "muddy-water",
+            "psychic",
+            "slack-off",
+            "nasty-plot"
+          ]
+        },
+        {
+          "pokemonId": 6,
+          "level": 75,
+          "moves": [
+            "flamethrower",
+            "dragon-pulse",
+            "fire-blast",
+            "heat-wave"
+          ]
+        },
+        {
+          "pokemonId": 462,
+          "level": 75,
+          "moves": [
+            "electroshock",
+            "volt-switch",
+            "light-screen",
+            "thunder"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 478,
+          "level": 75,
+          "moves": [
+            "hail",
+            "will-o-wisp",
+            "shadow-ball",
+            "blizzard"
+          ]
+        },
+        {
+          "pokemonId": 332,
+          "level": 75,
+          "moves": [
+            "giga-drain",
+            "cotton-spore",
+            "nasty-plot",
+            "leaf-storm"
+          ]
+        },
+        {
+          "pokemonId": 463,
+          "level": 75,
+          "moves": [
+            "body-slam",
+            "seed-bomb",
+            "double-edge",
+            "belly-drum"
+          ]
+        },
+        {
+          "pokemonId": 166,
+          "level": 75,
+          "moves": [
+            "ladybug-rush",
+            "baton-pass",
+            "agility",
+            "first-impression"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 260,
+          "level": 75,
+          "moves": [
+            "amnesia",
+            "hydro-pump",
+            "earthquake",
+            "flip-turn"
+          ]
+        },
+        {
+          "pokemonId": 59,
+          "level": 75,
+          "moves": [
+            "will-o-wisp",
+            "flare-blitz",
+            "extreme-speed",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 89,
+          "level": 75,
+          "moves": [
+            "poison-jab",
+            "acid-armor",
+            "explosion",
+            "gunk-shot"
+          ]
+        },
+        {
+          "pokemonId": 474,
+          "level": 75,
+          "moves": [
+            "tri-attack",
+            "psychic",
+            "thunderbolt",
+            "hyper-beam"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 31,
+          "level": 75,
+          "moves": [
+            "toxic",
+            "foul-play",
+            "dark-pulse",
+            "earth-power"
+          ]
+        },
+        {
+          "pokemonId": 15,
+          "level": 75,
+          "moves": [
+            "drill-run",
+            "poison-jab",
+            "gunk-shot"
+          ]
+        },
+        {
+          "pokemonId": 192,
+          "level": 75,
+          "moves": [
+            "solar-beam",
+            "heat-wave",
+            "leaf-storm",
+            "solar-flame"
+          ]
+        },
+        {
+          "pokemonId": 237,
+          "level": 75,
+          "moves": [
+            "drill-run",
+            "mach-punch",
+            "sucker-punch",
+            "close-combat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 279,
+          "level": 75,
+          "moves": [
+            "air-slash",
+            "roost",
+            "hurricane",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 130,
+          "level": 75,
+          "moves": [
+            "rain-dance",
+            "outrage",
+            "dragon-dance",
+            "icicle-crash"
+          ]
+        },
+        {
+          "pokemonId": 68,
+          "level": 75,
+          "moves": [
+            "dynamic-punch",
+            "stone-edge",
+            "titan-killer",
+            "close-combat"
+          ]
+        },
+        {
+          "pokemonId": 467,
+          "level": 75,
+          "moves": [
+            "flamethrower",
+            "dark-pulse",
+            "fire-blast",
+            "hydro-pump"
+          ]
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "???"
+      },
+      "class": {
+        "en": "???"
+      },
+      "team": [
+        {
+          "pokemonId": 275,
+          "level": 75,
+          "moves": [
+            "leaf-blade",
+            "sunny-day",
+            "night-slash",
+            "explosion"
+          ]
+        },
+        {
+          "pokemonId": 241,
+          "level": 75,
+          "moves": [
+            "milk-drink",
+            "body-slam",
+            "charm",
+            "high-horsepower"
+          ]
+        },
+        {
+          "pokemonId": 317,
+          "level": 75,
+          "moves": [
+            "recover",
+            "muddy-water",
+            "frost-curse",
+            "hydro-pump"
+          ]
+        },
+        {
+          "pokemonId": 232,
+          "level": 75,
+          "moves": [
+            "body-slam",
+            "rock-slide",
+            "earthquake",
+            "stone-edge"
+          ]
+        }
+      ]
+    }
+  ]
+}

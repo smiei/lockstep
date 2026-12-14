@@ -1,0 +1,175 @@
+{
+  "air-slash": {
+    "accuracy": 100
+  },
+  "blaze-kick": {
+    "accuracy": 100
+  },
+  "blizzard": {
+    "power": 120
+  },
+  "charm": {
+    "type": "normal"
+  },
+  "cosmic-power": {
+    "type": "aether"
+  },
+  "dig": {
+    "power": 100
+  },
+  "dizzy-punch": {
+    "power": 80
+  },
+  "dragon-rush": {
+    "accuracy": 85
+  },
+  "dual-wingbeat": {
+    "pp": 20
+  },
+  "fire-blast": {
+    "power": 120
+  },
+  "fire-fang": {
+    "accuracy": 100
+  },
+  "flamethrower": {
+    "power": 95
+  },
+  "fly": {
+    "type": "ghost",
+    "accuracy": 100,
+    "pp": 10
+  },
+  "heat-wave": {
+    "power": 100
+  },
+  "hydro-pump": {
+    "power": 120
+  },
+  "hydro-steam": {
+    "power": 110,
+    "pp": 5
+  },
+  "hyper-fang": {
+    "accuracy": 100
+  },
+  "hypnosis": {
+    "accuracy": 70
+  },
+  "ice-beam": {
+    "power": 95
+  },
+  "ice-fang": {
+    "accuracy": 100
+  },
+  "icicle-crash": {
+    "accuracy": 100
+  },
+  "iron-tail": {
+    "accuracy": 85
+  },
+  "magnet-bomb": {
+    "damageClass": "special"
+  },
+  "mega-kick": {
+    "accuracy": 90
+  },
+  "meteor-mash": {
+    "power": 100
+  },
+  "milk-drink": {
+    "pp": 10
+  },
+  "moonlight": {
+    "type": "aether"
+  },
+  "muddy-water": {
+    "power": 95,
+    "accuracy": 95
+  },
+  "needle-arm": {
+    "power": 80,
+    "pp": 5
+  },
+  "octazooka": {
+    "power": 40,
+    "accuracy": 100
+  },
+  "overheat": {
+    "power": 140
+  },
+  "pin-missile": {
+    "accuracy": 100
+  },
+  "poison-fang": {
+    "power": 65
+  },
+  "rage-fist": {
+    "power": 60
+  },
+  "recover": {
+    "pp": 10
+  },
+  "rest": {
+    "pp": 10
+  },
+  "roost": {
+    "pp": 10
+  },
+  "shadow-punch": {
+    "power": 80
+  },
+  "slack-off": {
+    "pp": 10
+  },
+  "smog": {
+    "accuracy": 85
+  },
+  "soft-boiled": {
+    "pp": 10
+  },
+  "steel-wing": {
+    "power": 80,
+    "accuracy": 100
+  },
+  "stone-axe": {
+    "power": 75,
+    "accuracy": 95
+  },
+  "sucker-punch": {
+    "power": 80
+  },
+  "surf": {
+    "power": 95
+  },
+  "swagger": {
+    "accuracy": 90
+  },
+  "sweet-kiss": {
+    "type": "normal"
+  },
+  "swift": {
+    "type": "aether"
+  },
+  "tackle": {
+    "power": 50
+  },
+  "thunder": {
+    "power": 120
+  },
+  "thunder-fang": {
+    "accuracy": 100
+  },
+  "thunder-wave": {
+    "accuracy": 100
+  },
+  "thunderbolt": {
+    "power": 95
+  },
+  "triple-kick": {
+    "power": 20
+  },
+  "zen-headbutt": {
+    "accuracy": 100
+  }
+}

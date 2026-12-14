@@ -62,12 +62,15 @@ describe("teamLevel", () => {
 // gyms (or what stands in for them) and a League the rule can tell apart.
 describe("every pack under the gym-only rule", () => {
   const root = path.join(process.cwd(), "data/games");
+  // Pokémon Odyssey has seven stratum captains; the eighth stratum ends in the
+  // Abyssal Palace, its league block.
+  const FEWER_GYMS: Record<string, number> = { "pokemon-odyssey": 7, "pokemon-odyssey-hard": 7 };
   for (const id of readdirSync(root)) {
     it(id, () => {
       const caps = JSON.parse(readFileSync(path.join(root, id, "levelcaps.json"), "utf-8")) as LevelCap[];
       const kept = applyCapRule(caps, { capsGymsOnly: true }).filter((c) => c.max_level !== null);
       const kinds = kept.map(capKind);
-      expect(kinds.filter((k) => k === "gym").length, "gyms").toBeGreaterThanOrEqual(8);
+      expect(kinds.filter((k) => k === "gym").length, "gyms").toBeGreaterThanOrEqual(FEWER_GYMS[id] ?? 8);
       expect(kinds.filter((k) => k === "league").length, "league").toBeGreaterThanOrEqual(4);
       expect(kinds).not.toContain("other");
     });

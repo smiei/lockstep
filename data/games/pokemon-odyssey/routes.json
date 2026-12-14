@@ -1,0 +1,1408 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Plusle/Minun Fibernia",
+      "en": "Plusle/Minun Fibernia",
+      "fr": "Plusle/Minun Fibernia",
+      "es": "Plusle/Minun Fibernia",
+      "it": "Plusle/Minun Fibernia"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Jirachi Fibernia",
+      "en": "Jirachi Fibernia",
+      "fr": "Jirachi Fibernia",
+      "es": "Jirachi Fibernia",
+      "it": "Jirachi Fibernia"
+    },
+    "type": "static"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Fibernia Woods",
+      "en": "Fibernia Woods",
+      "fr": "Fibernia Woods",
+      "es": "Fibernia Woods",
+      "it": "Fibernia Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Fibernia Promontory",
+      "en": "Fibernia Promontory",
+      "fr": "Fibernia Promontory",
+      "es": "Fibernia Promontory",
+      "it": "Fibernia Promontory"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Abandoned Lab",
+      "en": "Abandoned Lab",
+      "fr": "Abandoned Lab",
+      "es": "Abandoned Lab",
+      "it": "Abandoned Lab"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Coastal Road",
+      "en": "Coastal Road",
+      "fr": "Coastal Road",
+      "es": "Coastal Road",
+      "it": "Coastal Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Kanto Starters Pokémon Lab",
+      "en": "Kanto Starters Pokémon Lab",
+      "fr": "Kanto Starters Pokémon Lab",
+      "es": "Kanto Starters Pokémon Lab",
+      "it": "Kanto Starters Pokémon Lab"
+    },
+    "type": "static"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Johto Starters Pokémon Lab",
+      "en": "Johto Starters Pokémon Lab",
+      "fr": "Johto Starters Pokémon Lab",
+      "es": "Johto Starters Pokémon Lab",
+      "it": "Johto Starters Pokémon Lab"
+    },
+    "type": "static"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Hoenn Starters Pokémon Lab",
+      "en": "Hoenn Starters Pokémon Lab",
+      "fr": "Hoenn Starters Pokémon Lab",
+      "es": "Hoenn Starters Pokémon Lab",
+      "it": "Hoenn Starters Pokémon Lab"
+    },
+    "type": "static"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Aerodactyl Krabby Club",
+      "en": "Aerodactyl Krabby Club",
+      "fr": "Aerodactyl Krabby Club",
+      "es": "Aerodactyl Krabby Club",
+      "it": "Aerodactyl Krabby Club"
+    },
+    "type": "static"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Seaside Grotto",
+      "en": "Seaside Grotto",
+      "fr": "Seaside Grotto",
+      "es": "Seaside Grotto",
+      "it": "Seaside Grotto"
+    },
+    "type": "route"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Talrega Farm",
+      "en": "Talrega Farm",
+      "fr": "Talrega Farm",
+      "es": "Talrega Farm",
+      "it": "Talrega Farm"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Varley Woods",
+      "en": "Varley Woods",
+      "fr": "Varley Woods",
+      "es": "Varley Woods",
+      "it": "Varley Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Sudowoodo Varley Woods",
+      "en": "Sudowoodo Varley Woods",
+      "fr": "Sudowoodo Varley Woods",
+      "es": "Sudowoodo Varley Woods",
+      "it": "Sudowoodo Varley Woods"
+    },
+    "type": "static"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Waterfall Wood",
+      "en": "Waterfall Wood",
+      "fr": "Waterfall Wood",
+      "es": "Waterfall Wood",
+      "it": "Waterfall Wood"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Northern Atoll",
+      "en": "Northern Atoll",
+      "fr": "Northern Atoll",
+      "es": "Northern Atoll",
+      "it": "Northern Atoll"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Pirate Island",
+      "en": "Pirate Island",
+      "fr": "Pirate Island",
+      "es": "Pirate Island",
+      "it": "Pirate Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Jagged Mountain",
+      "en": "Jagged Mountain",
+      "fr": "Jagged Mountain",
+      "es": "Jagged Mountain",
+      "it": "Jagged Mountain"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Faraway Island",
+      "en": "Faraway Island",
+      "fr": "Faraway Island",
+      "es": "Faraway Island",
+      "it": "Faraway Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Aqua Resort",
+      "en": "Aqua Resort",
+      "fr": "Aqua Resort",
+      "es": "Aqua Resort",
+      "it": "Aqua Resort"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Lapras Aqua Resort",
+      "en": "Lapras Aqua Resort",
+      "fr": "Lapras Aqua Resort",
+      "es": "Lapras Aqua Resort",
+      "it": "Lapras Aqua Resort"
+    },
+    "type": "static"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Sea of Galazeah",
+      "en": "Sea of Galazeah",
+      "fr": "Sea of Galazeah",
+      "es": "Sea of Galazeah",
+      "it": "Sea of Galazeah"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Gyarados Sea of Galazeah (F.O.E.)",
+      "en": "Gyarados Sea of Galazeah (F.O.E.)",
+      "fr": "Gyarados Sea of Galazeah (F.O.E.)",
+      "es": "Gyarados Sea of Galazeah (F.O.E.)",
+      "it": "Gyarados Sea of Galazeah (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Wailord Sea of Galazeah (F.O.E.)",
+      "en": "Wailord Sea of Galazeah (F.O.E.)",
+      "fr": "Wailord Sea of Galazeah (F.O.E.)",
+      "es": "Wailord Sea of Galazeah (F.O.E.)",
+      "it": "Wailord Sea of Galazeah (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Gyarados Sea of Galazeah (F.O.E., Lv. 48)",
+      "en": "Gyarados Sea of Galazeah (F.O.E., Lv. 48)",
+      "fr": "Gyarados Sea of Galazeah (F.O.E., Lv. 48)",
+      "es": "Gyarados Sea of Galazeah (F.O.E., Lv. 48)",
+      "it": "Gyarados Sea of Galazeah (F.O.E., Lv. 48)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Kingdra Sea of Galazeah (F.O.E.)",
+      "en": "Kingdra Sea of Galazeah (F.O.E.)",
+      "fr": "Kingdra Sea of Galazeah (F.O.E.)",
+      "es": "Kingdra Sea of Galazeah (F.O.E.)",
+      "it": "Kingdra Sea of Galazeah (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Lanturn Sea of Galazeah (F.O.E.)",
+      "en": "Lanturn Sea of Galazeah (F.O.E.)",
+      "fr": "Lanturn Sea of Galazeah (F.O.E.)",
+      "es": "Lanturn Sea of Galazeah (F.O.E.)",
+      "it": "Lanturn Sea of Galazeah (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Kingdra Charon (Sea Boss)",
+      "en": "Kingdra Charon (Sea Boss)",
+      "fr": "Kingdra Charon (Sea Boss)",
+      "es": "Kingdra Charon (Sea Boss)",
+      "it": "Kingdra Charon (Sea Boss)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Lapras Gorenil (Sea Boss)",
+      "en": "Lapras Gorenil (Sea Boss)",
+      "fr": "Lapras Gorenil (Sea Boss)",
+      "es": "Lapras Gorenil (Sea Boss)",
+      "it": "Lapras Gorenil (Sea Boss)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "First Stratum - Emerald Grove",
+      "en": "First Stratum - Emerald Grove",
+      "fr": "First Stratum - Emerald Grove",
+      "es": "First Stratum - Emerald Grove",
+      "it": "First Stratum - Emerald Grove"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Stantler First Stratum (F.O.E.)",
+      "en": "Stantler First Stratum (F.O.E.)",
+      "fr": "Stantler First Stratum (F.O.E.)",
+      "es": "Stantler First Stratum (F.O.E.)",
+      "it": "Stantler First Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Arundel Woods",
+      "en": "Arundel Woods",
+      "fr": "Arundel Woods",
+      "es": "Arundel Woods",
+      "it": "Arundel Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Yggdrasil (Outside)",
+      "en": "Yggdrasil (Outside)",
+      "fr": "Yggdrasil (Outside)",
+      "es": "Yggdrasil (Outside)",
+      "it": "Yggdrasil (Outside)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Second Stratum - Golgonda (Left Side)",
+      "en": "Second Stratum - Golgonda (Left Side)",
+      "fr": "Second Stratum - Golgonda (Left Side)",
+      "es": "Second Stratum - Golgonda (Left Side)",
+      "it": "Second Stratum - Golgonda (Left Side)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Sandslash Second Stratum (F.O.E.)",
+      "en": "Sandslash Second Stratum (F.O.E.)",
+      "fr": "Sandslash Second Stratum (F.O.E.)",
+      "es": "Sandslash Second Stratum (F.O.E.)",
+      "it": "Sandslash Second Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Cave of Athari",
+      "en": "Cave of Athari",
+      "fr": "Cave of Athari",
+      "es": "Cave of Athari",
+      "it": "Cave of Athari"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Steelix Cave of Athari (F.O.E.)",
+      "en": "Steelix Cave of Athari (F.O.E.)",
+      "fr": "Steelix Cave of Athari (F.O.E.)",
+      "es": "Steelix Cave of Athari (F.O.E.)",
+      "it": "Steelix Cave of Athari (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Gorge of Zanado",
+      "en": "Gorge of Zanado",
+      "fr": "Gorge of Zanado",
+      "es": "Gorge of Zanado",
+      "it": "Gorge of Zanado"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Girafarig Gorge of Zanado",
+      "en": "Girafarig Gorge of Zanado",
+      "fr": "Girafarig Gorge of Zanado",
+      "es": "Girafarig Gorge of Zanado",
+      "it": "Girafarig Gorge of Zanado"
+    },
+    "type": "static"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Second Stratum - Golgonda (Right Side)",
+      "en": "Second Stratum - Golgonda (Right Side)",
+      "fr": "Second Stratum - Golgonda (Right Side)",
+      "es": "Second Stratum - Golgonda (Right Side)",
+      "it": "Second Stratum - Golgonda (Right Side)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Gliscor Second Stratum (F.O.E.)",
+      "en": "Gliscor Second Stratum (F.O.E.)",
+      "fr": "Gliscor Second Stratum (F.O.E.)",
+      "es": "Gliscor Second Stratum (F.O.E.)",
+      "it": "Gliscor Second Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Second Stratum - Sandy Caves",
+      "en": "Second Stratum - Sandy Caves",
+      "fr": "Second Stratum - Sandy Caves",
+      "es": "Second Stratum - Sandy Caves",
+      "it": "Second Stratum - Sandy Caves"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Armaldo Sandy Caves (F.O.E.)",
+      "en": "Armaldo Sandy Caves (F.O.E.)",
+      "fr": "Armaldo Sandy Caves (F.O.E.)",
+      "es": "Armaldo Sandy Caves (F.O.E.)",
+      "it": "Armaldo Sandy Caves (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Cradily Sandy Caves (F.O.E.)",
+      "en": "Cradily Sandy Caves (F.O.E.)",
+      "fr": "Cradily Sandy Caves (F.O.E.)",
+      "es": "Cradily Sandy Caves (F.O.E.)",
+      "it": "Cradily Sandy Caves (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Desert of Golgonda",
+      "en": "Desert of Golgonda",
+      "fr": "Desert of Golgonda",
+      "es": "Desert of Golgonda",
+      "it": "Desert of Golgonda"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Brigit Farm",
+      "en": "Brigit Farm",
+      "fr": "Brigit Farm",
+      "es": "Brigit Farm",
+      "it": "Brigit Farm"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Maple Island",
+      "en": "Maple Island",
+      "fr": "Maple Island",
+      "es": "Maple Island",
+      "it": "Maple Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Third Stratum (1)",
+      "en": "Third Stratum (1)",
+      "fr": "Third Stratum (1)",
+      "es": "Third Stratum (1)",
+      "it": "Third Stratum (1)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Camerupt Third Stratum (F.O.E.)",
+      "en": "Camerupt Third Stratum (F.O.E.)",
+      "fr": "Camerupt Third Stratum (F.O.E.)",
+      "es": "Camerupt Third Stratum (F.O.E.)",
+      "it": "Camerupt Third Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Third Stratum (2)",
+      "en": "Third Stratum (2)",
+      "fr": "Third Stratum (2)",
+      "es": "Third Stratum (2)",
+      "it": "Third Stratum (2)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Third Stratum (3-4)",
+      "en": "Third Stratum (3-4)",
+      "fr": "Third Stratum (3-4)",
+      "es": "Third Stratum (3-4)",
+      "it": "Third Stratum (3-4)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Arcanine Third Stratum (F.O.E.)",
+      "en": "Arcanine Third Stratum (F.O.E.)",
+      "fr": "Arcanine Third Stratum (F.O.E.)",
+      "es": "Arcanine Third Stratum (F.O.E.)",
+      "it": "Arcanine Third Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Golem Third Stratum (F.O.E.)",
+      "en": "Golem Third Stratum (F.O.E.)",
+      "fr": "Golem Third Stratum (F.O.E.)",
+      "es": "Golem Third Stratum (F.O.E.)",
+      "it": "Golem Third Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Crobat Third Stratum (F.O.E.)",
+      "en": "Crobat Third Stratum (F.O.E.)",
+      "fr": "Crobat Third Stratum (F.O.E.)",
+      "es": "Crobat Third Stratum (F.O.E.)",
+      "it": "Crobat Third Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Rhyperior Third Stratum (F.O.E.)",
+      "en": "Rhyperior Third Stratum (F.O.E.)",
+      "fr": "Rhyperior Third Stratum (F.O.E.)",
+      "es": "Rhyperior Third Stratum (F.O.E.)",
+      "it": "Rhyperior Third Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Third Stratum (5-6)",
+      "en": "Third Stratum (5-6)",
+      "fr": "Third Stratum (5-6)",
+      "es": "Third Stratum (5-6)",
+      "it": "Third Stratum (5-6)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Gengar Third Stratum (F.O.E.)",
+      "en": "Gengar Third Stratum (F.O.E.)",
+      "fr": "Gengar Third Stratum (F.O.E.)",
+      "es": "Gengar Third Stratum (F.O.E.)",
+      "it": "Gengar Third Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Third Stratum (Deepest Part)",
+      "en": "Third Stratum (Deepest Part)",
+      "fr": "Third Stratum (Deepest Part)",
+      "es": "Third Stratum (Deepest Part)",
+      "it": "Third Stratum (Deepest Part)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Auburn Thicket",
+      "en": "Auburn Thicket",
+      "fr": "Auburn Thicket",
+      "es": "Auburn Thicket",
+      "it": "Auburn Thicket"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Snorlax Auburn Thicket",
+      "en": "Snorlax Auburn Thicket",
+      "fr": "Snorlax Auburn Thicket",
+      "es": "Snorlax Auburn Thicket",
+      "it": "Snorlax Auburn Thicket"
+    },
+    "type": "static"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Fourth Stratum (1-2)",
+      "en": "Fourth Stratum (1-2)",
+      "fr": "Fourth Stratum (1-2)",
+      "es": "Fourth Stratum (1-2)",
+      "it": "Fourth Stratum (1-2)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Fourth Stratum (3)",
+      "en": "Fourth Stratum (3)",
+      "fr": "Fourth Stratum (3)",
+      "es": "Fourth Stratum (3)",
+      "it": "Fourth Stratum (3)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Ludicolo Fourth Stratum (F.O.E.)",
+      "en": "Ludicolo Fourth Stratum (F.O.E.)",
+      "fr": "Ludicolo Fourth Stratum (F.O.E.)",
+      "es": "Ludicolo Fourth Stratum (F.O.E.)",
+      "it": "Ludicolo Fourth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Fourth Stratum (4)",
+      "en": "Fourth Stratum (4)",
+      "fr": "Fourth Stratum (4)",
+      "es": "Fourth Stratum (4)",
+      "it": "Fourth Stratum (4)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Politoed Fourth Stratum (F.O.E.)",
+      "en": "Politoed Fourth Stratum (F.O.E.)",
+      "fr": "Politoed Fourth Stratum (F.O.E.)",
+      "es": "Politoed Fourth Stratum (F.O.E.)",
+      "it": "Politoed Fourth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Fourth Stratum (5)",
+      "en": "Fourth Stratum (5)",
+      "fr": "Fourth Stratum (5)",
+      "es": "Fourth Stratum (5)",
+      "it": "Fourth Stratum (5)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Narmer Waterfall Wood",
+      "en": "Narmer Waterfall Wood",
+      "fr": "Narmer Waterfall Wood",
+      "es": "Narmer Waterfall Wood",
+      "it": "Narmer Waterfall Wood"
+    },
+    "type": "static"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Celebi Varley Woods",
+      "en": "Celebi Varley Woods",
+      "fr": "Celebi Varley Woods",
+      "es": "Celebi Varley Woods",
+      "it": "Celebi Varley Woods"
+    },
+    "type": "static"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Azure Cave",
+      "en": "Azure Cave",
+      "fr": "Azure Cave",
+      "es": "Azure Cave",
+      "it": "Azure Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Lost Woods",
+      "en": "Lost Woods",
+      "fr": "Lost Woods",
+      "es": "Lost Woods",
+      "it": "Lost Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Pidgeot Lost Woods (F.O.E.)",
+      "en": "Pidgeot Lost Woods (F.O.E.)",
+      "fr": "Pidgeot Lost Woods (F.O.E.)",
+      "es": "Pidgeot Lost Woods (F.O.E.)",
+      "it": "Pidgeot Lost Woods (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Etria Graveyard",
+      "en": "Etria Graveyard",
+      "fr": "Etria Graveyard",
+      "es": "Etria Graveyard",
+      "it": "Etria Graveyard"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Cave of Ages",
+      "en": "Cave of Ages",
+      "fr": "Cave of Ages",
+      "es": "Cave of Ages",
+      "it": "Cave of Ages"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Fifth Stratum - B1F",
+      "en": "Fifth Stratum - B1F",
+      "fr": "Fifth Stratum - B1F",
+      "es": "Fifth Stratum - B1F",
+      "it": "Fifth Stratum - B1F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Alakazam Fifth Stratum (F.O.E.)",
+      "en": "Alakazam Fifth Stratum (F.O.E.)",
+      "fr": "Alakazam Fifth Stratum (F.O.E.)",
+      "es": "Alakazam Fifth Stratum (F.O.E.)",
+      "it": "Alakazam Fifth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Fifth Stratum - B2F",
+      "en": "Fifth Stratum - B2F",
+      "fr": "Fifth Stratum - B2F",
+      "es": "Fifth Stratum - B2F",
+      "it": "Fifth Stratum - B2F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Gallade Fifth Stratum (F.O.E.)",
+      "en": "Gallade Fifth Stratum (F.O.E.)",
+      "fr": "Gallade Fifth Stratum (F.O.E.)",
+      "es": "Gallade Fifth Stratum (F.O.E.)",
+      "it": "Gallade Fifth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Gardevoir Fifth Stratum (F.O.E.)",
+      "en": "Gardevoir Fifth Stratum (F.O.E.)",
+      "fr": "Gardevoir Fifth Stratum (F.O.E.)",
+      "es": "Gardevoir Fifth Stratum (F.O.E.)",
+      "it": "Gardevoir Fifth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Fifth Stratum - B3F",
+      "en": "Fifth Stratum - B3F",
+      "fr": "Fifth Stratum - B3F",
+      "es": "Fifth Stratum - B3F",
+      "it": "Fifth Stratum - B3F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Fifth Stratum - B4F",
+      "en": "Fifth Stratum - B4F",
+      "fr": "Fifth Stratum - B4F",
+      "es": "Fifth Stratum - B4F",
+      "it": "Fifth Stratum - B4F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Deep Maiden Arundel Woods",
+      "en": "Deep Maiden Arundel Woods",
+      "fr": "Deep Maiden Arundel Woods",
+      "es": "Deep Maiden Arundel Woods",
+      "it": "Deep Maiden Arundel Woods"
+    },
+    "type": "static"
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Regice Arundel Woods",
+      "en": "Regice Arundel Woods",
+      "fr": "Regice Arundel Woods",
+      "es": "Regice Arundel Woods",
+      "it": "Regice Arundel Woods"
+    },
+    "type": "static"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Regirock Desert of Golgonda",
+      "en": "Regirock Desert of Golgonda",
+      "fr": "Regirock Desert of Golgonda",
+      "es": "Regirock Desert of Golgonda",
+      "it": "Regirock Desert of Golgonda"
+    },
+    "type": "static"
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Registeel Auburn Thicket",
+      "en": "Registeel Auburn Thicket",
+      "fr": "Registeel Auburn Thicket",
+      "es": "Registeel Auburn Thicket",
+      "it": "Registeel Auburn Thicket"
+    },
+    "type": "static"
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Sixth Stratum (South)",
+      "en": "Sixth Stratum (South)",
+      "fr": "Sixth Stratum (South)",
+      "es": "Sixth Stratum (South)",
+      "it": "Sixth Stratum (South)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Mamoswine Sixth Stratum (F.O.E.)",
+      "en": "Mamoswine Sixth Stratum (F.O.E.)",
+      "fr": "Mamoswine Sixth Stratum (F.O.E.)",
+      "es": "Mamoswine Sixth Stratum (F.O.E.)",
+      "it": "Mamoswine Sixth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Sixth Stratum (Center)",
+      "en": "Sixth Stratum (Center)",
+      "fr": "Sixth Stratum (Center)",
+      "es": "Sixth Stratum (Center)",
+      "it": "Sixth Stratum (Center)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Rapidash Sixth Stratum (F.O.E.)",
+      "en": "Rapidash Sixth Stratum (F.O.E.)",
+      "fr": "Rapidash Sixth Stratum (F.O.E.)",
+      "es": "Rapidash Sixth Stratum (F.O.E.)",
+      "it": "Rapidash Sixth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Sixth Stratum (North)",
+      "en": "Sixth Stratum (North)",
+      "fr": "Sixth Stratum (North)",
+      "es": "Sixth Stratum (North)",
+      "it": "Sixth Stratum (North)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Sixth Stratum (West)",
+      "en": "Sixth Stratum (West)",
+      "fr": "Sixth Stratum (West)",
+      "es": "Sixth Stratum (West)",
+      "it": "Sixth Stratum (West)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Glalie Sixth Stratum (F.O.E.)",
+      "en": "Glalie Sixth Stratum (F.O.E.)",
+      "fr": "Glalie Sixth Stratum (F.O.E.)",
+      "es": "Glalie Sixth Stratum (F.O.E.)",
+      "it": "Glalie Sixth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Dinogator Northern Atoll",
+      "en": "Dinogator Northern Atoll",
+      "fr": "Dinogator Northern Atoll",
+      "es": "Dinogator Northern Atoll",
+      "it": "Dinogator Northern Atoll"
+    },
+    "type": "static"
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Acuity Lakefront",
+      "en": "Acuity Lakefront",
+      "fr": "Acuity Lakefront",
+      "es": "Acuity Lakefront",
+      "it": "Acuity Lakefront"
+    },
+    "type": "route"
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Suicune Acuity Lakefront",
+      "en": "Suicune Acuity Lakefront",
+      "fr": "Suicune Acuity Lakefront",
+      "es": "Suicune Acuity Lakefront",
+      "it": "Suicune Acuity Lakefront"
+    },
+    "type": "static"
+  },
+  {
+    "id": 95,
+    "names": {
+      "de": "Lake of Rage",
+      "en": "Lake of Rage",
+      "fr": "Lake of Rage",
+      "es": "Lake of Rage",
+      "it": "Lake of Rage"
+    },
+    "type": "route"
+  },
+  {
+    "id": 96,
+    "names": {
+      "de": "Raikou Lake of Rage",
+      "en": "Raikou Lake of Rage",
+      "fr": "Raikou Lake of Rage",
+      "es": "Raikou Lake of Rage",
+      "it": "Raikou Lake of Rage"
+    },
+    "type": "static"
+  },
+  {
+    "id": 97,
+    "names": {
+      "de": "Mount Chimney",
+      "en": "Mount Chimney",
+      "fr": "Mount Chimney",
+      "es": "Mount Chimney",
+      "it": "Mount Chimney"
+    },
+    "type": "route"
+  },
+  {
+    "id": 98,
+    "names": {
+      "de": "Entei Mount Chimney",
+      "en": "Entei Mount Chimney",
+      "fr": "Entei Mount Chimney",
+      "es": "Entei Mount Chimney",
+      "it": "Entei Mount Chimney"
+    },
+    "type": "static"
+  },
+  {
+    "id": 99,
+    "names": {
+      "de": "Seventh Stratum - B1F",
+      "en": "Seventh Stratum - B1F",
+      "fr": "Seventh Stratum - B1F",
+      "es": "Seventh Stratum - B1F",
+      "it": "Seventh Stratum - B1F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Ninetales Seventh Stratum (F.O.E.)",
+      "en": "Ninetales Seventh Stratum (F.O.E.)",
+      "fr": "Ninetales Seventh Stratum (F.O.E.)",
+      "es": "Ninetales Seventh Stratum (F.O.E.)",
+      "it": "Ninetales Seventh Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 101,
+    "names": {
+      "de": "Seventh Stratum - B2F",
+      "en": "Seventh Stratum - B2F",
+      "fr": "Seventh Stratum - B2F",
+      "es": "Seventh Stratum - B2F",
+      "it": "Seventh Stratum - B2F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 102,
+    "names": {
+      "de": "Metagross Seventh Stratum (F.O.E.)",
+      "en": "Metagross Seventh Stratum (F.O.E.)",
+      "fr": "Metagross Seventh Stratum (F.O.E.)",
+      "es": "Metagross Seventh Stratum (F.O.E.)",
+      "it": "Metagross Seventh Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 103,
+    "names": {
+      "de": "Seventh Stratum - B3F",
+      "en": "Seventh Stratum - B3F",
+      "fr": "Seventh Stratum - B3F",
+      "es": "Seventh Stratum - B3F",
+      "it": "Seventh Stratum - B3F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 104,
+    "names": {
+      "de": "Kabutops Seventh Stratum (F.O.E.)",
+      "en": "Kabutops Seventh Stratum (F.O.E.)",
+      "fr": "Kabutops Seventh Stratum (F.O.E.)",
+      "es": "Kabutops Seventh Stratum (F.O.E.)",
+      "it": "Kabutops Seventh Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 105,
+    "names": {
+      "de": "Porcelain Cave",
+      "en": "Porcelain Cave",
+      "fr": "Porcelain Cave",
+      "es": "Porcelain Cave",
+      "it": "Porcelain Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 106,
+    "names": {
+      "de": "Seventh Stratum - B4F",
+      "en": "Seventh Stratum - B4F",
+      "fr": "Seventh Stratum - B4F",
+      "es": "Seventh Stratum - B4F",
+      "it": "Seventh Stratum - B4F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 107,
+    "names": {
+      "de": "Avid Dragon Varley Woods",
+      "en": "Avid Dragon Varley Woods",
+      "fr": "Avid Dragon Varley Woods",
+      "es": "Avid Dragon Varley Woods",
+      "it": "Avid Dragon Varley Woods"
+    },
+    "type": "static"
+  },
+  {
+    "id": 108,
+    "names": {
+      "de": "Eighth Stratum - B1F",
+      "en": "Eighth Stratum - B1F",
+      "fr": "Eighth Stratum - B1F",
+      "es": "Eighth Stratum - B1F",
+      "it": "Eighth Stratum - B1F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 109,
+    "names": {
+      "de": "Flygon Eighth Stratum (F.O.E.)",
+      "en": "Flygon Eighth Stratum (F.O.E.)",
+      "fr": "Flygon Eighth Stratum (F.O.E.)",
+      "es": "Flygon Eighth Stratum (F.O.E.)",
+      "it": "Flygon Eighth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 110,
+    "names": {
+      "de": "Eighth Stratum - B2F",
+      "en": "Eighth Stratum - B2F",
+      "fr": "Eighth Stratum - B2F",
+      "es": "Eighth Stratum - B2F",
+      "it": "Eighth Stratum - B2F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 111,
+    "names": {
+      "de": "Tangrowth Eighth Stratum (F.O.E.)",
+      "en": "Tangrowth Eighth Stratum (F.O.E.)",
+      "fr": "Tangrowth Eighth Stratum (F.O.E.)",
+      "es": "Tangrowth Eighth Stratum (F.O.E.)",
+      "it": "Tangrowth Eighth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 112,
+    "names": {
+      "de": "Eighth Stratum - B3F",
+      "en": "Eighth Stratum - B3F",
+      "fr": "Eighth Stratum - B3F",
+      "es": "Eighth Stratum - B3F",
+      "it": "Eighth Stratum - B3F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 113,
+    "names": {
+      "de": "Dragonite Eighth Stratum (F.O.E.)",
+      "en": "Dragonite Eighth Stratum (F.O.E.)",
+      "fr": "Dragonite Eighth Stratum (F.O.E.)",
+      "es": "Dragonite Eighth Stratum (F.O.E.)",
+      "it": "Dragonite Eighth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 114,
+    "names": {
+      "de": "Salamence Eighth Stratum (F.O.E.)",
+      "en": "Salamence Eighth Stratum (F.O.E.)",
+      "fr": "Salamence Eighth Stratum (F.O.E.)",
+      "es": "Salamence Eighth Stratum (F.O.E.)",
+      "it": "Salamence Eighth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 115,
+    "names": {
+      "de": "Eighth Stratum - B4F",
+      "en": "Eighth Stratum - B4F",
+      "fr": "Eighth Stratum - B4F",
+      "es": "Eighth Stratum - B4F",
+      "it": "Eighth Stratum - B4F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 116,
+    "names": {
+      "de": "Eighth Stratum - B5F",
+      "en": "Eighth Stratum - B5F",
+      "fr": "Eighth Stratum - B5F",
+      "es": "Eighth Stratum - B5F",
+      "it": "Eighth Stratum - B5F"
+    },
+    "type": "route"
+  },
+  {
+    "id": 117,
+    "names": {
+      "de": "Tentacle Eighth Stratum (F.O.E.)",
+      "en": "Tentacle Eighth Stratum (F.O.E.)",
+      "fr": "Tentacle Eighth Stratum (F.O.E.)",
+      "es": "Tentacle Eighth Stratum (F.O.E.)",
+      "it": "Tentacle Eighth Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 118,
+    "names": {
+      "de": "Tlachtga Abandoned Lab",
+      "en": "Tlachtga Abandoned Lab",
+      "fr": "Tlachtga Abandoned Lab",
+      "es": "Tlachtga Abandoned Lab",
+      "it": "Tlachtga Abandoned Lab"
+    },
+    "type": "static"
+  },
+  {
+    "id": 119,
+    "names": {
+      "de": "Kabutops First Stratum (F.O.E.)",
+      "en": "Kabutops First Stratum (F.O.E.)",
+      "fr": "Kabutops First Stratum (F.O.E.)",
+      "es": "Kabutops First Stratum (F.O.E.)",
+      "it": "Kabutops First Stratum (F.O.E.)"
+    },
+    "type": "static",
+    "optional": true
+  },
+  {
+    "id": 120,
+    "names": {
+      "de": "Blaziken (Battle Bond) Eighth Stratum",
+      "en": "Blaziken (Battle Bond) Eighth Stratum",
+      "fr": "Blaziken (Battle Bond) Eighth Stratum",
+      "es": "Blaziken (Battle Bond) Eighth Stratum",
+      "it": "Blaziken (Battle Bond) Eighth Stratum"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 121,
+    "names": {
+      "de": "Walking Wake Seventh Stratum",
+      "en": "Walking Wake Seventh Stratum",
+      "fr": "Walking Wake Seventh Stratum",
+      "es": "Walking Wake Seventh Stratum",
+      "it": "Walking Wake Seventh Stratum"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 122,
+    "names": {
+      "de": "Gouging Fire Third Stratum",
+      "en": "Gouging Fire Third Stratum",
+      "fr": "Gouging Fire Third Stratum",
+      "es": "Gouging Fire Third Stratum",
+      "it": "Gouging Fire Third Stratum"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 123,
+    "names": {
+      "de": "Raging Bolt Fourth Stratum",
+      "en": "Raging Bolt Fourth Stratum",
+      "fr": "Raging Bolt Fourth Stratum",
+      "es": "Raging Bolt Fourth Stratum",
+      "it": "Raging Bolt Fourth Stratum"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 124,
+    "names": {
+      "de": "Regigigas Cave of Ages",
+      "en": "Regigigas Cave of Ages",
+      "fr": "Regigigas Cave of Ages",
+      "es": "Regigigas Cave of Ages",
+      "it": "Regigigas Cave of Ages"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]
