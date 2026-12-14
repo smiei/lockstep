@@ -886,6 +886,11 @@ const de = {
         description:
           "Nur Arenaleiter (in Alola Inselkönige und Herrscher-Pokémon) und die Liga setzen einen Level-Cap. Rivalen und Schurken bleiben auf der Reise als Stationen zum Abhaken, ohne Level. Aus = jeder Kampf mit bekanntem Level ist ein Cap.",
       },
+      optionalStatics: {
+        label: "Optionale Statics",
+        description:
+          "Nimmt die festen Begegnungen dazu, die das Spiel nur als Hausregel anbietet (in Pokémon Odyssey die F.O.E.s und Seebosse): Sie erscheinen als Static-Standorte im Encounter-Tab und zählen in der Fortschrittsleiste mit. Aus = sie werden ausgeblendet.",
+      },
       includeKanto: {
         label: "Kanto einschließen",
         description:
@@ -2330,6 +2335,11 @@ const en: Dictionary = {
         description:
           "Only gym leaders (in Alola the kahunas and totem Pokémon) and the League set a level cap. Rivals and villains stay on the Journey as stations to tick off, without a level. Off = every fight with a known level is a cap.",
       },
+      optionalStatics: {
+        label: "Optional statics",
+        description:
+          "Adds the fixed encounters the game only offers as a house rule (in Pokémon Odyssey the F.O.E.s and sea bosses): they appear as static locations on the Encounter tab and count towards the progress bar. Off = they are hidden.",
+      },
       includeKanto: {
         label: "Include Kanto",
         description:
@@ -3769,6 +3779,11 @@ const fr: Dictionary = {
         label: "Limites de niveau uniquement pour les Arènes et la Ligue",
         description:
           "Seuls les Champions d’Arène (à Alola, les Doyens et les Pokémon Dominants) et la Ligue fixent une limite de niveau. Les rivaux et les méchants restent des étapes à cocher dans le Voyage, sans niveau. Désactivé = chaque combat dont le niveau est connu est une limite.",
+      },
+      optionalStatics: {
+        label: "Statiques optionnels",
+        description:
+          "Ajoute les rencontres fixes que le jeu ne propose qu'en règle maison (dans Pokémon Odyssey, les F.O.E. et les boss marins) : elles apparaissent comme lieux statiques dans l'onglet Rencontres et comptent dans la barre de progression. Désactivé = elles sont masquées.",
       },
       includeKanto: {
         label: "Inclure Kanto",
@@ -5211,6 +5226,11 @@ const es: Dictionary = {
         description:
           "Solo los Líderes de Gimnasio (en Alola, los Kahunas y los Pokémon Dominantes) y la Liga fijan un límite de nivel. Los rivales y los villanos siguen en el Viaje como etapas que marcar, sin nivel. Desactivado = cada combate con nivel conocido es un límite.",
       },
+      optionalStatics: {
+        label: "Estáticos opcionales",
+        description:
+          "Añade los encuentros fijos que el juego solo ofrece como regla de la casa (en Pokémon Odyssey, los F.O.E. y los jefes marinos): aparecen como lugares estáticos en la pestaña Encuentros y cuentan en la barra de progreso. Desactivado = se ocultan.",
+      },
       includeKanto: {
         label: "Incluir Kanto",
         description:
@@ -6651,6 +6671,11 @@ const it: Dictionary = {
         label: "Limiti di livello solo per Palestre e Lega",
         description:
           "Solo i Capipalestra (ad Alola i Kahuna e i Pokémon Dominanti) e la Lega fissano un limite di livello. Rivali e cattivi restano nel Viaggio come tappe da spuntare, senza livello. Disattivato = ogni lotta con livello noto è un limite.",
+      },
+      optionalStatics: {
+        label: "Statici opzionali",
+        description:
+          "Aggiunge gli incontri fissi che il gioco offre solo come regola della casa (in Pokémon Odyssey i F.O.E. e i boss marini): compaiono come luoghi statici nella scheda Incontri e contano nella barra di avanzamento. Disattivato = vengono nascosti.",
       },
       includeKanto: {
         label: "Includi Kanto",

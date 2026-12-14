@@ -268,6 +268,10 @@ function checkRoutes(c: Collector, routes: unknown) {
     if (route.region !== undefined && !REGIONS.includes(route.region as string)) {
       c.error("routes", `routes[${i}].region`, "must be \"kanto\"");
     }
+    // A static location the run's optionalStatics rule takes in (src/lib/regions.ts).
+    if (route.optional !== undefined && (route.optional !== true || route.type !== "static")) {
+      c.error("routes", `routes[${i}].optional`, "must be true, and only on a static location");
+    }
   });
 }
 

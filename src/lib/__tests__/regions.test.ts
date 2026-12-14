@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import fs from "node:fs";
-import { applyRegionRule, hasKanto, levelCapsInRun } from "@/lib/regions";
+import { applyRegionRule, hasKanto, hasOptionalStatics, levelCapsInRun } from "@/lib/regions";
 import { mergeRoutes } from "@/lib/customRoutes";
 import type { LevelCap, Route } from "@/lib/data";
 
@@ -128,5 +128,20 @@ describe("HeartGold / SoulSilver packs", () => {
     expect(region("heartgold", 40)).toBe("kanto");
     expect(region("soulsilver", 40)).toBeUndefined();
     expect(region("soulsilver", 33)).toBe("kanto");
+  });
+});
+
+describe("optional static locations", () => {
+  const withOptional = [route(1), route(2, { type: "static", optional: true }), route(3, { type: "static" })];
+
+  it("leaves them out unless the run's rule takes them in", () => {
+    expect(applyRegionRule(withOptional, { includeKanto: true }).map((r) => r.id)).toEqual([1, 3]);
+    expect(applyRegionRule(withOptional, { includeKanto: true, optionalStatics: false }).map((r) => r.id)).toEqual([1, 3]);
+    expect(applyRegionRule(withOptional, { includeKanto: true, optionalStatics: true }).map((r) => r.id)).toEqual([1, 2, 3]);
+  });
+
+  it("offers the rule only to games that have them", () => {
+    expect(hasOptionalStatics(withOptional)).toBe(true);
+    expect(hasOptionalStatics(routes)).toBe(false);
   });
 });

@@ -156,6 +156,9 @@ export type Route = {
   // Victory Road. The run's includeKanto rule decides whether it counts like
   // the main game or like post-game (src/lib/regions.ts).
   region?: Region;
+  // A static location offered as a house rule (Pokémon Odyssey's F.O.E.s and
+  // sea bosses): only part of a run whose optionalStatics rule is on.
+  optional?: boolean;
   // Set only by getRoutesForRun for a user-added route (negative id). Pack
   // JSONs never carry it, so `custom` absent === "comes from the game pack".
   custom?: boolean;

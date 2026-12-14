@@ -125,6 +125,8 @@ const GROUPS: [GroupId, BooleanSettingKey[]][] = [
     [
       "freeTeam",
       "statics",
+      // Only packs with optional static locations (Pokémon Odyssey's F.O.E.s).
+      "optionalStatics",
       // HeartGold/SoulSilver only: whether Kanto is part of the run.
       "includeKanto",
       // Only packs whose game has a no-trade option (see EVOLUTION_TOGGLES).
@@ -144,6 +146,7 @@ const CLAUSE_PARENTS: Partial<Record<BooleanSettingKey, BooleanSettingKey[]>> = 
   speciesClausePerPlayer: ["speciesClause"],
   speciesClauseLinkedLocksAll: ["speciesClause", "speciesClausePerPlayer"],
   staticsExemptFromClause: ["speciesClause"],
+  optionalStatics: ["statics"],
   fusionLocksBothFamilies: ["speciesClause"],
 };
 
@@ -178,6 +181,9 @@ const EVOLUTION_TOGGLES: Partial<Record<BooleanSettingKey, EvolutionOverrideCate
 
 // Toggles that only mean something in a game with a second region.
 const KANTO_ONLY_TOGGLES = new Set<BooleanSettingKey>(["includeKanto"]);
+
+// Toggles that only mean something in a game with optional static locations.
+const OPTIONAL_STATICS_TOGGLES = new Set<BooleanSettingKey>(["optionalStatics"]);
 
 // One switch row of the rule toggles.
 // The whole row is the control; it used to be a 20x36px target sitting at the
@@ -252,6 +258,7 @@ export function RulesView({
   presets,
   fusionEnabled = false,
   kantoEnabled = false,
+  optionalStaticsEnabled = false,
   evolutionCategories = [],
 }: {
   runKey: string;
@@ -267,6 +274,8 @@ export function RulesView({
   fusionEnabled?: boolean;
   // The game has a Kanto to leave out (HeartGold/SoulSilver).
   kantoEnabled?: boolean;
+  // The game has static locations only a house rule takes in (routes.json `optional`).
+  optionalStaticsEnabled?: boolean;
   // The randomizer rules the game pack has evolution changes for.
   evolutionCategories?: EvolutionOverrideCategory[];
   // App-wide, not run-scoped - the same list appears in every run.
@@ -447,6 +456,7 @@ export function RulesView({
       (key) =>
         (fusionEnabled || !FUSION_ONLY_TOGGLES.has(key)) &&
         (kantoEnabled || !KANTO_ONLY_TOGGLES.has(key)) &&
+        (optionalStaticsEnabled || !OPTIONAL_STATICS_TOGGLES.has(key)) &&
         (EVOLUTION_TOGGLES[key] === undefined || evolutionCategories.includes(EVOLUTION_TOGGLES[key])) &&
         (players.length > 1 || !SOULLINK_ONLY_TOGGLES.has(key)),
     );

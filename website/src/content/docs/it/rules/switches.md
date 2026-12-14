@@ -52,6 +52,7 @@ I tre interruttori delle evoluzioni esistono per ogni gioco ufficiale dalla Gen 
 | Incontri statici | attivo | I luoghi statici compaiono nella scheda Incontri e contano per l'avanzamento. |
 | Squadra libera (senza Nuzlocke) | disattivo | Per una partita normale: la scheda Squadra riceve il pulsante «Aggiungi Pokémon». |
 | Includi Kanto | attivo | Oro/Argento, Oro HeartGold/Argento SoulSilver e i loro hack: la run continua a Kanto. |
+| Statici opzionali | disattivato | Pokémon Odyssey: i suoi F.O.E. e boss marini contano come luoghi statici. |
 | Opzione del gioco: evoluzioni per scambio senza scambio | attivo | Pacchetti il cui gioco ha questa opzione (la traduzione tedesca di Modern Emerald): le evoluzioni per scambio avvengono salendo di livello, quelle semplici dal livello 37, le altre tenendo il loro strumento. |
 
 Infinite Fusion aggiunge quattro interruttori propri: vedi [Infinite Fusion](../fusion/).

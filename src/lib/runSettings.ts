@@ -89,6 +89,11 @@ export type RunSettings = {
   // post-game - collapsed on the Encounter tab, left out of the encounter and
   // Journey progress bars (src/lib/regions.ts).
   includeKanto: boolean;
+  // Only packs with routes marked `optional` (Pokémon Odyssey's F.O.E.s and sea
+  // bosses): those fixed encounters count as static locations of the run. Off
+  // by default - they are left out of the Encounter tab and the progress bars
+  // (src/lib/regions.ts). A child of `statics`.
+  optionalStatics: boolean;
   // Only gyms and the League set a level cap; rivals and villain bosses stay
   // on the Journey as stations without one (src/lib/levelCapRule.ts). Off =
   // every fight the pack has a level for is a cap. On by default, for runs
@@ -142,6 +147,7 @@ export const DEFAULT_RUN_SETTINGS: RunSettings = {
   fusionLocksBothFamilies: true,
   randomizerFuseEverything: false,
   includeKanto: true,
+  optionalStatics: false,
   capsGymsOnly: true,
   capTeamOffset: CAP_TEAM_OFFSET_DEFAULT,
   playerNames: { PLAYER1: "", PLAYER2: "", PLAYER3: "", PLAYER4: "" },

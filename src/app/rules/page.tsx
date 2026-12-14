@@ -9,7 +9,7 @@ import { CanonicalRun } from "@/components/CanonicalRun";
 import { IS_PUBLIC_INSTANCE } from "@/lib/instance";
 import { RunLanding } from "@/components/RunLanding";
 import { getRoutesForRun } from "@/lib/runRoutes";
-import { hasKanto } from "@/lib/regions";
+import { hasKanto, hasOptionalStatics } from "@/lib/regions";
 
 export const dynamic = "force-dynamic";
 
@@ -42,6 +42,7 @@ export default async function RulesPage({
   // Pre-existing runs (created before the rules feature) have '' - show the
   // built-in ruleset for them instead of an empty page.
   const markdown = runRow?.rulesMarkdown.trim() ? runRow.rulesMarkdown : defaultMarkdown;
+  const runRoutes = await getRoutesForRun(runId, gameId);
 
   return (
     <>
@@ -56,7 +57,8 @@ export default async function RulesPage({
         settings={settings}
         presets={presets}
         fusionEnabled={Boolean(getGameOrDefault(gameId).fusion)}
-        kantoEnabled={hasKanto(await getRoutesForRun(runId, gameId))}
+        kantoEnabled={hasKanto(runRoutes)}
+        optionalStaticsEnabled={hasOptionalStatics(runRoutes)}
         evolutionCategories={getEvolutionOverrideCategories(gameId)}
       />
     </>

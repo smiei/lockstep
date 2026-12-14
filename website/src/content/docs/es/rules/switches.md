@@ -52,6 +52,7 @@ Los tres interruptores de evolución existen en todos los juegos oficiales de la
 | Encuentros estáticos | activado | Los lugares estáticos aparecen en la pestaña Encuentros y cuentan para el progreso. |
 | Equipo libre (sin Nuzlocke) | desactivado | Para una partida normal: la pestaña Equipo incorpora el botón «Añadir Pokémon». |
 | Incluir Kanto | activado | Oro/Plata, Oro HeartGold/Plata SoulSilver y sus hacks: el run continúa en Kanto. |
+| Estáticos opcionales | desactivado | Pokémon Odyssey: sus F.O.E. y jefes marinos cuentan como lugares estáticos. |
 | Opción del juego: evoluciones por intercambio sin intercambio | activado | Paquetes cuyo juego tiene esa opción (la traducción alemana de Modern Emerald): las evoluciones por intercambio ocurren al subir de nivel, las simples desde el nivel 37, las demás con su objeto equipado. |
 
 Infinite Fusion añade cuatro interruptores propios: consulta [Infinite Fusion](../fusion/).

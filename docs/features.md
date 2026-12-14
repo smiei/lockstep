@@ -134,6 +134,7 @@ Per-run rule toggles, grouped by theme (catching and clauses, level caps, Blindf
 - **Static encounters** and their clause exemption.
 - **Level caps only for gyms and the League** (on by default) and the **team's distance to the cap**: one Pokémon may reach the cap, the rest stay that many levels below it (0–10, default 2).
 - **Include Kanto** (only in games with Kanto as a second region, see the Encounter tab).
+- **Optional statics** (only in games that offer fixed encounters as a house rule, like Pokémon Odyssey's F.O.E.s; off by default).
 
 On top of the toggles:
 - **Blind flight** hides everything the app works out for you: type matchups, move lists and descriptions. **Lock blind flight** (nested under it) keeps it on for runs played without any help: the header button can no longer switch it off for a quick peek, only the rule itself can. **Hide Pokémon types too** (also nested under it, and settable in advance while blind flight is off) takes away the Pokémon's own types as well - on the team, in the Pokédex (its type column), in Battle & Catch, and the Team tab's type filter - leaving the encounter and link tracking and the plain type chart.

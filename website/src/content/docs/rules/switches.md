@@ -52,6 +52,7 @@ The three evolution switches exist for every official game from Gen 1 to 7 and c
 | Static encounters | on | Static places show on the Encounter tab and count for progress. |
 | Free team (no Nuzlocke) | off | For an ordinary playthrough: the Team tab gets an "add a Pokémon" button. |
 | Include Kanto | on | Gold/Silver, HeartGold/SoulSilver and their hacks: the run continues into Kanto. |
+| Optional statics | off | Pokémon Odyssey: its F.O.E.s and sea bosses count as static locations. |
 | Game option: trade evolutions without trading | on | Packs whose game has that option (the German translation of Modern Emerald): trade evolutions happen on level-up, plain ones from level 37, the others holding their item. |
 
 Infinite Fusion adds four switches of its own: see [Infinite Fusion](../fusion/).

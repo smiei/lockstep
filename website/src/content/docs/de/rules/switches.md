@@ -52,6 +52,7 @@ Die drei Entwicklungs-Schalter gibt es für jedes offizielle Spiel von Gen 1 bis
 | Static-Encounter | an | Static-Orte erscheinen im Tab Encounter und zählen für den Fortschritt. |
 | Freies Team (keine Nuzlocke) | aus | Für einen normalen Durchgang: Der Tab Team bekommt einen Knopf „Pokémon hinzufügen“. |
 | Kanto einschließen | an | Gold/Silber, HeartGold/SoulSilver und ihre Hacks: Der Run geht in Kanto weiter. |
+| Optionale Statics | aus | Pokémon Odyssey: Seine F.O.E.s und Seebosse zählen als Static-Standorte. |
 | Spieloption: Tauschentwicklungen ohne Tausch | an | Pakete, deren Spiel diese Option hat (die deutsche Übersetzung von Modern Emerald): Tauschentwicklungen per Level-up, einfache ab Level 37, die übrigen mit ihrem getragenen Item. |
 
 Infinite Fusion bringt vier eigene Schalter mit: siehe [Infinite Fusion](../fusion/).
