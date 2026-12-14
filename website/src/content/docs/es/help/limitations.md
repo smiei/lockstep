@@ -44,10 +44,18 @@ Estos juegos listan los gimnasios, rivales, villanos y la Liga, pero no a los en
 - **Clima** en el Área Silvestre de Espada/Escudo.
 - **Probabilidades** en los juegos de Switch: son las cifras de rareza de la fuente; Escarlata/Púrpura agrupa sus Pokémon por bioma.
 - **Árboles de Golpe Cabeza** y regalos en Sacred Gold, Storm Silver y Renegade Platinum.
+- **Pokémon Odyssey:** no aparecen los intercambios del juego, los combates de entrenamiento de Talrega, las revanchas tras los créditos en el Lixin's Café ni el Abyssal God; las probabilidades de la Supercaña vienen de la hoja del propio hack.
+
+## Imágenes
+
+- **Portadas:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey y Run & Bun aún no tienen portada y muestran un mosaico dibujado. Los demás ROM hacks e Infinite Fusion la toman de SteamGridDB; una instancia autoalojada necesita para ello su propia clave de API ([portadas de los ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Los Pokémon propios de un ROM hack** (en Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux y Pokémon Odyssey) no tienen sprite y muestran un marcador.
+- **Las imágenes de entrenadores** vienen de Pokémon Showdown. Los personajes propios de un hack (por ejemplo en Unbound y Pokémon Odyssey) y los entrenadores sin imagen en Showdown muestran su inicial en su lugar.
 
 ## Seguimiento automático desde el juego
 
 - **Probado con juegos reales:** Rojo Fuego, Esmeralda, Oro HeartGold y Platino con RetroArch, mGBA y BizHawk. Rubí, Zafiro, Verde Hoja, Diamante, Perla, Plata SoulSilver y los hacks usan la misma técnica, pero aún no se han jugado enteros; DeSmuME es [experimental](../../tracking/desmume/).
+- **ROM hacks:** solo se pueden tomar del juego los hacks que aparecen en [juegos](../../tracking/overview/#juegos); los hacks de GBA, Heart & Soul y Platinum Kaizo no.
 - **Las medallas de Kanto en Oro HeartGold/Plata SoulSilver**, y en la 4.ª generación los rivales, villanos y la Liga, no se marcan solos con el seguimiento automático; siguen siendo manuales.
 - **Los juegos aleatorizados** generan más avisos pidiendo la ruta, porque la especie ya no permite deducir a cuál de las entradas de un lugar corresponde.
 - **Los huevos criados** llevan como lugar de encuentro el sitio donde eclosionaron; Lockstep puede sugerirlos allí.

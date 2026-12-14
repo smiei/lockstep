@@ -44,10 +44,18 @@ Ces jeux listent les Arènes, les rivaux, les méchants et la Ligue, mais pas le
 - **La météo** dans les Terres Sauvages d’Épée/Bouclier.
 - **Les probabilités** dans les jeux Switch sont les indices de rareté de la source ; Écarlate/Violet regroupe ses Pokémon par biome.
 - **Les arbres à Coup d’Boule** et cadeaux dans Sacred Gold, Storm Silver et Renegade Platinum.
+- **Pokémon Odyssey :** les échanges en jeu, les combats d’entraînement de Talrega, les revanches d’après-générique au Lixin’s Café et l’Abyssal God ne sont pas listés ; les chances de la Super Canne viennent du tableau du hack.
+
+## Images
+
+- **Jaquettes :** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey et Run & Bun n’ont pas encore de jaquette et affichent une tuile dessinée. Les autres ROM hacks et Infinite Fusion prennent la leur sur SteamGridDB ; une instance auto-hébergée a besoin de sa propre clé d’API pour cela ([jaquettes des ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Les Pokémon propres à un ROM hack** (dans Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux et Pokémon Odyssey) n’ont pas de sprite et affichent un espace réservé.
+- **Les images de Dresseurs** viennent de Pokémon Showdown. Les personnages propres à un hack (par exemple dans Unbound et Pokémon Odyssey) et les Dresseurs sans image sur Showdown affichent leur initiale à la place.
 
 ## Suivi automatique depuis le jeu
 
 - **Testé sur de vrais jeux :** Rouge Feu, Émeraude, Or HeartGold et Platine avec RetroArch, mGBA et BizHawk. Rubis, Saphir, Vert Feuille, Diamant, Perle, Argent SoulSilver et les hacks utilisent la même technique mais n’ont pas encore été joués de bout en bout ; DeSmuME est [expérimental](../../tracking/desmume/).
+- **ROM hacks :** seuls les hacks cités sous [jeux](../../tracking/overview/#jeux) peuvent être repris ; les hacks GBA, Heart & Soul et Platinum Kaizo non.
 - **Les badges de Kanto dans Or HeartGold/Argent SoulSilver**, ainsi qu’en 4e génération les rivaux, les méchants et la Ligue, ne sont pas cochés par le suivi automatique ; ils restent manuels.
 - **Les jeux randomisés** génèrent plus de notes demandant la route, car l’espèce ne permet plus de savoir quelle entrée d’un lieu est concernée.
 - **Les œufs issus de la pension** portent le lieu où ils ont éclos comme lieu de rencontre ; Lockstep peut donc les proposer à cet endroit.

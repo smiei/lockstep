@@ -44,10 +44,18 @@ Questi giochi elencano Palestre, rivali, cattivi e Lega, ma non i normali allena
 - **Meteo** nelle Terre Selvagge di Spada/Scudo.
 - **Probabilità** nei giochi Switch: riportano i valori di rarità della fonte; Scarlatto/Violetto raggruppa i Pokémon per bioma.
 - **Alberi da Bottintesta** e regali in Sacred Gold, Storm Silver e Renegade Platinum.
+- **Pokémon Odyssey:** mancano gli scambi nel gioco, gli scontri di allenamento di Talrega, le rivincite dopo i titoli di coda al Lixin's Café e l'Abyssal God; le probabilità del Superamo vengono dal foglio del hack.
+
+## Immagini
+
+- **Copertine:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey e Run & Bun non hanno ancora una copertina e mostrano una tessera disegnata. Gli altri ROM hack e Infinite Fusion prendono la loro da SteamGridDB; un'istanza self-hosted ha bisogno per questo di una propria chiave API ([copertine dei ROM hack](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **I Pokémon propri di un ROM hack** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux e Pokémon Odyssey) non hanno uno sprite e mostrano un segnaposto.
+- **Le immagini degli allenatori** vengono da Pokémon Showdown. I personaggi propri di un hack (per esempio in Unbound e Pokémon Odyssey) e gli allenatori senza immagine su Showdown mostrano invece la loro iniziale.
 
 ## Tracciamento automatico dal gioco
 
 - **Verificato con giochi reali:** Rosso Fuoco, Smeraldo, Oro HeartGold e Platino tramite RetroArch, mGBA e BizHawk. Rubino, Zaffiro, Verde Foglia, Diamante, Perla, Argento SoulSilver e gli hack usano la stessa tecnica ma non sono ancora stati giocati dall'inizio alla fine; DeSmuME è [sperimentale](../../tracking/desmume/).
+- **ROM hack:** si possono riprendere solo gli hack elencati in [giochi](../../tracking/overview/#giochi); gli hack GBA, Heart & Soul e Platinum Kaizo no.
 - **Le medaglie di Kanto in Oro HeartGold/Argento SoulSilver**, e in generazione 4 i rivali, i cattivi e la Lega, non vengono spuntati dal tracciamento automatico e restano manuali.
 - **I giochi randomizzati** generano più avvisi che chiedono il percorso, perché la specie non rivela più quale voce di un luogo intendere.
 - **Le uova schiuse** portano come luogo d'incontro quello della schiusa; Lockstep potrebbe suggerirle lì.

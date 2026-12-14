@@ -44,10 +44,18 @@ These games list the gyms, rivals, villains and the League, but not the ordinary
 - **Weather** in Sword/Shield's Wild Area.
 - **Chances** in the Switch games are the source's rarity figures; Scarlet/Violet groups its Pokémon by biome.
 - **Headbutt trees** and gifts in Sacred Gold, Storm Silver and Renegade Platinum.
+- **Pokémon Odyssey:** in-game trades, the Talrega training fights, the post-game rematches in Lixin's Café and the Abyssal God are not listed; the Super Rod's chances come from the hack's own sheet.
+
+## Pictures
+
+- **Covers:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey and Run & Bun have no cover yet and show a drawn tile. The other ROM hacks and Infinite Fusion get theirs from SteamGridDB; a self-hosted instance needs its own API key for them ([ROM hack covers](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **A ROM hack's own Pokémon** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux and Pokémon Odyssey) have no sprite and show a placeholder.
+- **Trainer pictures** come from Pokémon Showdown. A hack's own characters (in Unbound and Pokémon Odyssey, for example) and trainers Showdown has no picture for show their initial instead.
 
 ## Auto-tracking from the game
 
 - **Checked with real games:** FireRed, Emerald, HeartGold and Platinum through RetroArch, mGBA and BizHawk. Ruby, Sapphire, LeafGreen, Diamond, Pearl, SoulSilver and the hacks use the same technique but have not been played through yet; DeSmuME is [experimental](../../tracking/desmume/).
+- **ROM hacks:** only the hacks named under [games](../../tracking/overview/#games) can be taken over; the GBA hacks, Heart & Soul and Platinum Kaizo cannot.
 - **Kanto badges in HeartGold/SoulSilver**, and in Generation 4 rivals, villains and the League, are not ticked off by auto-tracking; they stay manual.
 - **Randomized games** bring more notes asking for the route, because the species no longer tells which of a place's entries is meant.
 - **Bred eggs** carry the place they hatched as their met location; Lockstep may suggest them there.

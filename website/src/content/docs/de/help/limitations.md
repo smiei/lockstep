@@ -44,10 +44,18 @@ Diese Spiele führen Arenen, Rivalen, Schurken und die Liga, aber nicht die norm
 - **Wetter** in der Naturzone von Schwert/Schild.
 - **Chancen** in den Switch-Spielen sind die Seltenheitsangaben der Quelle; Karmesin/Purpur ordnet seine Pokémon nach Biom.
 - **Kopfnuss-Bäume** und Geschenke in Sacred Gold, Storm Silver und Renegade Platinum.
+- **Pokémon Odyssey:** Tausche im Spiel, die Trainingskämpfe in Talrega, die Revanchen nach dem Abspann im Lixin's Café und der Abyssal God fehlen; die Chancen der Superangel stammen aus der Tabelle des Hacks.
+
+## Bilder
+
+- **Cover:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey und Run & Bun haben noch kein Cover und zeigen eine gezeichnete Kachel. Die anderen ROM-Hacks und Infinite Fusion bekommen ihres von SteamGridDB; eine selbst gehostete Instanz braucht dafür einen eigenen API-Schlüssel ([Cover der ROM-Hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Die eigenen Pokémon eines ROM-Hacks** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux und Pokémon Odyssey) haben kein Sprite und zeigen einen Platzhalter.
+- **Trainerbilder** kommen von Pokémon Showdown. Eigene Figuren eines Hacks (etwa in Unbound und Pokémon Odyssey) und Trainer, für die Showdown kein Bild hat, zeigen stattdessen ihren Anfangsbuchstaben.
 
 ## Aus dem Spiel übernehmen
 
 - **Im echten Spiel geprüft** sind Feuerrot, Smaragd, HeartGold und Platin über RetroArch, mGBA und BizHawk. Rubin, Saphir, Blattgrün, Diamant, Perl, SoulSilver und die Hacks nutzen dieselbe Technik, sind aber noch nicht durchgespielt; DeSmuME ist [experimentell](../../tracking/desmume/).
+- **ROM-Hacks:** übernehmen lassen sich nur die Hacks, die unter [Spiele](../../tracking/overview/#spiele) stehen; die GBA-Hacks, Heart & Soul und Platinum Kaizo nicht.
 - **Kanto-Orden in HeartGold/SoulSilver** und in Generation 4 Rivalen, Schurken und die Liga hakt die Übernahme nicht ab; das bleibt Handarbeit.
 - **Randomisierte Spiele** bringen mehr Meldungen zur Routenwahl, weil die Art nicht verrät, welcher Eintrag eines Ortes gemeint ist.
 - **Selbst gezüchtete Eier** tragen als Fundort den Ort, an dem sie geschlüpft sind; Lockstep kann sie dort vorschlagen.
