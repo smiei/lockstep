@@ -1,0 +1,271 @@
+[
+  {
+    "from": 64,
+    "to": 65,
+    "comment": "Kadabra -> Alakazam",
+    "method": {
+      "kind": "level",
+      "level": 42
+    },
+    "category": "game"
+  },
+  {
+    "from": 67,
+    "to": 68,
+    "comment": "Machoke -> Machamp",
+    "method": {
+      "kind": "level",
+      "level": 38
+    },
+    "category": "game"
+  },
+  {
+    "from": 75,
+    "to": 76,
+    "comment": "Graveler -> Golem",
+    "method": {
+      "kind": "level",
+      "level": 38
+    },
+    "category": "game"
+  },
+  {
+    "from": 93,
+    "to": 94,
+    "comment": "Haunter -> Gengar",
+    "method": {
+      "kind": "level",
+      "level": 42
+    },
+    "category": "game"
+  },
+  {
+    "from": 61,
+    "to": 186,
+    "comment": "Poliwhirl -> Politoed",
+    "method": {
+      "kind": "item",
+      "item": "kings-rock"
+    },
+    "category": "game"
+  },
+  {
+    "from": 79,
+    "to": 199,
+    "comment": "Slowpoke -> Slowking",
+    "method": {
+      "kind": "item",
+      "item": "kings-rock"
+    },
+    "category": "game"
+  },
+  {
+    "from": 95,
+    "to": 208,
+    "comment": "Onix -> Steelix",
+    "method": {
+      "kind": "item",
+      "item": "metal-coat"
+    },
+    "category": "game"
+  },
+  {
+    "from": 123,
+    "to": 212,
+    "comment": "Scyther -> Scizor",
+    "method": {
+      "kind": "item",
+      "item": "metal-coat"
+    },
+    "category": "game"
+  },
+  {
+    "from": 117,
+    "to": 230,
+    "comment": "Seadra -> Kingdra",
+    "method": {
+      "kind": "item",
+      "item": "dragon-scale"
+    },
+    "category": "game"
+  },
+  {
+    "from": 137,
+    "to": 233,
+    "comment": "Porygon -> Porygon2",
+    "method": {
+      "kind": "item",
+      "item": "up-grade"
+    },
+    "category": "game"
+  },
+  {
+    "from": 366,
+    "to": 367,
+    "comment": "Clamperl -> Huntail",
+    "method": {
+      "kind": "item",
+      "item": "deep-sea-tooth"
+    },
+    "category": "game"
+  },
+  {
+    "from": 366,
+    "to": 368,
+    "comment": "Clamperl -> Gorebyss",
+    "method": {
+      "kind": "item",
+      "item": "deep-sea-scale"
+    },
+    "category": "game"
+  },
+  {
+    "from": 112,
+    "to": 464,
+    "comment": "Rhydon -> Rhyperior",
+    "method": {
+      "kind": "item",
+      "item": "protector"
+    },
+    "category": "game"
+  },
+  {
+    "from": 125,
+    "to": 466,
+    "comment": "Electabuzz -> Electivire",
+    "method": {
+      "kind": "item",
+      "item": "electirizer"
+    },
+    "category": "game"
+  },
+  {
+    "from": 126,
+    "to": 467,
+    "comment": "Magmar -> Magmortar",
+    "method": {
+      "kind": "item",
+      "item": "magmarizer"
+    },
+    "category": "game"
+  },
+  {
+    "from": 233,
+    "to": 474,
+    "comment": "Porygon2 -> Porygon-Z",
+    "method": {
+      "kind": "item",
+      "item": "dubious-disc"
+    },
+    "category": "game"
+  },
+  {
+    "from": 356,
+    "to": 477,
+    "comment": "Dusclops -> Dusknoir",
+    "method": {
+      "kind": "item",
+      "item": "reaper-cloth"
+    },
+    "category": "game"
+  },
+  {
+    "from": 525,
+    "to": 526,
+    "comment": "Boldore -> Gigalith",
+    "method": {
+      "kind": "item",
+      "item": "black-augurite"
+    },
+    "category": "game"
+  },
+  {
+    "from": 533,
+    "to": 534,
+    "comment": "Gurdurr -> Conkeldurr",
+    "method": {
+      "kind": "item",
+      "item": "protector"
+    },
+    "category": "game"
+  },
+  {
+    "from": 588,
+    "to": 589,
+    "comment": "Karrablast -> Escavalier",
+    "method": {
+      "kind": "item",
+      "item": "metal-coat"
+    },
+    "category": "game"
+  },
+  {
+    "from": 616,
+    "to": 617,
+    "comment": "Shelmet -> Accelgor",
+    "method": {
+      "kind": "happiness"
+    },
+    "category": "game"
+  },
+  {
+    "from": 669,
+    "to": 671,
+    "comment": "Flabébé -> Florges",
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 682,
+    "to": 683,
+    "comment": "Spritzee -> Aromatisse",
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 684,
+    "to": 685,
+    "comment": "Swirlix -> Slurpuff",
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 133,
+    "to": 700,
+    "comment": "Eevee -> Sylveon",
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    },
+    "category": "game"
+  },
+  {
+    "from": 708,
+    "to": 709,
+    "comment": "Phantump -> Trevenant",
+    "method": {
+      "kind": "level",
+      "level": 38
+    },
+    "category": "game"
+  },
+  {
+    "from": 625,
+    "to": 983,
+    "comment": "Bisharp -> Kingambit",
+    "method": {
+      "kind": "item",
+      "item": "kings-rock"
+    },
+    "category": "game"
+  }
+]

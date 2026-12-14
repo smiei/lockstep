@@ -1,0 +1,29 @@
+{
+  "bitter-malice": {
+    "pp": 15
+  },
+  "giga-drain": {
+    "pp": 25
+  },
+  "leech-life": {
+    "power": 60
+  },
+  "lunar-blessing": {
+    "pp": 10
+  },
+  "mat-block": {
+    "pp": 15
+  },
+  "mega-drain": {
+    "pp": 25
+  },
+  "poison-sting": {
+    "power": 30
+  },
+  "psychic-fangs": {
+    "pp": 15
+  },
+  "victory-dance": {
+    "pp": 20
+  }
+}

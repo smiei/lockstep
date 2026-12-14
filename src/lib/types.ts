@@ -45,6 +45,9 @@ export type GameSummary = {
   fusion?: boolean;
   // official / romhack / fangame (game.json kind) - the dialog groups by it.
   kind?: "official" | "romhack" | "fangame";
+  // A translated ROM hack (game.json textLanguage): its places and trainers are
+  // named in that language too, so the "English only" note does not apply.
+  translated?: boolean;
   // game.json generation - the New Run page filters its cover grid by it.
   generation?: number;
   // The game's cover (getGameCover): a file in public/covers on a private

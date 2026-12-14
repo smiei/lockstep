@@ -1,0 +1,1788 @@
+[
+  {
+    "id": 2,
+    "names": {
+      "de": "Neuborkia (Starter)",
+      "en": "New Bark Town (Starter)",
+      "fr": "New Bark Town (Starter)",
+      "es": "New Bark Town (Starter)",
+      "it": "New Bark Town (Starter)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 1,
+    "names": {
+      "de": "Neuborkia",
+      "en": "New Bark Town",
+      "fr": "New Bark Town",
+      "es": "New Bark Town",
+      "it": "New Bark Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Route 29",
+      "en": "Route 29",
+      "fr": "Route 29",
+      "es": "Route 29",
+      "it": "Route 29"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Route 46",
+      "en": "Route 46",
+      "fr": "Route 46",
+      "es": "Route 46",
+      "it": "Route 46"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Rosalia City",
+      "en": "Cherrygrove City",
+      "fr": "Cherrygrove City",
+      "es": "Cherrygrove City",
+      "it": "Cherrygrove City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Route 30",
+      "en": "Route 30",
+      "fr": "Route 30",
+      "es": "Route 30",
+      "it": "Route 30"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Route 31",
+      "en": "Route 31",
+      "fr": "Route 31",
+      "es": "Route 31",
+      "it": "Route 31"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Dunkelhöhle",
+      "en": "Dark Cave",
+      "fr": "Dark Cave",
+      "es": "Dark Cave",
+      "it": "Dark Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Viola City",
+      "en": "Violet City",
+      "fr": "Violet City",
+      "es": "Violet City",
+      "it": "Violet City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Viola City (Togepi-Ei)",
+      "en": "Violet City (Togepi Egg)",
+      "fr": "Violet City (Togepi Egg)",
+      "es": "Violet City (Togepi Egg)",
+      "it": "Violet City (Togepi Egg)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Knofensa-Turm",
+      "en": "Sprout Tower",
+      "fr": "Sprout Tower",
+      "es": "Sprout Tower",
+      "it": "Sprout Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Route 32",
+      "en": "Route 32",
+      "fr": "Route 32",
+      "es": "Route 32",
+      "it": "Route 32"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Alph-Ruinen",
+      "en": "Ruins of Alph",
+      "fr": "Ruins of Alph",
+      "es": "Ruins of Alph",
+      "it": "Ruins of Alph"
+    },
+    "type": "route"
+  },
+  {
+    "id": 124,
+    "names": {
+      "de": "Alph-Ruinen (Fossilien)",
+      "en": "Ruins of Alph (Fossils)",
+      "fr": "Ruins of Alph (Fossils)",
+      "es": "Ruins of Alph (Fossils)",
+      "it": "Ruins of Alph (Fossils)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Einheitstunnel",
+      "en": "Union Cave",
+      "fr": "Union Cave",
+      "es": "Union Cave",
+      "it": "Union Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 33",
+      "en": "Route 33",
+      "fr": "Route 33",
+      "es": "Route 33",
+      "it": "Route 33"
+    },
+    "type": "route"
+  },
+  {
+    "id": 125,
+    "names": {
+      "de": "Azalea City",
+      "en": "Azalea Town",
+      "fr": "Azalea Town",
+      "es": "Azalea Town",
+      "it": "Azalea Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Flegmon-Brunnen",
+      "en": "Slowpoke Well",
+      "fr": "Slowpoke Well",
+      "es": "Slowpoke Well",
+      "it": "Slowpoke Well"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Steineichenwald",
+      "en": "Ilex Forest",
+      "fr": "Ilex Forest",
+      "es": "Ilex Forest",
+      "it": "Ilex Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Route 34",
+      "en": "Route 34",
+      "fr": "Route 34",
+      "es": "Route 34",
+      "it": "Route 34"
+    },
+    "type": "route"
+  },
+  {
+    "id": 126,
+    "names": {
+      "de": "Dukatia City",
+      "en": "Goldenrod City",
+      "fr": "Goldenrod City",
+      "es": "Goldenrod City",
+      "it": "Goldenrod City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Dukatia City (Habitak)",
+      "en": "Goldenrod City (Spearow)",
+      "fr": "Goldenrod City (Spearow)",
+      "es": "Goldenrod City (Spearow)",
+      "it": "Goldenrod City (Spearow)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Dukatia City (Evoli)",
+      "en": "Goldenrod City (Eevee)",
+      "fr": "Goldenrod City (Eevee)",
+      "es": "Goldenrod City (Eevee)",
+      "it": "Goldenrod City (Eevee)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Route 35",
+      "en": "Route 35",
+      "fr": "Route 35",
+      "es": "Route 35",
+      "it": "Route 35"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Nationalpark",
+      "en": "National Park",
+      "fr": "National Park",
+      "es": "National Park",
+      "it": "National Park"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Route 36",
+      "en": "Route 36",
+      "fr": "Route 36",
+      "es": "Route 36",
+      "it": "Route 36"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Route 36 (Mogelbaum)",
+      "en": "Route 36 (Sudowoodo)",
+      "fr": "Route 36 (Sudowoodo)",
+      "es": "Route 36 (Sudowoodo)",
+      "it": "Route 36 (Sudowoodo)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Route 37",
+      "en": "Route 37",
+      "fr": "Route 37",
+      "es": "Route 37",
+      "it": "Route 37"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Teak City",
+      "en": "Ecruteak City",
+      "fr": "Ecruteak City",
+      "es": "Ecruteak City",
+      "it": "Ecruteak City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Turmruine",
+      "en": "Burned Tower",
+      "fr": "Burned Tower",
+      "es": "Burned Tower",
+      "it": "Burned Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Einheitstunnel (Lapras)",
+      "en": "Union Cave (Lapras)",
+      "fr": "Union Cave (Lapras)",
+      "es": "Union Cave (Lapras)",
+      "it": "Union Cave (Lapras)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Route 38",
+      "en": "Route 38",
+      "fr": "Route 38",
+      "es": "Route 38",
+      "it": "Route 38"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 39",
+      "en": "Route 39",
+      "fr": "Route 39",
+      "es": "Route 39",
+      "it": "Route 39"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Oliviana City",
+      "en": "Olivine City",
+      "fr": "Olivine City",
+      "es": "Olivine City",
+      "it": "Olivine City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Route 40",
+      "en": "Route 40",
+      "fr": "Route 40",
+      "es": "Route 40",
+      "it": "Route 40"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Route 41",
+      "en": "Route 41",
+      "fr": "Route 41",
+      "es": "Route 41",
+      "it": "Route 41"
+    },
+    "type": "route"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Strudelinseln",
+      "en": "Whirl Islands",
+      "fr": "Whirl Islands",
+      "es": "Whirl Islands",
+      "it": "Whirl Islands"
+    },
+    "type": "route"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Anemonia City",
+      "en": "Cianwood City",
+      "fr": "Cianwood City",
+      "es": "Cianwood City",
+      "it": "Cianwood City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Anemonia City (Pottrott)",
+      "en": "Cianwood City (Shuckle)",
+      "fr": "Cianwood City (Shuckle)",
+      "es": "Cianwood City (Shuckle)",
+      "it": "Cianwood City (Shuckle)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 127,
+    "names": {
+      "de": "Anemonia City (Tentacha)",
+      "en": "Cianwood City (Tentacool)",
+      "fr": "Cianwood City (Tentacool)",
+      "es": "Cianwood City (Tentacool)",
+      "it": "Cianwood City (Tentacool)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Route 47",
+      "en": "Route 47",
+      "fr": "Route 47",
+      "es": "Route 47",
+      "it": "Route 47"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Felsschlundhöhle",
+      "en": "Cliff Cave",
+      "fr": "Cliff Cave",
+      "es": "Cliff Cave",
+      "it": "Cliff Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Route 48",
+      "en": "Route 48",
+      "fr": "Route 48",
+      "es": "Route 48",
+      "it": "Route 48"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Safari-Zone",
+      "en": "Safari Zone",
+      "fr": "Safari Zone",
+      "es": "Safari Zone",
+      "it": "Safari Zone"
+    },
+    "type": "route"
+  },
+  {
+    "id": 128,
+    "names": {
+      "de": "Safari-Zone (Hoenn-Geschenk)",
+      "en": "Safari Zone (Hoenn Gift)",
+      "fr": "Safari Zone (Hoenn Gift)",
+      "es": "Safari Zone (Hoenn Gift)",
+      "it": "Safari Zone (Hoenn Gift)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Route 42",
+      "en": "Route 42",
+      "fr": "Route 42",
+      "es": "Route 42",
+      "it": "Route 42"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Kesselberg",
+      "en": "Mt. Mortar",
+      "fr": "Mt. Mortar",
+      "es": "Mt. Mortar",
+      "it": "Mt. Mortar"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Kesselberg (Rabauz)",
+      "en": "Mt. Mortar (Tyrogue)",
+      "fr": "Mt. Mortar (Tyrogue)",
+      "es": "Mt. Mortar (Tyrogue)",
+      "it": "Mt. Mortar (Tyrogue)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 129,
+    "names": {
+      "de": "Mahagonia City",
+      "en": "Mahogany Town",
+      "fr": "Mahogany Town",
+      "es": "Mahogany Town",
+      "it": "Mahogany Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Route 43",
+      "en": "Route 43",
+      "fr": "Route 43",
+      "es": "Route 43",
+      "it": "Route 43"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "See des Zorns",
+      "en": "Lake of Rage",
+      "fr": "Lake of Rage",
+      "es": "Lake of Rage",
+      "it": "Lake of Rage"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "See des Zorns (Rotes Garados)",
+      "en": "Lake of Rage (Red Gyarados)",
+      "fr": "Lake of Rage (Red Gyarados)",
+      "es": "Lake of Rage (Red Gyarados)",
+      "it": "Lake of Rage (Red Gyarados)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Rocket HQ",
+      "en": "Rocket Hideout",
+      "fr": "Rocket Hideout",
+      "es": "Rocket Hideout",
+      "it": "Rocket Hideout"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Route 44",
+      "en": "Route 44",
+      "fr": "Route 44",
+      "es": "Route 44",
+      "it": "Route 44"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Eispfad",
+      "en": "Ice Path",
+      "fr": "Ice Path",
+      "es": "Ice Path",
+      "it": "Ice Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Ebenholz City",
+      "en": "Blackthorn City",
+      "fr": "Blackthorn City",
+      "es": "Blackthorn City",
+      "it": "Blackthorn City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Drachenhöhle",
+      "en": "Dragon's Den",
+      "fr": "Dragon's Den",
+      "es": "Dragon's Den",
+      "it": "Dragon's Den"
+    },
+    "type": "route"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Drachenhöhle (Dratini)",
+      "en": "Dragon's Den (Dratini)",
+      "fr": "Dragon's Den (Dratini)",
+      "es": "Dragon's Den (Dratini)",
+      "it": "Dragon's Den (Dratini)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Route 45",
+      "en": "Route 45",
+      "fr": "Route 45",
+      "es": "Route 45",
+      "it": "Route 45"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Glockenturm",
+      "en": "Bell Tower",
+      "fr": "Bell Tower",
+      "es": "Bell Tower",
+      "it": "Bell Tower"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Glockenturm (Ho-Oh)",
+      "en": "Bell Tower (Ho-Oh)",
+      "fr": "Bell Tower (Ho-Oh)",
+      "es": "Bell Tower (Ho-Oh)",
+      "it": "Bell Tower (Ho-Oh)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Strudelinseln (Lugia)",
+      "en": "Whirl Islands (Lugia)",
+      "fr": "Whirl Islands (Lugia)",
+      "es": "Whirl Islands (Lugia)",
+      "it": "Whirl Islands (Lugia)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Route 27",
+      "en": "Route 27",
+      "fr": "Route 27",
+      "es": "Route 27",
+      "it": "Route 27"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Tohjo-Fälle",
+      "en": "Tohjo Falls",
+      "fr": "Tohjo Falls",
+      "es": "Tohjo Falls",
+      "it": "Tohjo Falls"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Route 26",
+      "en": "Route 26",
+      "fr": "Route 26",
+      "es": "Route 26",
+      "it": "Route 26"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Umherstreifend (Raikou)",
+      "en": "Roaming (Raikou)",
+      "fr": "Roaming (Raikou)",
+      "es": "Roaming (Raikou)",
+      "it": "Roaming (Raikou)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Umherstreifend (Entei)",
+      "en": "Roaming (Entei)",
+      "fr": "Roaming (Entei)",
+      "es": "Roaming (Entei)",
+      "it": "Roaming (Entei)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Orania City",
+      "en": "Vermilion City",
+      "fr": "Vermilion City",
+      "es": "Vermilion City",
+      "it": "Vermilion City"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Orania City (Relaxo)",
+      "en": "Vermilion City (Snorlax)",
+      "fr": "Vermilion City (Snorlax)",
+      "es": "Vermilion City (Snorlax)",
+      "it": "Vermilion City (Snorlax)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Route 6",
+      "it": "Route 6"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 130,
+    "names": {
+      "de": "Saffronia City",
+      "en": "Saffron City",
+      "fr": "Saffron City",
+      "es": "Saffron City",
+      "it": "Saffron City"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Saffronia City (Hoenn-Starter)",
+      "en": "Saffron City (Hoenn Starter)",
+      "fr": "Saffron City (Hoenn Starter)",
+      "es": "Saffron City (Hoenn Starter)",
+      "it": "Saffron City (Hoenn Starter)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Route 7",
+      "it": "Route 7"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Prismania City",
+      "en": "Celadon City",
+      "fr": "Celadon City",
+      "es": "Celadon City",
+      "it": "Celadon City"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Route 16",
+      "en": "Route 16",
+      "fr": "Route 16",
+      "es": "Route 16",
+      "it": "Route 16"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Route 17",
+      "en": "Route 17",
+      "fr": "Route 17",
+      "es": "Route 17",
+      "it": "Route 17"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Route 18",
+      "en": "Route 18",
+      "fr": "Route 18",
+      "es": "Route 18",
+      "it": "Route 18"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Fuchsania City",
+      "en": "Fuchsia City",
+      "fr": "Fuchsia City",
+      "es": "Fuchsia City",
+      "it": "Fuchsia City"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 131,
+    "names": {
+      "de": "Safari-Zone Kanto",
+      "en": "Kanto Safari Zone",
+      "fr": "Kanto Safari Zone",
+      "es": "Kanto Safari Zone",
+      "it": "Kanto Safari Zone"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Route 15",
+      "en": "Route 15",
+      "fr": "Route 15",
+      "es": "Route 15",
+      "it": "Route 15"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Route 14",
+      "en": "Route 14",
+      "fr": "Route 14",
+      "es": "Route 14",
+      "it": "Route 14"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Route 13",
+      "en": "Route 13",
+      "fr": "Route 13",
+      "es": "Route 13",
+      "it": "Route 13"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Route 12",
+      "en": "Route 12",
+      "fr": "Route 12",
+      "es": "Route 12",
+      "it": "Route 12"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 132,
+    "names": {
+      "de": "Lavandia",
+      "en": "Lavender Town",
+      "fr": "Lavender Town",
+      "es": "Lavender Town",
+      "it": "Lavender Town"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Route 8",
+      "it": "Route 8"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Route 5",
+      "it": "Route 5"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Route 9",
+      "en": "Route 9",
+      "fr": "Route 9",
+      "es": "Route 9",
+      "it": "Route 9"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Route 10",
+      "en": "Route 10",
+      "fr": "Route 10",
+      "es": "Route 10",
+      "it": "Route 10"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Route 10 (Zapdos)",
+      "en": "Route 10 (Zapdos)",
+      "fr": "Route 10 (Zapdos)",
+      "es": "Route 10 (Zapdos)",
+      "it": "Route 10 (Zapdos)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Felstunnel",
+      "en": "Rock Tunnel",
+      "fr": "Rock Tunnel",
+      "es": "Rock Tunnel",
+      "it": "Rock Tunnel"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Route 24",
+      "en": "Route 24",
+      "fr": "Route 24",
+      "es": "Route 24",
+      "it": "Route 24"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Route 25",
+      "en": "Route 25",
+      "fr": "Route 25",
+      "es": "Route 25",
+      "it": "Route 25"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Route 25 (Suicune)",
+      "en": "Route 25 (Suicune)",
+      "fr": "Route 25 (Suicune)",
+      "es": "Route 25 (Suicune)",
+      "it": "Route 25 (Suicune)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 133,
+    "names": {
+      "de": "Route 25 (Bills Geschenk)",
+      "en": "Route 25 (Bill's Gift)",
+      "fr": "Route 25 (Bill's Gift)",
+      "es": "Route 25 (Bill's Gift)",
+      "it": "Route 25 (Bill's Gift)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Azuria City",
+      "en": "Cerulean City",
+      "fr": "Cerulean City",
+      "es": "Cerulean City",
+      "it": "Cerulean City"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 95,
+    "names": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Route 4",
+      "it": "Route 4"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 96,
+    "names": {
+      "de": "Route 11",
+      "en": "Route 11",
+      "fr": "Route 11",
+      "es": "Route 11",
+      "it": "Route 11"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 97,
+    "names": {
+      "de": "Digdas Höhle",
+      "en": "Diglett's Cave",
+      "fr": "Diglett's Cave",
+      "es": "Diglett's Cave",
+      "it": "Diglett's Cave"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 134,
+    "names": {
+      "de": "Marmoria City",
+      "en": "Pewter City",
+      "fr": "Pewter City",
+      "es": "Pewter City",
+      "it": "Pewter City"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Route 3",
+      "en": "Route 3",
+      "fr": "Route 3",
+      "es": "Route 3",
+      "it": "Route 3"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 101,
+    "names": {
+      "de": "Mondberg",
+      "en": "Mt. Moon",
+      "fr": "Mt. Moon",
+      "es": "Mt. Moon",
+      "it": "Mt. Moon"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 102,
+    "names": {
+      "de": "Vertania-Wald",
+      "en": "Viridian Forest",
+      "fr": "Viridian Forest",
+      "es": "Viridian Forest",
+      "it": "Viridian Forest"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 135,
+    "names": {
+      "de": "Vertania-Wald (Strubbelohr-Pichu)",
+      "en": "Viridian Forest (Spiky-eared Pichu)",
+      "fr": "Viridian Forest (Spiky-eared Pichu)",
+      "es": "Viridian Forest (Spiky-eared Pichu)",
+      "it": "Viridian Forest (Spiky-eared Pichu)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 103,
+    "names": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Route 2",
+      "it": "Route 2"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 104,
+    "names": {
+      "de": "Vertania City",
+      "en": "Viridian City",
+      "fr": "Viridian City",
+      "es": "Viridian City",
+      "it": "Viridian City"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 105,
+    "names": {
+      "de": "Route 1",
+      "en": "Route 1",
+      "fr": "Route 1",
+      "es": "Route 1",
+      "it": "Route 1"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 106,
+    "names": {
+      "de": "Alabastia",
+      "en": "Pallet Town",
+      "fr": "Pallet Town",
+      "es": "Pallet Town",
+      "it": "Pallet Town"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 108,
+    "names": {
+      "de": "Route 21",
+      "en": "Route 21",
+      "fr": "Route 21",
+      "es": "Route 21",
+      "it": "Route 21"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 109,
+    "names": {
+      "de": "Zinnoberinsel",
+      "en": "Cinnabar Island",
+      "fr": "Cinnabar Island",
+      "es": "Cinnabar Island",
+      "it": "Cinnabar Island"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 110,
+    "names": {
+      "de": "Route 20",
+      "en": "Route 20",
+      "fr": "Route 20",
+      "es": "Route 20",
+      "it": "Route 20"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 111,
+    "names": {
+      "de": "Route 19",
+      "en": "Route 19",
+      "fr": "Route 19",
+      "es": "Route 19",
+      "it": "Route 19"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 114,
+    "names": {
+      "de": "Seeschauminseln",
+      "en": "Seafoam Islands",
+      "fr": "Seafoam Islands",
+      "es": "Seafoam Islands",
+      "it": "Seafoam Islands"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 115,
+    "names": {
+      "de": "Seeschauminseln (Arktos)",
+      "en": "Seafoam Islands (Articuno)",
+      "fr": "Seafoam Islands (Articuno)",
+      "es": "Seafoam Islands (Articuno)",
+      "it": "Seafoam Islands (Articuno)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 112,
+    "names": {
+      "de": "Route 22",
+      "en": "Route 22",
+      "fr": "Route 22",
+      "es": "Route 22",
+      "it": "Route 22"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 113,
+    "names": {
+      "de": "Route 28",
+      "en": "Route 28",
+      "fr": "Route 28",
+      "es": "Route 28",
+      "it": "Route 28"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 118,
+    "names": {
+      "de": "Silberberg",
+      "en": "Mt. Silver",
+      "fr": "Mt. Silver",
+      "es": "Mt. Silver",
+      "it": "Mt. Silver"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 121,
+    "names": {
+      "de": "Silberberg-Höhle",
+      "en": "Mt. Silver Cave",
+      "fr": "Mt. Silver Cave",
+      "es": "Mt. Silver Cave",
+      "it": "Mt. Silver Cave"
+    },
+    "type": "route",
+    "region": "kanto"
+  },
+  {
+    "id": 119,
+    "names": {
+      "de": "Silberberg (Lavados)",
+      "en": "Mt. Silver (Moltres)",
+      "fr": "Mt. Silver (Moltres)",
+      "es": "Mt. Silver (Moltres)",
+      "it": "Mt. Silver (Moltres)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 120,
+    "names": {
+      "de": "Umherstreifend (Latias/Latios)",
+      "en": "Roaming (Latias/Latios)",
+      "fr": "Roaming (Latias/Latios)",
+      "es": "Roaming (Latias/Latios)",
+      "it": "Roaming (Latias/Latios)"
+    },
+    "type": "static",
+    "region": "kanto"
+  },
+  {
+    "id": 116,
+    "names": {
+      "de": "Azuria-Höhle",
+      "en": "Cerulean Cave",
+      "fr": "Cerulean Cave",
+      "es": "Cerulean Cave",
+      "it": "Cerulean Cave"
+    },
+    "type": "route",
+    "region": "kanto",
+    "postgame": true
+  },
+  {
+    "id": 117,
+    "names": {
+      "de": "Azuria-Höhle (Mewtu)",
+      "en": "Cerulean Cave (Mewtwo)",
+      "fr": "Cerulean Cave (Mewtwo)",
+      "es": "Cerulean Cave (Mewtwo)",
+      "it": "Cerulean Cave (Mewtwo)"
+    },
+    "type": "static",
+    "region": "kanto",
+    "postgame": true
+  },
+  {
+    "id": 136,
+    "names": {
+      "de": "Steineichenwald (Celebi)",
+      "en": "Ilex Forest (Celebi)",
+      "fr": "Ilex Forest (Celebi)",
+      "es": "Ilex Forest (Celebi)",
+      "it": "Ilex Forest (Celebi)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 137,
+    "names": {
+      "de": "Mondberg (Jirachi)",
+      "en": "Mt. Moon (Jirachi)",
+      "fr": "Mt. Moon (Jirachi)",
+      "es": "Mt. Moon (Jirachi)",
+      "it": "Mt. Moon (Jirachi)"
+    },
+    "type": "static",
+    "region": "kanto",
+    "postgame": true
+  },
+  {
+    "id": 138,
+    "names": {
+      "de": "Seeschauminseln (Groudon)",
+      "en": "Seafoam Islands (Groudon)",
+      "fr": "Seafoam Islands (Groudon)",
+      "es": "Seafoam Islands (Groudon)",
+      "it": "Seafoam Islands (Groudon)"
+    },
+    "type": "static",
+    "region": "kanto",
+    "postgame": true
+  },
+  {
+    "id": 139,
+    "names": {
+      "de": "Route 19 (Kyogre)",
+      "en": "Route 19 (Kyogre)",
+      "fr": "Route 19 (Kyogre)",
+      "es": "Route 19 (Kyogre)",
+      "it": "Route 19 (Kyogre)"
+    },
+    "type": "static",
+    "region": "kanto",
+    "postgame": true
+  },
+  {
+    "id": 123,
+    "names": {
+      "de": "Felsenherzturm (Rayquaza)",
+      "en": "Embedded Tower (Rayquaza)",
+      "fr": "Embedded Tower (Rayquaza)",
+      "es": "Embedded Tower (Rayquaza)",
+      "it": "Embedded Tower (Rayquaza)"
+    },
+    "type": "static",
+    "region": "kanto",
+    "postgame": true
+  },
+  {
+    "id": 140,
+    "names": {
+      "de": "Insel im Süden",
+      "en": "Southern Island",
+      "fr": "Southern Island",
+      "es": "Southern Island",
+      "it": "Southern Island"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 141,
+    "names": {
+      "de": "Insel im Süden (Latias/Latios)",
+      "en": "Southern Island (Latias/Latios)",
+      "fr": "Southern Island (Latias/Latios)",
+      "es": "Southern Island (Latias/Latios)",
+      "it": "Southern Island (Latias/Latios)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 142,
+    "names": {
+      "de": "Ferneiland",
+      "en": "Faraway Island",
+      "fr": "Faraway Island",
+      "es": "Faraway Island",
+      "it": "Faraway Island"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 143,
+    "names": {
+      "de": "Ferneiland (Mew)",
+      "en": "Faraway Island (Mew)",
+      "fr": "Faraway Island (Mew)",
+      "es": "Faraway Island (Mew)",
+      "it": "Faraway Island (Mew)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 144,
+    "names": {
+      "de": "Entstehungsinsel (Deoxys)",
+      "en": "Birth Island (Deoxys)",
+      "fr": "Birth Island (Deoxys)",
+      "es": "Birth Island (Deoxys)",
+      "it": "Birth Island (Deoxys)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 145,
+    "names": {
+      "de": "Kampfzone (Mogelbaum)",
+      "en": "Battle Frontier (Sudowoodo)",
+      "fr": "Battle Frontier (Sudowoodo)",
+      "es": "Battle Frontier (Sudowoodo)",
+      "it": "Battle Frontier (Sudowoodo)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 146,
+    "names": {
+      "de": "Route 49",
+      "en": "Route 49",
+      "fr": "Route 49",
+      "es": "Route 49",
+      "it": "Route 49"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 147,
+    "names": {
+      "de": "Neu Sinjoh (Heiße Quellen)",
+      "en": "New Sinjoh Hot Springs",
+      "fr": "New Sinjoh Hot Springs",
+      "es": "New Sinjoh Hot Springs",
+      "it": "New Sinjoh Hot Springs"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 148,
+    "names": {
+      "de": "Neu Sinjoh (Paldea-Felino)",
+      "en": "New Sinjoh (Paldean Wooper)",
+      "fr": "New Sinjoh (Paldean Wooper)",
+      "es": "New Sinjoh (Paldean Wooper)",
+      "it": "New Sinjoh (Paldean Wooper)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 149,
+    "names": {
+      "de": "Route 50",
+      "en": "Route 50",
+      "fr": "Route 50",
+      "es": "Route 50",
+      "it": "Route 50"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 150,
+    "names": {
+      "de": "Eisgipfelhöhle",
+      "en": "Snowswept Cavern",
+      "fr": "Snowswept Cavern",
+      "es": "Snowswept Cavern",
+      "it": "Snowswept Cavern"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 151,
+    "names": {
+      "de": "Sinjoh-Ruinen",
+      "en": "Sinjoh Ruins",
+      "fr": "Sinjoh Ruins",
+      "es": "Sinjoh Ruins",
+      "it": "Sinjoh Ruins"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 152,
+    "names": {
+      "de": "Sinjoh-Ruinen (Regis)",
+      "en": "Sinjoh Ruins (Regis)",
+      "fr": "Sinjoh Ruins (Regis)",
+      "es": "Sinjoh Ruins (Regis)",
+      "it": "Sinjoh Ruins (Regis)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 153,
+    "names": {
+      "de": "Melemele Isle",
+      "en": "Melemele Isle",
+      "fr": "Melemele Isle",
+      "es": "Melemele Isle",
+      "it": "Melemele Isle"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 154,
+    "names": {
+      "de": "Melemele Isle (Statics)",
+      "en": "Melemele Isle (Statics)",
+      "fr": "Melemele Isle (Statics)",
+      "es": "Melemele Isle (Statics)",
+      "it": "Melemele Isle (Statics)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 155,
+    "names": {
+      "de": "Alola-Meer",
+      "en": "Alola Sea",
+      "fr": "Alola Sea",
+      "es": "Alola Sea",
+      "it": "Alola Sea"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 156,
+    "names": {
+      "de": "Akala Isle",
+      "en": "Akala Isle",
+      "fr": "Akala Isle",
+      "es": "Akala Isle",
+      "it": "Akala Isle"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 157,
+    "names": {
+      "de": "Akala Forest",
+      "en": "Akala Forest",
+      "fr": "Akala Forest",
+      "es": "Akala Forest",
+      "it": "Akala Forest"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 158,
+    "names": {
+      "de": "Akala Cave",
+      "en": "Akala Cave",
+      "fr": "Akala Cave",
+      "es": "Akala Cave",
+      "it": "Akala Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 159,
+    "names": {
+      "de": "Akala (Statics)",
+      "en": "Akala (Statics)",
+      "fr": "Akala (Statics)",
+      "es": "Akala (Statics)",
+      "it": "Akala (Statics)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 160,
+    "names": {
+      "de": "Ula'ula Isle",
+      "en": "Ula'ula Isle",
+      "fr": "Ula'ula Isle",
+      "es": "Ula'ula Isle",
+      "it": "Ula'ula Isle"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 161,
+    "names": {
+      "de": "Ula'ula Cave",
+      "en": "Ula'ula Cave",
+      "fr": "Ula'ula Cave",
+      "es": "Ula'ula Cave",
+      "it": "Ula'ula Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 162,
+    "names": {
+      "de": "Ula'ula (Statics)",
+      "en": "Ula'ula (Statics)",
+      "fr": "Ula'ula (Statics)",
+      "es": "Ula'ula (Statics)",
+      "it": "Ula'ula (Statics)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 163,
+    "names": {
+      "de": "Ula'ula (eF-em-Ei)",
+      "en": "Ula'ula (Noibat Egg)",
+      "fr": "Ula'ula (Noibat Egg)",
+      "es": "Ula'ula (Noibat Egg)",
+      "it": "Ula'ula (Noibat Egg)"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 164,
+    "names": {
+      "de": "Poni Isle",
+      "en": "Poni Isle",
+      "fr": "Poni Isle",
+      "es": "Poni Isle",
+      "it": "Poni Isle"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 165,
+    "names": {
+      "de": "Poni Cave",
+      "en": "Poni Cave",
+      "fr": "Poni Cave",
+      "es": "Poni Cave",
+      "it": "Poni Cave"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 166,
+    "names": {
+      "de": "Poni Isle (Statics)",
+      "en": "Poni Isle (Statics)",
+      "fr": "Poni Isle (Statics)",
+      "es": "Poni Isle (Statics)",
+      "it": "Poni Isle (Statics)"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

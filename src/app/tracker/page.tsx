@@ -118,7 +118,7 @@ export default async function TrackerPage({
           pokemonList={pokemonList}
           encounters={encounters}
           fusionEnabled={Boolean(game.fusion)}
-          englishOnly={game.kind === "romhack"}
+          englishOnly={game.kind === "romhack" && !game.textLanguage}
           knowledge={knowledge}
           beatenTrainers={beatenTrainers}
         />

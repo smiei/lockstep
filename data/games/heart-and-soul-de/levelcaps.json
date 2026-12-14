@@ -1,0 +1,868 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Rosalia City",
+      "en": "Cherrygrove City",
+      "fr": "Cherrygrove City",
+      "es": "Cherrygrove City",
+      "it": "Cherrygrove City"
+    },
+    "badge": null,
+    "max_level": 5,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Weiser Marek",
+      "en": "Elder Li",
+      "fr": "Elder Li",
+      "es": "Elder Li",
+      "it": "Elder Li"
+    },
+    "location": {
+      "de": "Knofensa-Turm",
+      "en": "Sprout Tower",
+      "fr": "Sprout Tower",
+      "es": "Sprout Tower",
+      "it": "Sprout Tower"
+    },
+    "badge": null,
+    "max_level": 9,
+    "sprite": "Weise Li"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Falk",
+      "en": "Falkner",
+      "fr": "Falkner",
+      "es": "Falkner",
+      "it": "Falkner"
+    },
+    "location": {
+      "de": "Viola City",
+      "en": "Violet City",
+      "fr": "Violet City",
+      "es": "Violet City",
+      "it": "Violet City"
+    },
+    "badge": {
+      "de": "Flügelorden",
+      "en": "Zephyr Badge",
+      "fr": "Zephyr Badge",
+      "es": "Zephyr Badge",
+      "it": "Zephyr Badge"
+    },
+    "max_level": 11,
+    "sprite": "Falk"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Vorstand Lance",
+      "en": "Executive Proton",
+      "fr": "Executive Proton",
+      "es": "Executive Proton",
+      "it": "Executive Proton"
+    },
+    "location": {
+      "de": "Flegmon-Brunnen",
+      "en": "Slowpoke Well",
+      "fr": "Slowpoke Well",
+      "es": "Slowpoke Well",
+      "it": "Slowpoke Well"
+    },
+    "badge": null,
+    "max_level": 15,
+    "sprite": "Vorstand Lanzo"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Kai",
+      "en": "Bugsy",
+      "fr": "Bugsy",
+      "es": "Bugsy",
+      "it": "Bugsy"
+    },
+    "location": {
+      "de": "Azalea City",
+      "en": "Azalea Town",
+      "fr": "Azalea Town",
+      "es": "Azalea Town",
+      "it": "Azalea Town"
+    },
+    "badge": {
+      "de": "Insektorden",
+      "en": "Hive Badge",
+      "fr": "Hive Badge",
+      "es": "Hive Badge",
+      "it": "Hive Badge"
+    },
+    "max_level": 16,
+    "sprite": "Kai"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Ausgang zum Steineichenwald",
+      "en": "Exit to Ilex Forest",
+      "fr": "Exit to Ilex Forest",
+      "es": "Exit to Ilex Forest",
+      "it": "Exit to Ilex Forest"
+    },
+    "badge": null,
+    "max_level": 18,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Bianka",
+      "en": "Whitney",
+      "fr": "Whitney",
+      "es": "Whitney",
+      "it": "Whitney"
+    },
+    "location": {
+      "de": "Dukatia City",
+      "en": "Goldenrod City",
+      "fr": "Goldenrod City",
+      "es": "Goldenrod City",
+      "it": "Goldenrod City"
+    },
+    "badge": {
+      "de": "Basisorden",
+      "en": "Plain Badge",
+      "fr": "Plain Badge",
+      "es": "Plain Badge",
+      "it": "Plain Badge"
+    },
+    "max_level": 21,
+    "sprite": "Bianka"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Turmruine",
+      "en": "Burned Tower",
+      "fr": "Burned Tower",
+      "es": "Burned Tower",
+      "it": "Burned Tower"
+    },
+    "badge": null,
+    "max_level": 24,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Jens",
+      "en": "Morty",
+      "fr": "Morty",
+      "es": "Morty",
+      "it": "Morty"
+    },
+    "location": {
+      "de": "Teak City",
+      "en": "Ecruteak City",
+      "fr": "Ecruteak City",
+      "es": "Ecruteak City",
+      "it": "Ecruteak City"
+    },
+    "badge": {
+      "de": "Phantomorden",
+      "en": "Fog Badge",
+      "fr": "Fog Badge",
+      "es": "Fog Badge",
+      "it": "Fog Badge"
+    },
+    "max_level": 25,
+    "sprite": "Jens"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Eusin",
+      "en": "Eusine",
+      "fr": "Eusine",
+      "es": "Eusine",
+      "it": "Eusine"
+    },
+    "location": {
+      "de": "Begegnung mit Suicune",
+      "en": "Suicune Encounter",
+      "fr": "Suicune Encounter",
+      "es": "Suicune Encounter",
+      "it": "Suicune Encounter"
+    },
+    "badge": null,
+    "max_level": 27,
+    "sprite": "Eusin"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Hartwig",
+      "en": "Chuck",
+      "fr": "Chuck",
+      "es": "Chuck",
+      "it": "Chuck"
+    },
+    "location": {
+      "de": "Anemonia City",
+      "en": "Cianwood City",
+      "fr": "Cianwood City",
+      "es": "Cianwood City",
+      "it": "Cianwood City"
+    },
+    "badge": {
+      "de": "Faustorden",
+      "en": "Storm Badge",
+      "fr": "Storm Badge",
+      "es": "Storm Badge",
+      "it": "Storm Badge"
+    },
+    "max_level": 31,
+    "sprite": "Hartwig"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Vorstand Lambda",
+      "en": "Executive Petrel",
+      "fr": "Executive Petrel",
+      "es": "Executive Petrel",
+      "it": "Executive Petrel"
+    },
+    "location": {
+      "de": "Rocket HQ",
+      "en": "Rocket Hideout",
+      "fr": "Rocket Hideout",
+      "es": "Rocket Hideout",
+      "it": "Rocket Hideout"
+    },
+    "badge": null,
+    "max_level": 30,
+    "sprite": "Vorstand Lamda"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Vorstand Athena & Rüpel",
+      "en": "Executive Ariana & Grunt",
+      "fr": "Executive Ariana & Grunt",
+      "es": "Executive Ariana & Grunt",
+      "it": "Executive Ariana & Grunt"
+    },
+    "location": {
+      "de": "Rocket HQ",
+      "en": "Rocket Hideout",
+      "fr": "Rocket Hideout",
+      "es": "Rocket Hideout",
+      "it": "Rocket Hideout"
+    },
+    "badge": null,
+    "max_level": 31,
+    "sprite": "Vorstand Athena & Rüpel"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Norbert",
+      "en": "Pryce",
+      "fr": "Pryce",
+      "es": "Pryce",
+      "it": "Pryce"
+    },
+    "location": {
+      "de": "Mahagonia City",
+      "en": "Mahogany Town",
+      "fr": "Mahogany Town",
+      "es": "Mahogany Town",
+      "it": "Mahogany Town"
+    },
+    "badge": {
+      "de": "Eisorden",
+      "en": "Glacier Badge",
+      "fr": "Glacier Badge",
+      "es": "Glacier Badge",
+      "it": "Glacier Badge"
+    },
+    "max_level": 35,
+    "sprite": "Norbert"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Jasmin",
+      "en": "Jasmine",
+      "fr": "Jasmine",
+      "es": "Jasmine",
+      "it": "Jasmine"
+    },
+    "location": {
+      "de": "Oliviana City",
+      "en": "Olivine City",
+      "fr": "Olivine City",
+      "es": "Olivine City",
+      "it": "Olivine City"
+    },
+    "badge": {
+      "de": "Stahlorden",
+      "en": "Mineral Badge",
+      "fr": "Mineral Badge",
+      "es": "Mineral Badge",
+      "it": "Mineral Badge"
+    },
+    "max_level": 38,
+    "sprite": "Jasmin"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Vorstand Lambda",
+      "en": "Executive Petrel",
+      "fr": "Executive Petrel",
+      "es": "Executive Petrel",
+      "it": "Executive Petrel"
+    },
+    "location": {
+      "de": "Radioturm Dukatia City",
+      "en": "Goldenrod Radio Tower",
+      "fr": "Goldenrod Radio Tower",
+      "es": "Goldenrod Radio Tower",
+      "it": "Goldenrod Radio Tower"
+    },
+    "badge": null,
+    "max_level": 39,
+    "sprite": "Vorstand Lamda"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Dukatia-Tunnel",
+      "en": "Goldenrod Tunnel",
+      "fr": "Goldenrod Tunnel",
+      "es": "Goldenrod Tunnel",
+      "it": "Goldenrod Tunnel"
+    },
+    "badge": null,
+    "max_level": 40,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Vorstand Lance",
+      "en": "Executive Proton",
+      "fr": "Executive Proton",
+      "es": "Executive Proton",
+      "it": "Executive Proton"
+    },
+    "location": {
+      "de": "Radioturm Dukatia City",
+      "en": "Goldenrod Radio Tower",
+      "fr": "Goldenrod Radio Tower",
+      "es": "Goldenrod Radio Tower",
+      "it": "Goldenrod Radio Tower"
+    },
+    "badge": null,
+    "max_level": 38,
+    "sprite": "Vorstand Lanzo"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Vorstand Athena",
+      "en": "Executive Ariana",
+      "fr": "Executive Ariana",
+      "es": "Executive Ariana",
+      "it": "Executive Ariana"
+    },
+    "location": {
+      "de": "Radioturm Dukatia City",
+      "en": "Goldenrod Radio Tower",
+      "fr": "Goldenrod Radio Tower",
+      "es": "Goldenrod Radio Tower",
+      "it": "Goldenrod Radio Tower"
+    },
+    "badge": null,
+    "max_level": 40,
+    "sprite": "Vorstand Athena"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Vorstand Atlas",
+      "en": "Executive Archer",
+      "fr": "Executive Archer",
+      "es": "Executive Archer",
+      "it": "Executive Archer"
+    },
+    "location": {
+      "de": "Radioturm Dukatia City",
+      "en": "Goldenrod Radio Tower",
+      "fr": "Goldenrod Radio Tower",
+      "es": "Goldenrod Radio Tower",
+      "it": "Goldenrod Radio Tower"
+    },
+    "badge": null,
+    "max_level": 40,
+    "sprite": "Vorstand Atlas"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Sandra",
+      "en": "Clair",
+      "fr": "Clair",
+      "es": "Clair",
+      "it": "Clair"
+    },
+    "location": {
+      "de": "Ebenholz City",
+      "en": "Blackthorn City",
+      "fr": "Blackthorn City",
+      "es": "Blackthorn City",
+      "it": "Blackthorn City"
+    },
+    "badge": {
+      "de": "Drachenorden",
+      "en": "Rising Badge",
+      "fr": "Rising Badge",
+      "es": "Rising Badge",
+      "it": "Rising Badge"
+    },
+    "max_level": 45,
+    "sprite": "Sandra"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Kimono-Girls",
+      "en": "Kimono Girls",
+      "fr": "Kimono Girls",
+      "es": "Kimono Girls",
+      "it": "Kimono Girls"
+    },
+    "location": {
+      "de": "Tanztheater Teak City",
+      "en": "Ecruteak City Dance Hall",
+      "fr": "Ecruteak City Dance Hall",
+      "es": "Ecruteak City Dance Hall",
+      "it": "Ecruteak City Dance Hall"
+    },
+    "badge": null,
+    "max_level": 48,
+    "sprite": "Kimono-Mädels"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "badge": null,
+    "max_level": 48,
+    "sprite": "Rivale"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Willi",
+      "en": "Will",
+      "fr": "Will",
+      "es": "Will",
+      "it": "Will"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 50,
+    "sprite": "Willi"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Koga",
+      "en": "Koga",
+      "fr": "Koga",
+      "es": "Koga",
+      "it": "Koga"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 52,
+    "sprite": "Koga"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Bruno",
+      "en": "Bruno",
+      "fr": "Bruno",
+      "es": "Bruno",
+      "it": "Bruno"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 54,
+    "sprite": "Bruno"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Melanie",
+      "en": "Karen",
+      "fr": "Karen",
+      "es": "Karen",
+      "it": "Karen"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 55,
+    "sprite": "Melanie"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Siegfried",
+      "en": "Lance",
+      "fr": "Lance",
+      "es": "Lance",
+      "it": "Lance"
+    },
+    "location": {
+      "de": "Top Vier",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 56,
+    "sprite": "Siegfried"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Major Bob",
+      "en": "Lt. Surge",
+      "fr": "Lt. Surge",
+      "es": "Lt. Surge",
+      "it": "Lt. Surge"
+    },
+    "location": {
+      "de": "Orania City",
+      "en": "Vermilion City",
+      "fr": "Vermilion City",
+      "es": "Vermilion City",
+      "it": "Vermilion City"
+    },
+    "badge": {
+      "de": "Donnerorden",
+      "en": "Thunder Badge",
+      "fr": "Thunder Badge",
+      "es": "Thunder Badge",
+      "it": "Thunder Badge"
+    },
+    "max_level": 60,
+    "region": "kanto",
+    "sprite": "Major Bob"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Sabrina",
+      "en": "Sabrina",
+      "fr": "Sabrina",
+      "es": "Sabrina",
+      "it": "Sabrina"
+    },
+    "location": {
+      "de": "Saffronia City",
+      "en": "Saffron City",
+      "fr": "Saffron City",
+      "es": "Saffron City",
+      "it": "Saffron City"
+    },
+    "badge": {
+      "de": "Sumpforden",
+      "en": "Marsh Badge",
+      "fr": "Marsh Badge",
+      "es": "Marsh Badge",
+      "it": "Marsh Badge"
+    },
+    "max_level": 66,
+    "region": "kanto",
+    "sprite": "Sabrina"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Erika",
+      "en": "Erika",
+      "fr": "Erika",
+      "es": "Erika",
+      "it": "Erika"
+    },
+    "location": {
+      "de": "Prismania City",
+      "en": "Celadon City",
+      "fr": "Celadon City",
+      "es": "Celadon City",
+      "it": "Celadon City"
+    },
+    "badge": {
+      "de": "Farborden",
+      "en": "Rainbow Badge",
+      "fr": "Rainbow Badge",
+      "es": "Rainbow Badge",
+      "it": "Rainbow Badge"
+    },
+    "max_level": 62,
+    "region": "kanto",
+    "sprite": "Erika"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Janina",
+      "en": "Janine",
+      "fr": "Janine",
+      "es": "Janine",
+      "it": "Janine"
+    },
+    "location": {
+      "de": "Fuchsania City",
+      "en": "Fuchsia City",
+      "fr": "Fuchsia City",
+      "es": "Fuchsia City",
+      "it": "Fuchsia City"
+    },
+    "badge": {
+      "de": "Seelenorden",
+      "en": "Soul Badge",
+      "fr": "Soul Badge",
+      "es": "Soul Badge",
+      "it": "Soul Badge"
+    },
+    "max_level": 64,
+    "region": "kanto",
+    "sprite": "Janina"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Misty",
+      "en": "Misty",
+      "fr": "Misty",
+      "es": "Misty",
+      "it": "Misty"
+    },
+    "location": {
+      "de": "Azuria City",
+      "en": "Cerulean City",
+      "fr": "Cerulean City",
+      "es": "Cerulean City",
+      "it": "Cerulean City"
+    },
+    "badge": {
+      "de": "Quellorden",
+      "en": "Cascade Badge",
+      "fr": "Cascade Badge",
+      "es": "Cascade Badge",
+      "it": "Cascade Badge"
+    },
+    "max_level": 63,
+    "region": "kanto",
+    "sprite": "Misty"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Rocko",
+      "en": "Brock",
+      "fr": "Brock",
+      "es": "Brock",
+      "it": "Brock"
+    },
+    "location": {
+      "de": "Marmoria City",
+      "en": "Pewter City",
+      "fr": "Pewter City",
+      "es": "Pewter City",
+      "it": "Pewter City"
+    },
+    "badge": {
+      "de": "Felsorden",
+      "en": "Boulder Badge",
+      "fr": "Boulder Badge",
+      "es": "Boulder Badge",
+      "it": "Boulder Badge"
+    },
+    "max_level": 66,
+    "region": "kanto",
+    "sprite": "Rocko"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Rivale",
+      "en": "Rival",
+      "fr": "Rival",
+      "es": "Rival",
+      "it": "Rival"
+    },
+    "location": {
+      "de": "Mondberg",
+      "en": "Mt. Moon",
+      "fr": "Mt. Moon",
+      "es": "Mt. Moon",
+      "it": "Mt. Moon"
+    },
+    "badge": null,
+    "max_level": 64,
+    "region": "kanto",
+    "sprite": "Rivale"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Pyro",
+      "en": "Blaine",
+      "fr": "Blaine",
+      "es": "Blaine",
+      "it": "Blaine"
+    },
+    "location": {
+      "de": "Zinnoberinsel",
+      "en": "Cinnabar Island",
+      "fr": "Cinnabar Island",
+      "es": "Cinnabar Island",
+      "it": "Cinnabar Island"
+    },
+    "badge": {
+      "de": "Vulkanorden",
+      "en": "Volcano Badge",
+      "fr": "Volcano Badge",
+      "es": "Volcano Badge",
+      "it": "Volcano Badge"
+    },
+    "max_level": 67,
+    "region": "kanto",
+    "sprite": "Pyro"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Blau",
+      "en": "Blue",
+      "fr": "Blue",
+      "es": "Blue",
+      "it": "Blue"
+    },
+    "location": {
+      "de": "Vertania City",
+      "en": "Viridian City",
+      "fr": "Viridian City",
+      "es": "Viridian City",
+      "it": "Viridian City"
+    },
+    "badge": {
+      "de": "Erdorden",
+      "en": "Earth Badge",
+      "fr": "Earth Badge",
+      "es": "Earth Badge",
+      "it": "Earth Badge"
+    },
+    "max_level": 69,
+    "region": "kanto",
+    "sprite": "Blau"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Rot",
+      "en": "Red",
+      "fr": "Red",
+      "es": "Red",
+      "it": "Red"
+    },
+    "location": {
+      "de": "Silberberg",
+      "en": "Mt. Silver",
+      "fr": "Mt. Silver",
+      "es": "Mt. Silver",
+      "it": "Mt. Silver"
+    },
+    "badge": null,
+    "max_level": 93,
+    "region": "kanto",
+    "sprite": "Rot"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "id": "heart-and-soul-de",
+  "sort": 39,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 9,
+  "dexLimit": 982,
+  "species": true,
+  "spriteSet": "heartgold-soulsilver",
+  "versionGroup": "modern",
+  "speciesData": "heart-and-soul",
+  "catchEngine": "expansion",
+  "trainerSet": "heartgold-soulsilver",
+  "regionalForms": true,
+  "names": {
+    "de": "Heart & Soul (Deutsch)",
+    "en": "Heart & Soul (German)",
+    "fr": "Heart & Soul (allemand)",
+    "es": "Heart & Soul (alemán)",
+    "it": "Heart & Soul (tedesco)"
+  },
+  "source": "game data: Heart & Soul 2.0.6 German translation (recommended settings: modern moves, Fairy type, physical/special split; German places, trainer names, level-cap bosses and badges) from helikoptermann843/hns_de@277268d; everything else as the Heart & Soul pack",
+  "textLanguage": "de"
+}

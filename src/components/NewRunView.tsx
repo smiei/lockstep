@@ -251,7 +251,7 @@ export function NewRunView({
               height), at the band's end below that. */}
           <div className="flex justify-end sm:col-span-2 xl:col-span-1 xl:col-start-7 xl:mt-5">{createButton}</div>
         </div>
-        {picked?.kind === "romhack" && <EnglishOnlyNote lang={lang} className="mt-4" />}
+        {picked?.kind === "romhack" && !picked.translated && <EnglishOnlyNote lang={lang} className="mt-4" />}
         {/* Rarer options, folded away under the band: the Professor Oak
             Challenge replaces the Encounter tab with the edition's list
             (Mewlax's), so it is chosen with the run. */}

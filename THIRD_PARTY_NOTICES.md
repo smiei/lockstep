@@ -130,6 +130,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/PokemonHnS-Development/pokehns-expansion](https://github.com/PokemonHnS-Development/pokehns-expansion).
 - **License:** none stated. The hack belongs to its authors; they do not endorse this project.
 
+### ROM hack source code (Heart & Soul, German translation)
+
+- **What:** the German Heart & Soul pack (`data/games/heart-and-soul-de`) is the Heart & Soul pack with the German texts of a fan translation, read from its source code at commit `277268d` (Heart & Soul 2.0.6 merged into the translation): place names (map sections), trainer names, level-cap names and badges. Its game data equals the English 2.0.6 pack. Only facts were taken; no code is part of this project.
+- **Source:** [github.com/helikoptermann843/hns_de](https://github.com/helikoptermann843/hns_de), a German translation of Pokémon Heart & Soul.
+- **License:** none stated. The translation belongs to its author; they do not endorse this project.
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.

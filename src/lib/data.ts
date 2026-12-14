@@ -430,6 +430,7 @@ export function getGameSummaries(): GameSummary[] {
     names: game.names,
     fusion: Boolean(game.fusion),
     kind: game.kind ?? "official",
+    translated: Boolean(game.textLanguage),
     generation: game.generation,
     cover: getGameCover(game.id),
   }));
