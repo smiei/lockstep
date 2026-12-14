@@ -13,7 +13,7 @@ import { BattleSetDialog } from "@/components/BattleSetDialog";
 import { ShowdownExportDialog, type ShowdownTeamText } from "@/components/ShowdownExportDialog";
 import { formatActionError } from "@/lib/actionErrors";
 import { useDialog } from "@/components/DialogProvider";
-import { GEN3_TYPES } from "@/lib/effectiveness";
+import { ALL_TYPES } from "@/lib/effectiveness";
 import { TYPE_LABELS } from "@/lib/pokemonTypes";
 import type { Lang } from "@/lib/i18n/dictionary";
 import { translations } from "@/lib/i18n/dictionary";
@@ -124,7 +124,7 @@ export function LinksView({
 
   // Only offer types that actually occur in the listed Pokémon, in canonical
   // chart order.
-  const availableTypes = GEN3_TYPES.filter((type) =>
+  const availableTypes = ALL_TYPES.filter((type) =>
     collectionLinks.some((l) => l.encounters.some((e) => e.types.includes(type))),
   );
 

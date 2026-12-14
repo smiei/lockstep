@@ -20,6 +20,8 @@ export const TYPE_LABELS: Record<Lang, Record<string, string>> = {
     dark: "Unlicht",
     steel: "Stahl",
     fairy: "Fee",
+    // Pokémon Odyssey's own type: a ROM-hack term, English in every language.
+    aether: "Aether",
     // Curse's pre-Gen-6 type ("???" in-game) - see move-type-history.json.
     unknown: "???",
   },
@@ -42,6 +44,7 @@ export const TYPE_LABELS: Record<Lang, Record<string, string>> = {
     dark: "Dark",
     steel: "Steel",
     fairy: "Fairy",
+    aether: "Aether",
     unknown: "???",
   },
   fr: {
@@ -63,6 +66,7 @@ export const TYPE_LABELS: Record<Lang, Record<string, string>> = {
     dark: "Ténèbres",
     steel: "Acier",
     fairy: "Fée",
+    aether: "Aether",
     unknown: "???",
   },
   es: {
@@ -84,6 +88,7 @@ export const TYPE_LABELS: Record<Lang, Record<string, string>> = {
     dark: "Siniestro",
     steel: "Acero",
     fairy: "Hada",
+    aether: "Aether",
     unknown: "???",
   },
   it: {
@@ -105,6 +110,7 @@ export const TYPE_LABELS: Record<Lang, Record<string, string>> = {
     dark: "Buio",
     steel: "Acciaio",
     fairy: "Folletto",
+    aether: "Aether",
     unknown: "???",
   },
 };
@@ -128,6 +134,8 @@ export const TYPE_COLORS: Record<string, string> = {
   dark: "#705848",
   steel: "#B8B8D0",
   fairy: "#EE99AC",
+  // Pokémon Odyssey's own type (it replaces Fairy there).
+  aether: "#7FD1C7",
   // Curse's pre-Gen-6 "???" type - a defunct oddity, not a real battling type.
   unknown: "#68A090",
 };

@@ -34,6 +34,13 @@ export function getTypesForGeneration(generation: number): string[] {
   return GEN3_TYPES;
 }
 
+// Types only a ROM hack has, in its own type-chart.json: Pokémon Odyssey's
+// Aether (it takes Fairy's place there). A chart that names one lists it last.
+export const HACK_TYPES = ["aether"];
+
+// Every type a Pokémon or move can have in some pack, in chart order.
+export const ALL_TYPES = [...GEN6_TYPES, ...HACK_TYPES];
+
 // effectiveness.json is keyed by German type names from the defender's
 // perspective: table[defenderType][attackType] = multiplier.
 // Pairs missing from the JSON deal neutral (1.0) damage.
@@ -46,11 +53,13 @@ const toGerman = TYPE_LABELS.de;
 // III chart (its own type-chart.json, e.g. Modern Emerald's Soullink mode),
 // where a Fairy row would only ever show neutral hits.
 export function getTypesForChart(table: EffectivenessTable, generation: number): string[] {
+  const inChart = (type: string) => {
+    const name = toGerman[type];
+    return name in table || Object.values(table).some((row) => name in row);
+  };
   const types = getTypesForGeneration(generation);
-  if (!types.includes("fairy")) return types;
-  const fairy = toGerman.fairy;
-  const known = fairy in table || Object.values(table).some((row) => fairy in row);
-  return known ? types : types.filter((type) => type !== "fairy");
+  const base = types.includes("fairy") && !inChart("fairy") ? types.filter((type) => type !== "fairy") : types;
+  return [...base, ...HACK_TYPES.filter(inChart)];
 }
 
 export function singleTypeMultiplier(
