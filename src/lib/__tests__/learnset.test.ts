@@ -5,6 +5,7 @@ import {
   moveListAtLevel,
   moveStatsForGeneration,
   explosiveMove,
+  mergeRepeatedMoves,
   tmLearnMethods,
   historicalMoveType,
   type Learnset,
@@ -252,5 +253,24 @@ describe("tmLearnMethods", () => {
     expect(tmLearnMethods(entry, 130)).toEqual(["tutor"]);
     expect(tmLearnMethods(entry, 1)).toEqual([]);
     expect(tmLearnMethods(undefined, 7)).toEqual([]);
+  });
+});
+
+describe("mergeRepeatedMoves", () => {
+  it("shows a relearn move and its later level in one row (Weepinbell's Growth)", () => {
+    const moves: MovesTable = {
+      "vine-whip": { type: "grass", damaging: true, names: { en: "Vine Whip" } },
+      growth: { type: "normal", damaging: false, names: { en: "Growth" } },
+      wrap: { type: "normal", damaging: true, names: { en: "Wrap" } },
+    };
+    const set: Moveset = {
+      "70": [[1, "vine-whip"], [1, "growth"], [1, "wrap"], [6, "growth"], [11, "wrap"], [15, "vine-whip"]],
+    };
+    const merged = mergeRepeatedMoves(moveListAtLevel(set, moves, 70, 100, "en", 9, []));
+    expect(merged.map((m) => [m.name, m.level, m.laterLevels])).toEqual([
+      ["Vine Whip", 1, [15]],
+      ["Growth", 1, [6]],
+      ["Wrap", 1, [11]],
+    ]);
   });
 });

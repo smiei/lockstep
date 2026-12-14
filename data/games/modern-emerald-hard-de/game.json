@@ -10,6 +10,7 @@
   "versionGroup": "modern",
   "trainerSet": "emerald",
   "speciesData": "modern-emerald-hard",
+  "forms": [10001, 10002, 10003],
   "names": {
     "de": "Modern Emerald (Hard, Deutsch)",
     "en": "Modern Emerald (Hard, German)",

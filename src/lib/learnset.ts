@@ -66,7 +66,26 @@ export type MoveDetail = {
   modernDamageClass?: MoveDamageClass;
 };
 
-export type MoveEntry = MoveDetail & { level: number };
+export type MoveEntry = MoveDetail & { level: number; laterLevels?: number[] };
+
+// Modern learnsets list a move twice: as an evolved Pokémon's level-1 relearn
+// move and again at its old level (Weepinbell: Growth at 1 and 6). The game
+// data keeps both; a list for reading shows one row per move with every level.
+export function mergeRepeatedMoves(list: MoveEntry[]): MoveEntry[] {
+  const out: MoveEntry[] = [];
+  const byName = new Map<string, MoveEntry>();
+  for (const entry of list) {
+    const first = byName.get(entry.name);
+    if (!first) {
+      const copy = { ...entry };
+      byName.set(entry.name, copy);
+      out.push(copy);
+    } else if (entry.level !== first.level && !first.laterLevels?.includes(entry.level)) {
+      first.laterLevels = [...(first.laterLevels ?? []), entry.level];
+    }
+  }
+  return out;
+}
 
 // PokeAPI's `moves.json` type is always the move's CURRENT (latest-generation)
 // type; a handful of moves were retyped at some point in the games' history

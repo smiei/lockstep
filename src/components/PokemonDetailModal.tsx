@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import type { Pokemon, EvolutionEntry } from "@/lib/data";
 import type { MoveEntry, Moveset, MovesTable, MoveTypeHistoryEntry } from "@/lib/learnset";
-import { moveListAtLevel } from "@/lib/learnset";
+import { mergeRepeatedMoves, moveListAtLevel } from "@/lib/learnset";
 import { MoveDetailPanel } from "@/components/MoveDetailPanel";
 import { ArrowRightIcon, ChevronDownIcon } from "@/components/ActionIcons";
 import { LabelRow, SpecimenLabel } from "@/components/ui/SpecimenLabel";
@@ -74,7 +74,7 @@ function statColor(value: number): string {
 // body) because each row owns its expanded state - an inline
 // function-as-component would remount and collapse on every parent render,
 // and nested components trip the React compiler here.
-function MoveRow({ move, lang }: { move: MoveEntry; lang: Lang }) {
+function MoveRow({ move, lang, wideLevels }: { move: MoveEntry; lang: Lang; wideLevels: boolean }) {
   const [open, setOpen] = useState(false);
   const td = translations[lang].pokedex.detail;
 
@@ -87,8 +87,9 @@ function MoveRow({ move, lang }: { move: MoveEntry; lang: Lang }) {
         title={td.moveDetails}
         className="-mx-1 flex min-h-10 w-full items-center gap-2 rounded-md px-1 py-1 text-left text-sm transition-colors hover:bg-hover"
       >
-        <span className="w-10 shrink-0 text-xs tabular-nums text-ink-subtle">
+        <span className={`${wideLevels ? "w-16" : "w-10"} shrink-0 text-xs tabular-nums text-ink-subtle`}>
           {td.level(move.level)}
+          {move.laterLevels?.map((lvl) => `, ${lvl}`).join("")}
         </span>
         <TypeBadge type={move.type} lang={lang} />
         <span className={`flex-1 ${move.damaging ? "text-ink" : "text-ink-muted"}`}>
@@ -195,15 +196,20 @@ export function PokemonDetailModal({
   // The MOVEPOOL is not: Deoxys/Wormadam/Shaymin learn different moves per
   // forme, so prefer the forme's own rows and fall back only when it has none.
   const speciesId = baseSpeciesId(pokemon);
-  const moveList = moveListAtLevel(
-    movesets,
-    moves,
-    movepoolId(pokemon, (id) => movesets[String(id)] !== undefined),
-    100,
-    lang,
-    generation,
-    moveTypeHistory,
+  const moveList = mergeRepeatedMoves(
+    moveListAtLevel(
+      movesets,
+      moves,
+      movepoolId(pokemon, (id) => movesets[String(id)] !== undefined),
+      100,
+      lang,
+      generation,
+      moveTypeHistory,
+    ),
   );
+  // A merged row ("Lv. 1, 6") needs a wider level column - for every row,
+  // so the move names stay in one line.
+  const wideLevels = moveList.some((mv) => mv.laterLevels);
   // Infinite Fusion ships no moveset file at all - the card says so rather
   // than silently dropping the section.
   const gameHasMoveData = Object.keys(movesets).length > 0;
@@ -517,7 +523,7 @@ export function PokemonDetailModal({
             ) : (
               <div className="divide-y divide-line border-y border-line">
                 {moveList.map((mv, i) => (
-                  <MoveRow key={`${mv.name}-${i}`} move={mv} lang={lang} />
+                  <MoveRow key={`${mv.name}-${i}`} move={mv} lang={lang} wideLevels={wideLevels} />
                 ))}
               </div>
             )}

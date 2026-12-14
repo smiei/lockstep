@@ -66,6 +66,8 @@ const GAME_KEYS = new Set([
   "source",
   // Regional forms are catchable (GameInfo.regionalForms).
   "regionalForms",
+  // The alternate formes the game really has (GameInfo.forms).
+  "forms",
   // A ROM hack's own capture engine (GameInfo.catchEngine).
   "catchEngine",
   // Balls the game lacks (GameInfo.missingBalls).
@@ -223,6 +225,12 @@ function checkGame(c: Collector, game: unknown, ctx: PackContext) {
   }
   if (game.regionalForms !== undefined && typeof game.regionalForms !== "boolean") {
     c.error("game", "regionalForms", "must be true or false");
+  }
+  if (
+    game.forms !== undefined &&
+    (!Array.isArray(game.forms) || game.forms.some((id: unknown) => !isInt(id) || (id as number) < 10001))
+  ) {
+    c.error("game", "forms", "must be a list of forme ids (10001 and up, as in pokemon.json), [] for none");
   }
   if (game.textLanguage !== undefined && !["de", "fr", "es", "it"].includes(game.textLanguage as string)) {
     c.error("game", "textLanguage", "must be one of de, fr, es, it (a hack translated from English)");

@@ -216,3 +216,20 @@ describe("gameData: species allowlist (Infinite Fusion)", () => {
     expect(bulbasaur?.names.de).toBe("Bulbasaur");
   });
 });
+
+describe("GameInfo.forms: a hack lists the formes it really has", () => {
+  const modernEmerald = JSON.parse(
+    readFileSync(path.join(process.cwd(), "data", "games", "modern-emerald-de-soullink", "game.json"), "utf8"),
+  ) as GameInfo;
+
+  it("Modern Emerald offers Deoxys' formes and no regional forms", () => {
+    expect(getPokemonFormsForGame(modernEmerald).map((p) => p.id).sort()).toEqual([10001, 10002, 10003]);
+    expect(isInDex(modernEmerald, 10100)).toBe(false); // Alolan Raichu
+    expect(isInDex(modernEmerald, 10001)).toBe(true);
+  });
+
+  it("without the list every forme of the pack's species stays", () => {
+    const unlisted: GameInfo = { ...modernEmerald, forms: undefined };
+    expect(getPokemonFormsForGame(unlisted).some((p) => p.id === 10100)).toBe(true);
+  });
+});

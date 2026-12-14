@@ -166,6 +166,9 @@ export function getPokemonFormsForGame(game: GameInfo): Pokemon[] {
   // Infinite Fusion's allowlist keeps exactly the formes it always had: Gen 6+
   // formes (`since`) are not in its dex. A ROM hack's allowlist (the species
   // its own game data has) offers every forme of those species, as before.
+  // GameInfo.forms: the formes the game really has, when the pack lists them.
+  const listed = game.forms ? new Set(game.forms) : undefined;
+  const real = (p: Pokemon) => !listed || listed.has(p.id);
   const forms = allowed
     ? game.fusion
       ? getPokemonList(undefined, generation).filter(
@@ -173,11 +176,14 @@ export function getPokemonFormsForGame(game: GameInfo): Pokemon[] {
         )
       : [
           ...getPokemonForms(undefined, generation).filter(
-            (p) => allowed.has(p.baseId!) || allowed.has(p.id),
+            (p) => (allowed.has(p.baseId!) || allowed.has(p.id)) && real(p),
           ),
           ...packFakemon(game).filter((p) => p.baseId !== undefined),
         ]
-    : [...getPokemonForms(game.dexLimit, generation), ...packFakemon(game).filter((p) => p.baseId !== undefined)];
+    : [
+        ...getPokemonForms(game.dexLimit, generation).filter(real),
+        ...packFakemon(game).filter((p) => p.baseId !== undefined),
+      ];
   return game.nameLang || game.speciesData ? forms.map((p) => forGame(game, p)) : forms;
 }
 

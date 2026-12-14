@@ -120,6 +120,12 @@ export type GameInfo = {
   // (gameData.ts). Set by scripts/import-nuzlocke-app.mjs for hacks whose
   // encounters contain them. Missing = forms are only a state to switch into.
   regionalForms?: boolean;
+  // The alternate formes the game really has (pokemon.json ids, 10001+).
+  // Missing = every forme of the species the pack has, as before. A hack
+  // without regional forms (Modern Emerald: only Deoxys' formes) lists them
+  // here, so the pickers, the Pokédex and the evolution tree offer no Alolan
+  // Raichu. A pack's own fakemon variants are not affected.
+  forms?: number[];
   // Gates the whole fusion feature (the Team tab's fuse/unfuse/swap UI,
   // fusion-aware rendering) and carries the fan-art CDN's URL template, so a
   // takedown (see CLAUDE.md - the canonical sprite source has already been
