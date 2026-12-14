@@ -333,7 +333,7 @@
   {
     "from": 710,
     "to": 711,
-    "comment": "Pumpkaboo -> Gourgeist",
+    "comment": "Pumpkaboo (Average Size) -> Gourgeist (Average Size)",
     "category": "game",
     "method": {
       "kind": "item",
@@ -428,6 +428,15 @@
     "method": {
       "kind": "item",
       "item": "dusk-stone"
+    }
+  },
+  {
+    "from": 10110,
+    "to": 10111,
+    "comment": "Graveler (Alolan Form) -> Golem (Alolan Form)",
+    "category": "game",
+    "method": {
+      "kind": "happiness"
     }
   }
 ]
