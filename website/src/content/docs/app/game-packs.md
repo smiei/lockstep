@@ -31,7 +31,7 @@ Under their English names, as in the game.
 
 | Console | Games |
 | --- | --- |
-| GBA | Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (Hard), Modern Emerald (German), Modern Emerald (German, Soullink mode), Modern Emerald (Hard, German), Heart & Soul, Heart & Soul (German), Pokémon Odyssey, Pokémon Odyssey (Hard Mode) |
+| GBA | Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, New Generations, Radical Red, Unbound, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (Hard), Modern Emerald (German), Modern Emerald (German, Soullink mode), Modern Emerald (Hard, German), Heart & Soul, Heart & Soul (German), Pokémon Odyssey, Pokémon Odyssey (Hard Mode), Pokémon FireRed: Rocket Edition |
 | DS | Platinum Kaizo, Renegade Platinum, Sacred Gold, Storm Silver, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1 |
 | 3DS | Rising Ruby, Sinking Sapphire |
 

@@ -63,8 +63,13 @@ describe("teamLevel", () => {
 describe("every pack under the gym-only rule", () => {
   const root = path.join(process.cwd(), "data/games");
   // Pokémon Odyssey has seven stratum captains; the eighth stratum ends in the
-  // Abyssal Palace, its league block.
-  const FEWER_GYMS: Record<string, number> = { "pokemon-odyssey": 7, "pokemon-odyssey-hard": 7 };
+  // Abyssal Palace, its league block. FireRed: Rocket Edition has no gyms on
+  // its way (they are side content): seven story fights stand in for them.
+  const FEWER_GYMS: Record<string, number> = {
+    "pokemon-odyssey": 7,
+    "pokemon-odyssey-hard": 7,
+    "firered-rocket-edition": 7,
+  };
   for (const id of readdirSync(root)) {
     it(id, () => {
       const caps = JSON.parse(readFileSync(path.join(root, id, "levelcaps.json"), "utf-8")) as LevelCap[];

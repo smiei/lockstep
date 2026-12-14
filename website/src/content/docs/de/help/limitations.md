@@ -45,10 +45,11 @@ Diese Spiele führen Arenen, Rivalen, Schurken und die Liga, aber nicht die norm
 - **Chancen** in den Switch-Spielen sind die Seltenheitsangaben der Quelle; Karmesin/Purpur ordnet seine Pokémon nach Biom.
 - **Kopfnuss-Bäume** und Geschenke in Sacred Gold, Storm Silver und Renegade Platinum.
 - **Pokémon Odyssey:** Tausche im Spiel, die Trainingskämpfe in Talrega, die Revanchen nach dem Abspann im Lixin's Café und der Abyssal God fehlen; die Chancen der Superangel stammen aus der Tabelle des Hacks.
+- **Pokémon FireRed: Rocket Edition:** Gestohlene Pokémon haben keine eigene Liste (eins zählt als Begegnung der Route, auf der sein Trainer steht), die optionalen Arenaleiter stehen ohne Level-Cap als Trainer in ihrer Stadt, Fossilien und Tausche im Spiel fehlen.
 
 ## Bilder
 
-- **Cover:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey und Run & Bun haben noch kein Cover und zeigen eine gezeichnete Kachel. Die anderen ROM-Hacks und Infinite Fusion bekommen ihres von SteamGridDB; eine selbst gehostete Instanz braucht dafür einen eigenen API-Schlüssel ([Cover der ROM-Hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Cover:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition und Run & Bun haben noch kein Cover und zeigen eine gezeichnete Kachel. Die anderen ROM-Hacks und Infinite Fusion bekommen ihres von SteamGridDB; eine selbst gehostete Instanz braucht dafür einen eigenen API-Schlüssel ([Cover der ROM-Hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **Die eigenen Pokémon eines ROM-Hacks** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux und Pokémon Odyssey) haben kein Sprite und zeigen einen Platzhalter.
 - **Trainerbilder** kommen von Pokémon Showdown. Eigene Figuren eines Hacks (etwa in Unbound und Pokémon Odyssey) und Trainer, für die Showdown kein Bild hat, zeigen stattdessen ihren Anfangsbuchstaben.
 

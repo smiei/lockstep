@@ -38,9 +38,9 @@ folder, so a picture there serves all of them):
   red-blue/               Red / Blue, Yellow
   gold-silver/            Gold, Silver, Crystal
   emerald/                Ruby, Sapphire, Emerald, Emerald Kaizo, Inclement Emerald, Blazed Glazed, Glazed, Run & Bun, Blazing Emerald v1.5.1, Blazing Emerald v1.6, Modern Emerald, Modern Emerald (German), Modern Emerald (German, Soullink mode), Modern Emerald (Hard), Modern Emerald (Hard, German)
-  firered/                FireRed / LeafGreen, New Generations, Radical Red
+  firered/                FireRed / LeafGreen, Pokémon FireRed: Rocket Edition, New Generations, Radical Red
   platinum/               Diamond / Pearl, Platinum, Platinum Kaizo, Renegade Platinum
-  heartgold-soulsilver/   HeartGold, SoulSilver, Heart & Soul, Sacred Gold, Storm Silver
+  heartgold-soulsilver/   HeartGold, SoulSilver, Heart & Soul, Heart & Soul (German), Sacred Gold, Storm Silver
   black-white/            Black, White, Blaze Black, Volt White, Blaze Black 2 / Volt White 2 Redux, Blaze Black 2 / Volt White 2 Redux v1.4.1
   black-2-white-2/        Black 2 / White 2
   x-y/                    X / Y
@@ -63,7 +63,7 @@ games: one file in the root is enough, unless you want generation-accurate art
 - then drop a per-game copy in that game folder.
 
 BY FOLDER - the games using it, then every trainer in journey order
-(421 distinct slugs, 133 entries marked * without an automatic picture).
+(426 distinct slugs, 135 entries marked * without an automatic picture).
 A name listed under several folders can live once in the root instead.
 
   Red / Blue, Yellow  ->  red-blue/   (14)
@@ -202,7 +202,7 @@ A name listed under several folders can live once in the root instead.
     serena.png                  Serena
     bede.png                    Bede
 
-  FireRed / LeafGreen, New Generations, Radical Red  ->  firered/   (59)
+  FireRed / LeafGreen, Pokémon FireRed: Rocket Edition, New Generations, Radical Red  ->  firered/   (65)
     champ.png                   Rivale (Rival)
     rocko.png                   Rocko (Brock)
     misty.png                   Misty
@@ -216,6 +216,13 @@ A name listed under several folders can live once in the root instead.
     bruno.png                   Bruno
     agathe.png                  Agathe (Agatha)
     siegfried.png               Siegfried (Lance)
+    mr-fuji.png                 Mr. Fuji
+    daisy.png                   Daisy
+    bill.png                    Bill
+    robot.png                   Robot   *
+    admin-ariana.png            Ariana
+    league-guards.png           League Guards   *
+    red.png                     Red
     roxanne.png                 Roxanne
     gym-laeder-joey.png         Gym Laeder Joey   *
     brawly.png                  Brawly
@@ -261,7 +268,6 @@ A name listed under several folders can live once in the root instead.
     misty-rematch.png           Misty Rematch
     lt-surge-rematch.png        Lt. Surge Rematch
     erika-rematch.png           Erika Rematch
-    admin-ariana.png            Admin Ariana
 
   Diamond / Pearl, Platinum, Platinum Kaizo, Renegade Platinum  ->  platinum/   (49)
     barry.png                   Barry
@@ -314,7 +320,7 @@ A name listed under several folders can live once in the root instead.
     cynthia-team-c.png          Cynthia (Team C)
     cynthia-team-d.png          Cynthia (Team D)
 
-  HeartGold, SoulSilver, Heart & Soul, Sacred Gold, Storm Silver  ->  heartgold-soulsilver/   (35)
+  HeartGold, SoulSilver, Heart & Soul, Heart & Soul (German), Sacred Gold, Storm Silver  ->  heartgold-soulsilver/   (35)
     rivale.png                  Rivale (Rival)
     weise-li.png                Weise Li (Elder Li)
     falk.png                    Falk (Falkner)

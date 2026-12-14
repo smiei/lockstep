@@ -1,0 +1,21 @@
+{
+  "id": "firered-rocket-edition",
+  "sort": 33,
+  "kind": "romhack",
+  "generation": 3,
+  "dataGeneration": 6,
+  "dexLimit": 386,
+  "spriteSet": "emerald",
+  "versionGroup": "firered-leafgreen",
+  "trainerSet": "firered",
+  "speciesData": "firered-rocket-edition",
+  "names": {
+    "de": "Pokémon FireRed: Rocket Edition",
+    "en": "Pokémon FireRed: Rocket Edition",
+    "fr": "Pokémon FireRed: Rocket Edition",
+    "es": "Pokémon FireRed: Rocket Edition",
+    "it": "Pokémon FireRed: Rocket Edition"
+  },
+  "source": "game data: Pokémon FireRed: Rocket Edition 1.0.2",
+  "sourceVersion": "game-data"
+}

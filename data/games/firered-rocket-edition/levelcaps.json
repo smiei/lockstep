@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Blue",
+      "en": "Blue",
+      "fr": "Blue",
+      "es": "Blue",
+      "it": "Blue"
+    },
+    "location": {
+      "de": "Route 24",
+      "en": "Route 24",
+      "fr": "Route 24",
+      "es": "Route 24",
+      "it": "Route 24"
+    },
+    "badge": null,
+    "kind": "gym",
+    "max_level": 16,
+    "sprite": "champ"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Mr. Fuji",
+      "en": "Mr. Fuji",
+      "fr": "Mr. Fuji",
+      "es": "Mr. Fuji",
+      "it": "Mr. Fuji"
+    },
+    "location": {
+      "de": "Pokémon Tower",
+      "en": "Pokémon Tower",
+      "fr": "Pokémon Tower",
+      "es": "Pokémon Tower",
+      "it": "Pokémon Tower"
+    },
+    "badge": null,
+    "kind": "gym",
+    "max_level": 30
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Daisy",
+      "en": "Daisy",
+      "fr": "Daisy",
+      "es": "Daisy",
+      "it": "Daisy"
+    },
+    "location": {
+      "de": "Pallet Town",
+      "en": "Pallet Town",
+      "fr": "Pallet Town",
+      "es": "Pallet Town",
+      "it": "Pallet Town"
+    },
+    "badge": null,
+    "kind": "gym",
+    "max_level": 33
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Blaine",
+      "en": "Blaine",
+      "fr": "Blaine",
+      "es": "Blaine",
+      "it": "Blaine"
+    },
+    "location": {
+      "de": "Pokémon Mansion",
+      "en": "Pokémon Mansion",
+      "fr": "Pokémon Mansion",
+      "es": "Pokémon Mansion",
+      "it": "Pokémon Mansion"
+    },
+    "badge": null,
+    "kind": "gym",
+    "max_level": 37,
+    "sprite": "pyro"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Bill",
+      "en": "Bill",
+      "fr": "Bill",
+      "es": "Bill",
+      "it": "Bill"
+    },
+    "location": {
+      "de": "Silph Co.",
+      "en": "Silph Co.",
+      "fr": "Silph Co.",
+      "es": "Silph Co.",
+      "it": "Silph Co."
+    },
+    "badge": null,
+    "kind": "gym",
+    "max_level": 45
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Robot",
+      "en": "Robot",
+      "fr": "Robot",
+      "es": "Robot",
+      "it": "Robot"
+    },
+    "location": {
+      "de": "Oak's Secret Lab",
+      "en": "Oak's Secret Lab",
+      "fr": "Oak's Secret Lab",
+      "es": "Oak's Secret Lab",
+      "it": "Oak's Secret Lab"
+    },
+    "badge": null,
+    "kind": "gym",
+    "max_level": 45
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Ariana",
+      "en": "Ariana",
+      "fr": "Ariana",
+      "es": "Ariana",
+      "it": "Ariana"
+    },
+    "location": {
+      "de": "Viridian City",
+      "en": "Viridian City",
+      "fr": "Viridian City",
+      "es": "Viridian City",
+      "it": "Viridian City"
+    },
+    "badge": null,
+    "kind": "gym",
+    "max_level": 47,
+    "sprite": "admin-ariana"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Lance",
+      "en": "Lance",
+      "fr": "Lance",
+      "es": "Lance",
+      "it": "Lance"
+    },
+    "location": {
+      "de": "Route 22",
+      "en": "Route 22",
+      "fr": "Route 22",
+      "es": "Route 22",
+      "it": "Route 22"
+    },
+    "badge": null,
+    "kind": "league",
+    "max_level": 51,
+    "sprite": "siegfried"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "League Guards",
+      "en": "League Guards",
+      "fr": "League Guards",
+      "es": "League Guards",
+      "it": "League Guards"
+    },
+    "location": {
+      "de": "Route 23",
+      "en": "Route 23",
+      "fr": "Route 23",
+      "es": "Route 23",
+      "it": "Route 23"
+    },
+    "badge": null,
+    "kind": "league",
+    "max_level": 48
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Agatha",
+      "en": "Agatha",
+      "fr": "Agatha",
+      "es": "Agatha",
+      "it": "Agatha"
+    },
+    "location": {
+      "de": "Indigo Plateau",
+      "en": "Indigo Plateau",
+      "fr": "Indigo Plateau",
+      "es": "Indigo Plateau",
+      "it": "Indigo Plateau"
+    },
+    "badge": null,
+    "kind": "league",
+    "max_level": 52,
+    "sprite": "agathe"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Red",
+      "en": "Red",
+      "fr": "Red",
+      "es": "Red",
+      "it": "Red"
+    },
+    "location": {
+      "de": "Indigo Plateau",
+      "en": "Indigo Plateau",
+      "fr": "Indigo Plateau",
+      "es": "Indigo Plateau",
+      "it": "Indigo Plateau"
+    },
+    "badge": null,
+    "kind": "league",
+    "max_level": 54
+  }
+]

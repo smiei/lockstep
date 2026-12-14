@@ -136,6 +136,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/helikoptermann843/hns_de](https://github.com/helikoptermann843/hns_de), a German translation of Pokémon Heart & Soul.
 - **License:** none stated. The translation belongs to its author; they do not endorse this project.
 
+### ROM hack scripts and documentation (Pokémon FireRed: Rocket Edition, ColonelSalt)
+
+- **What:** the Rocket Edition pack (`data/games/firered-rocket-edition`, `data/shared/firered-rocket-edition-species.json`) was read from the game data of version 1.0.2; the hack's public event scripts were used to find the story fights (level caps), the starter, gifts and static encounters, and its documentation pages (changed evolution methods, bounties) to check the evolutions. Only facts were taken; no code or text is part of this project.
+- **Source:** [github.com/colonelsalt/Rocket-Edition](https://github.com/colonelsalt/Rocket-Edition) and the documentation linked from it.
+- **License:** none stated. The hack belongs to its author; they do not endorse this project.
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.

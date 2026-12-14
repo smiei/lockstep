@@ -1,0 +1,121 @@
+{
+  "absorb": {
+    "pp": 20
+  },
+  "acid": {
+    "power": 50
+  },
+  "acid-armor": {
+    "pp": 40
+  },
+  "aqua-jet": {
+    "pp": 30
+  },
+  "bone-rush": {
+    "accuracy": 80
+  },
+  "bubble": {
+    "power": 30
+  },
+  "clamp": {
+    "pp": 10
+  },
+  "cotton-guard": {
+    "pp": 20
+  },
+  "cotton-spore": {
+    "accuracy": 85
+  },
+  "covet": {
+    "pp": 40
+  },
+  "disarming-voice": {
+    "power": 60,
+    "pp": 20
+  },
+  "dive": {
+    "power": 60
+  },
+  "double-hit": {
+    "accuracy": 100,
+    "pp": 15
+  },
+  "dragon-pulse": {
+    "power": 90
+  },
+  "draining-kiss": {
+    "power": 75
+  },
+  "drill-run": {
+    "accuracy": 100
+  },
+  "fairy-wind": {
+    "pp": 15
+  },
+  "flash": {
+    "accuracy": 70
+  },
+  "fly": {
+    "power": 70
+  },
+  "future-sight": {
+    "pp": 15
+  },
+  "growth": {
+    "pp": 40
+  },
+  "heat-wave": {
+    "power": 100
+  },
+  "knock-off": {
+    "pp": 25
+  },
+  "low-sweep": {
+    "power": 60
+  },
+  "moonblast": {
+    "pp": 40
+  },
+  "night-slash": {
+    "pp": 20
+  },
+  "rock-blast": {
+    "accuracy": 80
+  },
+  "rock-smash": {
+    "power": 20
+  },
+  "scary-face": {
+    "accuracy": 90
+  },
+  "snarl": {
+    "pp": 10
+  },
+  "stockpile": {
+    "pp": 10
+  },
+  "submission": {
+    "pp": 25
+  },
+  "thief": {
+    "pp": 10
+  },
+  "thrash": {
+    "pp": 20
+  },
+  "uproar": {
+    "power": 50
+  },
+  "vine-whip": {
+    "power": 40
+  },
+  "work-up": {
+    "pp": 20
+  },
+  "zap-cannon": {
+    "power": 100
+  },
+  "zen-headbutt": {
+    "accuracy": 100
+  }
+}
