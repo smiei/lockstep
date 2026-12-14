@@ -141,16 +141,25 @@ async function main() {
   // (set/slug) -> what we know about that trainer
   const wanted = new Map();
   const gameDirs = await readdir(path.join(dataDir, "games"), { withFileTypes: true });
+  const packs = [];
   for (const dir of gameDirs) {
     if (!dir.isDirectory()) continue;
-    let game, caps;
     try {
-      game = JSON.parse(await readFile(path.join(dataDir, "games", dir.name, "game.json"), "utf-8"));
-      caps = JSON.parse(await readFile(path.join(dataDir, "games", dir.name, "levelcaps.json"), "utf-8"));
+      const game = JSON.parse(await readFile(path.join(dataDir, "games", dir.name, "game.json"), "utf-8"));
+      const caps = JSON.parse(await readFile(path.join(dataDir, "games", dir.name, "levelcaps.json"), "utf-8"));
+      packs.push({ id: dir.name, game, caps });
     } catch {
       continue;
     }
-    const set = game.trainerSet ?? dir.name;
+  }
+  // The first pack to name a trainer decides the generation its sprite is
+  // looked for in. A set's art is its official game's, so official packs go
+  // first: a ROM hack on another engine (Heart & Soul runs HeartGold's set on
+  // a Gen 3 engine) must not turn that set's bosses into Gen 3 pictures.
+  const isHack = (game) => (game.kind === "romhack" ? 1 : 0);
+  packs.sort((a, b) => isHack(a.game) - isHack(b.game) || a.id.localeCompare(b.id));
+  for (const { id, game, caps } of packs) {
+    const set = game.trainerSet ?? id;
     for (const cap of caps) {
       // A `sprite` may name several people, split by "|" (src/lib/slug.ts spriteSlugs)
       for (const slug of (cap.sprite ?? cap.names.de).split("|").map(slugify).filter(Boolean)) {
