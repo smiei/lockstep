@@ -602,7 +602,7 @@
   {
     "from": 412,
     "to": 413,
-    "comment": "Burmy -> Wormadam",
+    "comment": "Burmy -> Wormadam (Plant Cloak)",
     "category": "game",
     "method": {
       "kind": "level",
@@ -1162,7 +1162,7 @@
   {
     "from": 669,
     "to": 670,
-    "comment": "Flabébé -> Floette",
+    "comment": "Flabébé -> Floette (Red Flower)",
     "category": "game",
     "method": {
       "kind": "level",
@@ -1252,7 +1252,7 @@
   {
     "from": 710,
     "to": 711,
-    "comment": "Pumpkaboo -> Gourgeist",
+    "comment": "Pumpkaboo (Average Size) -> Gourgeist (Average Size)",
     "category": "game",
     "method": {
       "kind": "item",
@@ -1512,7 +1512,7 @@
   {
     "from": 891,
     "to": 892,
-    "comment": "Kubfu -> Urshifu",
+    "comment": "Kubfu -> Urshifu (Single Strike Style)",
     "category": "game",
     "method": {
       "kind": "item",
@@ -1552,7 +1552,7 @@
   {
     "from": 550,
     "to": 902,
-    "comment": "Basculin -> Basculegion",
+    "comment": "Basculin -> Basculegion (Male)",
     "category": "game",
     "method": {
       "kind": "level",
@@ -1562,7 +1562,7 @@
   {
     "from": 915,
     "to": 916,
-    "comment": "Lechonk -> Oinkologne",
+    "comment": "Lechonk -> Oinkologne (Male)",
     "category": "game",
     "method": {
       "kind": "level",
@@ -1762,7 +1762,7 @@
   {
     "from": 999,
     "to": 1000,
-    "comment": "Gimmighoul -> Gholdengo",
+    "comment": "Gimmighoul (Chest Form) -> Gholdengo",
     "category": "game",
     "method": {
       "kind": "level",
@@ -2086,6 +2086,16 @@
     "method": {
       "kind": "level",
       "level": 28
+    }
+  },
+  {
+    "from": 10110,
+    "to": 10111,
+    "comment": "Graveler (Alolan Form) -> Golem (Alolan Form)",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "link-cable"
     }
   }
 ]
