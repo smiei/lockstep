@@ -142,6 +142,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/colonelsalt/Rocket-Edition](https://github.com/colonelsalt/Rocket-Edition) and the documentation linked from it.
 - **License:** none stated. The hack belongs to its author; they do not endorse this project.
 
+### ROM hack translation (Unbound, German port)
+
+- **What:** the German Unbound pack (`data/games/unbound-de`) is the Unbound pack with the German names of a fan translation, read from the game data of its port v2.1.0 for Unbound 2.1.1.1: place names (map sections), trainer names and the names the level-cap bosses go by in its texts. Its game data equals the English 2.1.1.1 pack. Only facts were taken; no code or text beyond these names is part of this project.
+- **Source:** [github.com/pokemon-unbound-de/pokemon-unbound-de](https://github.com/pokemon-unbound-de/pokemon-unbound-de), a German translation of Pokémon Unbound.
+- **License:** none stated. The translation belongs to its authors; they do not endorse this project.
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.

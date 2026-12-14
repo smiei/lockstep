@@ -1,0 +1,1672 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter",
+      "en": "Starter",
+      "fr": "Starter",
+      "es": "Starter",
+      "it": "Starter"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Route 1",
+      "en": "Route 1",
+      "fr": "Route 1",
+      "es": "Route 1",
+      "it": "Route 1"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Eishöhle",
+      "en": "Icicle Cave",
+      "fr": "Icicle Cave",
+      "es": "Icicle Cave",
+      "it": "Icicle Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Route 2",
+      "en": "Route 2",
+      "fr": "Route 2",
+      "es": "Route 2",
+      "it": "Route 2"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Leufeo Route 2",
+      "en": "Litleo Route 2",
+      "fr": "Litleo Route 2",
+      "es": "Litleo Route 2",
+      "it": "Litleo Route 2"
+    },
+    "type": "static"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Kapu-Kime Route 2",
+      "en": "Tapu Fini Route 2",
+      "fr": "Tapu Fini Route 2",
+      "es": "Tapu Fini Route 2",
+      "it": "Tapu Fini Route 2"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Route 3",
+      "en": "Route 3",
+      "fr": "Route 3",
+      "es": "Route 3",
+      "it": "Route 3"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Blütenparadies",
+      "en": "Flower Paradise",
+      "fr": "Flower Paradise",
+      "es": "Flower Paradise",
+      "it": "Flower Paradise"
+    },
+    "type": "route"
+  },
+  {
+    "id": 112,
+    "names": {
+      "de": "Shaymin Blütenparadies",
+      "en": "Shaymin Flower Paradise",
+      "fr": "Shaymin Flower Paradise",
+      "es": "Shaymin Flower Paradise",
+      "it": "Shaymin Flower Paradise"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Route 4",
+      "en": "Route 4",
+      "fr": "Route 4",
+      "es": "Route 4",
+      "it": "Route 4"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Masskito Route 4",
+      "en": "Buzzwole Route 4",
+      "fr": "Buzzwole Route 4",
+      "es": "Buzzwole Route 4",
+      "it": "Buzzwole Route 4"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Grimmwald",
+      "en": "Grim Woods",
+      "fr": "Grim Woods",
+      "es": "Grim Woods",
+      "it": "Grim Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Aschevulkan",
+      "en": "Cinder Volcano",
+      "fr": "Cinder Volcano",
+      "es": "Cinder Volcano",
+      "it": "Cinder Volcano"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Volcanion Aschevulkan",
+      "en": "Volcanion Cinder Volcano",
+      "fr": "Volcanion Cinder Volcano",
+      "es": "Volcanion Cinder Volcano",
+      "it": "Volcanion Cinder Volcano"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 113,
+    "names": {
+      "de": "Lavados Aschevulkan",
+      "en": "Moltres Cinder Volcano",
+      "fr": "Moltres Cinder Volcano",
+      "es": "Moltres Cinder Volcano",
+      "it": "Moltres Cinder Volcano"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 114,
+    "names": {
+      "de": "Groudon Aschevulkan",
+      "en": "Groudon Cinder Volcano",
+      "fr": "Groudon Cinder Volcano",
+      "es": "Groudon Cinder Volcano",
+      "it": "Groudon Cinder Volcano"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 115,
+    "names": {
+      "de": "Heatran Aschevulkan",
+      "en": "Heatran Cinder Volcano",
+      "fr": "Heatran Cinder Volcano",
+      "es": "Heatran Cinder Volcano",
+      "it": "Heatran Cinder Volcano"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Route 5",
+      "en": "Route 5",
+      "fr": "Route 5",
+      "es": "Route 5",
+      "it": "Route 5"
+    },
+    "type": "route"
+  },
+  {
+    "id": 99,
+    "names": {
+      "de": "Einall-Starter Route 5",
+      "en": "Unova Starter Route 5",
+      "fr": "Unova Starter Route 5",
+      "es": "Unova Starter Route 5",
+      "it": "Unova Starter Route 5"
+    },
+    "type": "static"
+  },
+  {
+    "id": 100,
+    "names": {
+      "de": "Felilou Route 5",
+      "en": "Purrloin Route 5",
+      "fr": "Purrloin Route 5",
+      "es": "Purrloin Route 5",
+      "it": "Purrloin Route 5"
+    },
+    "type": "static"
+  },
+  {
+    "id": 101,
+    "names": {
+      "de": "Magby-Ei Pokémon-Pension",
+      "en": "Magby Egg Day Care",
+      "fr": "Magby Egg Day Care",
+      "es": "Magby Egg Day Care",
+      "it": "Magby Egg Day Care"
+    },
+    "type": "static"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Jirachi Kraterdorf",
+      "en": "Jirachi Crater Town",
+      "fr": "Jirachi Crater Town",
+      "es": "Jirachi Crater Town",
+      "it": "Jirachi Crater Town"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Kaguron Kraterdorf",
+      "en": "Celesteela Crater Town",
+      "fr": "Celesteela Crater Town",
+      "es": "Celesteela Crater Town",
+      "it": "Celesteela Crater Town"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "KBT-Schnellweg",
+      "en": "KBT Expressway",
+      "fr": "KBT Expressway",
+      "es": "KBT Expressway",
+      "it": "KBT Expressway"
+    },
+    "type": "route"
+  },
+  {
+    "id": 116,
+    "names": {
+      "de": "Diancie KBT-Schnellweg",
+      "en": "Diancie KBT Expressway",
+      "fr": "Diancie KBT Expressway",
+      "es": "Diancie KBT Expressway",
+      "it": "Diancie KBT Expressway"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Talhöhle",
+      "en": "Valley Cave",
+      "fr": "Valley Cave",
+      "es": "Valley Cave",
+      "it": "Valley Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Route 6",
+      "en": "Route 6",
+      "fr": "Route 6",
+      "es": "Route 6",
+      "it": "Route 6"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Route 7",
+      "en": "Route 7",
+      "fr": "Route 7",
+      "es": "Route 7",
+      "it": "Route 7"
+    },
+    "type": "route"
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Muramura Route 7",
+      "en": "Stakataka Route 7",
+      "fr": "Stakataka Route 7",
+      "es": "Stakataka Route 7",
+      "it": "Stakataka Route 7"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Drescheim",
+      "en": "Dresco Town",
+      "fr": "Dresco Town",
+      "es": "Dresco Town",
+      "it": "Dresco Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Frostgebirge",
+      "en": "Frost Mountain",
+      "fr": "Frost Mountain",
+      "es": "Frost Mountain",
+      "it": "Frost Mountain"
+    },
+    "type": "route"
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Necrozma Frostgebirge",
+      "en": "Necrozma Frost Mountain",
+      "fr": "Necrozma Frost Mountain",
+      "es": "Necrozma Frost Mountain",
+      "it": "Necrozma Frost Mountain"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 117,
+    "names": {
+      "de": "Arktos Frosthöhen",
+      "en": "Articuno Frozen Heights",
+      "fr": "Articuno Frozen Heights",
+      "es": "Articuno Frozen Heights",
+      "it": "Articuno Frozen Heights"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Route 8",
+      "en": "Route 8",
+      "fr": "Route 8",
+      "es": "Route 8",
+      "it": "Route 8"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Vulpix Blizzardia",
+      "en": "Vulpix Blizzard City",
+      "fr": "Vulpix Blizzard City",
+      "es": "Vulpix Blizzard City",
+      "it": "Vulpix Blizzard City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Frostwald",
+      "en": "Frozen Forest",
+      "fr": "Frozen Forest",
+      "es": "Frozen Forest",
+      "it": "Frozen Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 102,
+    "names": {
+      "de": "Krawell Frostwald",
+      "en": "Crabominable Frozen Forest",
+      "fr": "Crabominable Frozen Forest",
+      "es": "Crabominable Frozen Forest",
+      "it": "Crabominable Frozen Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 118,
+    "names": {
+      "de": "Regice Frostgruft",
+      "en": "Regice Frozen Tomb",
+      "fr": "Regice Frozen Tomb",
+      "es": "Regice Frozen Tomb",
+      "it": "Regice Frozen Tomb"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Fallhafen",
+      "en": "Fallshore City",
+      "fr": "Fallshore City",
+      "es": "Fallshore City",
+      "it": "Fallshore City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Togepi Fallhafen",
+      "en": "Togepi Fallshore City",
+      "fr": "Togepi Fallshore City",
+      "es": "Togepi Fallshore City",
+      "it": "Togepi Fallshore City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Route 11",
+      "en": "Route 11",
+      "fr": "Route 11",
+      "es": "Route 11",
+      "it": "Route 11"
+    },
+    "type": "route"
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Kapu-Riki Route 11",
+      "en": "Tapu Koko Route 11",
+      "fr": "Tapu Koko Route 11",
+      "es": "Tapu Koko Route 11",
+      "it": "Tapu Koko Route 11"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Siechheim",
+      "en": "Epidimy Town",
+      "fr": "Epidimy Town",
+      "es": "Epidimy Town",
+      "it": "Epidimy Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Elekid Siechheim",
+      "en": "Elekid Epidimy Town",
+      "fr": "Elekid Epidimy Town",
+      "es": "Elekid Epidimy Town",
+      "it": "Elekid Epidimy Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Route 10",
+      "en": "Route 10",
+      "fr": "Route 10",
+      "es": "Route 10",
+      "it": "Route 10"
+    },
+    "type": "route"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Auburn-Kanal",
+      "en": "Auburn Waterway",
+      "fr": "Auburn Waterway",
+      "es": "Auburn Waterway",
+      "it": "Auburn Waterway"
+    },
+    "type": "route"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Route 9",
+      "en": "Route 9",
+      "fr": "Route 9",
+      "es": "Route 9",
+      "it": "Route 9"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Autl-Wald",
+      "en": "Autl Woods",
+      "fr": "Autl Woods",
+      "es": "Autl Woods",
+      "it": "Autl Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Kapu-Toro Route 9",
+      "en": "Tapu Bulu Route 9",
+      "fr": "Tapu Bulu Route 9",
+      "es": "Tapu Bulu Route 9",
+      "it": "Tapu Bulu Route 9"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Tehldorf",
+      "en": "Tehl Town",
+      "fr": "Tehl Town",
+      "es": "Tehl Town",
+      "it": "Tehl Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Tarmigau",
+      "en": "Tarmigan Town",
+      "fr": "Tarmigan Town",
+      "es": "Tarmigan Town",
+      "it": "Tarmigan Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 80,
+    "names": {
+      "de": "Darkrai Tarmigau",
+      "en": "Darkrai Tarmigan Town",
+      "fr": "Darkrai Tarmigan Town",
+      "es": "Darkrai Tarmigan Town",
+      "it": "Darkrai Tarmigan Town"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 81,
+    "names": {
+      "de": "Arceus Tarmigau",
+      "en": "Arceus Tarmigan Town",
+      "fr": "Arceus Tarmigan Town",
+      "es": "Arceus Tarmigan Town",
+      "it": "Arceus Tarmigan Town"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 119,
+    "names": {
+      "de": "Selfe Tarmigau",
+      "en": "Uxie Tarmigan Town",
+      "fr": "Uxie Tarmigan Town",
+      "es": "Uxie Tarmigan Town",
+      "it": "Uxie Tarmigan Town"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Donnerkappe",
+      "en": "Thundercap Mt.",
+      "fr": "Thundercap Mt.",
+      "es": "Thundercap Mt.",
+      "it": "Thundercap Mt."
+    },
+    "type": "route"
+  },
+  {
+    "id": 82,
+    "names": {
+      "de": "Voltriant Donnerkappe",
+      "en": "Xurkitree Thundercap Mt.",
+      "fr": "Xurkitree Thundercap Mt.",
+      "es": "Xurkitree Thundercap Mt.",
+      "it": "Xurkitree Thundercap Mt."
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 120,
+    "names": {
+      "de": "Zapdos Donnerkappe",
+      "en": "Zapdos Thundercap Mt.",
+      "fr": "Zapdos Thundercap Mt.",
+      "es": "Zapdos Thundercap Mt.",
+      "it": "Zapdos Thundercap Mt."
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 121,
+    "names": {
+      "de": "Zeraora Donnerkappe",
+      "en": "Zeraora Thundercap Mt.",
+      "fr": "Zeraora Thundercap Mt.",
+      "es": "Zeraora Thundercap Mt.",
+      "it": "Zeraora Thundercap Mt."
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Route 12",
+      "en": "Route 12",
+      "fr": "Route 12",
+      "es": "Route 12",
+      "it": "Route 12"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Cosmog Route 12",
+      "en": "Cosmog Route 12",
+      "fr": "Cosmog Route 12",
+      "es": "Cosmog Route 12",
+      "it": "Cosmog Route 12"
+    },
+    "type": "static"
+  },
+  {
+    "id": 83,
+    "names": {
+      "de": "Solgaleo Route 12",
+      "en": "Solgaleo Route 12",
+      "fr": "Solgaleo Route 12",
+      "es": "Solgaleo Route 12",
+      "it": "Solgaleo Route 12"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 84,
+    "names": {
+      "de": "Lunala Route 12",
+      "en": "Lunala Route 12",
+      "fr": "Lunala Route 12",
+      "es": "Lunala Route 12",
+      "it": "Lunala Route 12"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Deharastadt",
+      "en": "Dehara City",
+      "fr": "Dehara City",
+      "es": "Dehara City",
+      "it": "Dehara City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 103,
+    "names": {
+      "de": "Sinnoh-Starter Deharastadt",
+      "en": "Sinnoh Starter Dehara City",
+      "fr": "Sinnoh Starter Dehara City",
+      "es": "Sinnoh Starter Dehara City",
+      "it": "Sinnoh Starter Dehara City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 104,
+    "names": {
+      "de": "Voltobal/Lektrobal Deharastadt",
+      "en": "Voltorb/Electrode Dehara City",
+      "fr": "Voltorb/Electrode Dehara City",
+      "es": "Voltorb/Electrode Dehara City",
+      "it": "Voltorb/Electrode Dehara City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Leerruinen",
+      "en": "Ruins of Void",
+      "fr": "Ruins of Void",
+      "es": "Ruins of Void",
+      "it": "Ruins of Void"
+    },
+    "type": "route"
+  },
+  {
+    "id": 122,
+    "names": {
+      "de": "Ho-Oh Leerruinen",
+      "en": "Ho-Oh Ruins of Void",
+      "fr": "Ho-Oh Ruins of Void",
+      "es": "Ho-Oh Ruins of Void",
+      "it": "Ho-Oh Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 123,
+    "names": {
+      "de": "Lugia Leerruinen",
+      "en": "Lugia Ruins of Void",
+      "fr": "Lugia Ruins of Void",
+      "es": "Lugia Ruins of Void",
+      "it": "Lugia Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 124,
+    "names": {
+      "de": "Raikou Leerruinen",
+      "en": "Raikou Ruins of Void",
+      "fr": "Raikou Ruins of Void",
+      "es": "Raikou Ruins of Void",
+      "it": "Raikou Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 125,
+    "names": {
+      "de": "Entei Leerruinen",
+      "en": "Entei Ruins of Void",
+      "fr": "Entei Ruins of Void",
+      "es": "Entei Ruins of Void",
+      "it": "Entei Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 126,
+    "names": {
+      "de": "Suicune Leerruinen",
+      "en": "Suicune Ruins of Void",
+      "fr": "Suicune Ruins of Void",
+      "es": "Suicune Ruins of Void",
+      "it": "Suicune Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 127,
+    "names": {
+      "de": "Manaphy-Ei Leerruinen",
+      "en": "Manaphy Egg Ruins of Void",
+      "fr": "Manaphy Egg Ruins of Void",
+      "es": "Manaphy Egg Ruins of Void",
+      "it": "Manaphy Egg Ruins of Void"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Route 15",
+      "en": "Route 15",
+      "fr": "Route 15",
+      "es": "Route 15",
+      "it": "Route 15"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Route 13",
+      "en": "Route 13",
+      "fr": "Route 13",
+      "es": "Route 13",
+      "it": "Route 13"
+    },
+    "type": "route"
+  },
+  {
+    "id": 85,
+    "names": {
+      "de": "Deoxys Route 13",
+      "en": "Deoxys Route 13",
+      "fr": "Deoxys Route 13",
+      "es": "Deoxys Route 13",
+      "it": "Deoxys Route 13"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Route 14",
+      "en": "Route 14",
+      "fr": "Route 14",
+      "es": "Route 14",
+      "it": "Route 14"
+    },
+    "type": "route"
+  },
+  {
+    "id": 86,
+    "names": {
+      "de": "Anego Route 14",
+      "en": "Nihilego Route 14",
+      "fr": "Nihilego Route 14",
+      "es": "Nihilego Route 14",
+      "it": "Nihilego Route 14"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Irrtunnel",
+      "en": "Lost Tunnel",
+      "fr": "Lost Tunnel",
+      "es": "Lost Tunnel",
+      "it": "Lost Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Große Wüste",
+      "en": "Great Desert",
+      "fr": "Great Desert",
+      "es": "Great Desert",
+      "it": "Great Desert"
+    },
+    "type": "route"
+  },
+  {
+    "id": 87,
+    "names": {
+      "de": "Schabelle Große Wüste",
+      "en": "Pheromosa Great Desert",
+      "fr": "Pheromosa Great Desert",
+      "es": "Pheromosa Great Desert",
+      "it": "Pheromosa Great Desert"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 128,
+    "names": {
+      "de": "Regirock Wüstenruine",
+      "en": "Regirock Desert Ruins",
+      "fr": "Regirock Desert Ruins",
+      "es": "Regirock Desert Ruins",
+      "it": "Regirock Desert Ruins"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Gurundorf",
+      "en": "Gurun Town",
+      "fr": "Gurun Town",
+      "es": "Gurun Town",
+      "it": "Gurun Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Ignivor Gurundorf",
+      "en": "Larvesta Gurun Town",
+      "fr": "Larvesta Gurun Town",
+      "es": "Larvesta Gurun Town",
+      "it": "Larvesta Gurun Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 105,
+    "names": {
+      "de": "Kryppuk Gurundorf",
+      "en": "Spiritomb Gurun Town",
+      "fr": "Spiritomb Gurun Town",
+      "es": "Spiritomb Gurun Town",
+      "it": "Spiritomb Gurun Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Aurelia-Wald",
+      "en": "Vivill Woods",
+      "fr": "Vivill Woods",
+      "es": "Vivill Woods",
+      "it": "Vivill Woods"
+    },
+    "type": "route"
+  },
+  {
+    "id": 88,
+    "names": {
+      "de": "Katagami Aurelia-Wald",
+      "en": "Kartana Vivill Woods",
+      "fr": "Kartana Vivill Woods",
+      "es": "Kartana Vivill Woods",
+      "it": "Kartana Vivill Woods"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Aurelia",
+      "en": "Vivill Town",
+      "fr": "Vivill Town",
+      "es": "Vivill Town",
+      "it": "Vivill Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 89,
+    "names": {
+      "de": "Kyogre Aurelia",
+      "en": "Kyogre Vivill Town",
+      "fr": "Kyogre Vivill Town",
+      "es": "Kyogre Vivill Town",
+      "it": "Kyogre Vivill Town"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Aurelia-Lager",
+      "en": "Vivill Warehouse",
+      "fr": "Vivill Warehouse",
+      "es": "Vivill Warehouse",
+      "it": "Vivill Warehouse"
+    },
+    "type": "route"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Route 16",
+      "en": "Route 16",
+      "fr": "Route 16",
+      "es": "Route 16",
+      "it": "Route 16"
+    },
+    "type": "route"
+  },
+  {
+    "id": 106,
+    "names": {
+      "de": "Kecleon Route 16",
+      "en": "Kecleon Route 16",
+      "fr": "Kecleon Route 16",
+      "es": "Kecleon Route 16",
+      "it": "Kecleon Route 16"
+    },
+    "type": "static"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Antisia",
+      "en": "Antisis City",
+      "fr": "Antisis City",
+      "es": "Antisis City",
+      "it": "Antisis City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 107,
+    "names": {
+      "de": "Unratütox/Deponitox Antisia",
+      "en": "Trubbish/Garbodor Antisis City",
+      "fr": "Trubbish/Garbodor Antisis City",
+      "es": "Trubbish/Garbodor Antisis City",
+      "it": "Trubbish/Garbodor Antisis City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Antisis-Kanal",
+      "en": "Antisis Sewers",
+      "fr": "Antisis Sewers",
+      "es": "Antisis Sewers",
+      "it": "Antisis Sewers"
+    },
+    "type": "route"
+  },
+  {
+    "id": 90,
+    "names": {
+      "de": "Schlingking Antisis-Kanal",
+      "en": "Guzzlord Antisis Sewers",
+      "fr": "Guzzlord Antisis Sewers",
+      "es": "Guzzlord Antisis Sewers",
+      "it": "Guzzlord Antisis Sewers"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Eisloch",
+      "en": "Icy Hole",
+      "fr": "Icy Hole",
+      "es": "Icy Hole",
+      "it": "Icy Hole"
+    },
+    "type": "route"
+  },
+  {
+    "id": 129,
+    "names": {
+      "de": "Regigigas Eisloch",
+      "en": "Regigigas Icy Hole",
+      "fr": "Regigigas Icy Hole",
+      "es": "Regigigas Icy Hole",
+      "it": "Regigigas Icy Hole"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Hafenstadt",
+      "en": "Seaport City",
+      "fr": "Seaport City",
+      "es": "Seaport City",
+      "it": "Seaport City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Formeo Hafenstadt",
+      "en": "Castform Seaport City",
+      "fr": "Castform Seaport City",
+      "es": "Castform Seaport City",
+      "it": "Castform Seaport City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 108,
+    "names": {
+      "de": "Mimigma Hafenstadt",
+      "en": "Mimikyu Seaport City",
+      "fr": "Mimikyu Seaport City",
+      "es": "Mimikyu Seaport City",
+      "it": "Mimikyu Seaport City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Route 17",
+      "en": "Route 17",
+      "fr": "Route 17",
+      "es": "Route 17",
+      "it": "Route 17"
+    },
+    "type": "route"
+  },
+  {
+    "id": 130,
+    "names": {
+      "de": "Keldeo Route 17",
+      "en": "Keldeo Route 17",
+      "fr": "Keldeo Route 17",
+      "es": "Keldeo Route 17",
+      "it": "Keldeo Route 17"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 131,
+    "names": {
+      "de": "Kapu-Fala Route 17",
+      "en": "Tapu Lele Route 17",
+      "fr": "Tapu Lele Route 17",
+      "es": "Tapu Lele Route 17",
+      "it": "Tapu Lele Route 17"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Polderdorf",
+      "en": "Polder Town",
+      "fr": "Polder Town",
+      "es": "Polder Town",
+      "it": "Polder Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Barschwa Polderdorf",
+      "en": "Feebas Polder Town",
+      "fr": "Feebas Polder Town",
+      "es": "Feebas Polder Town",
+      "it": "Feebas Polder Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Rotom Polderdorf",
+      "en": "Rotom Polder Town",
+      "fr": "Rotom Polder Town",
+      "es": "Rotom Polder Town",
+      "it": "Rotom Polder Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Safari-Zone",
+      "en": "Safari Zone",
+      "fr": "Safari Zone",
+      "es": "Safari Zone",
+      "it": "Safari Zone"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Cootesmoor",
+      "en": "Cootes Bog",
+      "fr": "Cootes Bog",
+      "es": "Cootes Bog",
+      "it": "Cootes Bog"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Vivillon Magnolienau",
+      "en": "Vivillon Magnolia Town",
+      "fr": "Vivillon Magnolia Town",
+      "es": "Vivillon Magnolia Town",
+      "it": "Vivillon Magnolia Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Kristallhorn",
+      "en": "Crystal Peak",
+      "fr": "Crystal Peak",
+      "es": "Crystal Peak",
+      "it": "Crystal Peak"
+    },
+    "type": "route"
+  },
+  {
+    "id": 91,
+    "names": {
+      "de": "Rayquaza Kristallhorn",
+      "en": "Rayquaza Crystal Peak",
+      "fr": "Rayquaza Crystal Peak",
+      "es": "Rayquaza Crystal Peak",
+      "it": "Rayquaza Crystal Peak"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 92,
+    "names": {
+      "de": "Yveltal Kristallhorn",
+      "en": "Yveltal Crystal Peak",
+      "fr": "Yveltal Crystal Peak",
+      "es": "Yveltal Crystal Peak",
+      "it": "Yveltal Crystal Peak"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 132,
+    "names": {
+      "de": "Reshiram Kristallhorn",
+      "en": "Reshiram Crystal Peak",
+      "fr": "Reshiram Crystal Peak",
+      "es": "Reshiram Crystal Peak",
+      "it": "Reshiram Crystal Peak"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 133,
+    "names": {
+      "de": "Zekrom Kristallhorn",
+      "en": "Zekrom Crystal Peak",
+      "fr": "Zekrom Crystal Peak",
+      "es": "Zekrom Crystal Peak",
+      "it": "Zekrom Crystal Peak"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Magnolienfeld",
+      "en": "Magnolia Fields",
+      "fr": "Magnolia Fields",
+      "es": "Magnolia Fields",
+      "it": "Magnolia Fields"
+    },
+    "type": "route"
+  },
+  {
+    "id": 93,
+    "names": {
+      "de": "Demeteros Magnolienfeld",
+      "en": "Landorus Magnolia Fields",
+      "fr": "Landorus Magnolia Fields",
+      "es": "Landorus Magnolia Fields",
+      "it": "Landorus Magnolia Fields"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 94,
+    "names": {
+      "de": "Kopplosio Magnolienfeld",
+      "en": "Blacephalon Magnolia Fields",
+      "fr": "Blacephalon Magnolia Fields",
+      "es": "Blacephalon Magnolia Fields",
+      "it": "Blacephalon Magnolia Fields"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 134,
+    "names": {
+      "de": "Boreos Magnolienfeld",
+      "en": "Tornadus Magnolia Fields",
+      "fr": "Tornadus Magnolia Fields",
+      "es": "Tornadus Magnolia Fields",
+      "it": "Tornadus Magnolia Fields"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 135,
+    "names": {
+      "de": "Voltolos Magnolienfeld",
+      "en": "Thundurus Magnolia Fields",
+      "fr": "Thundurus Magnolia Fields",
+      "es": "Thundurus Magnolia Fields",
+      "it": "Thundurus Magnolia Fields"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Rotholzdorf",
+      "en": "Redwood Village",
+      "fr": "Redwood Village",
+      "es": "Redwood Village",
+      "it": "Redwood Village"
+    },
+    "type": "route"
+  },
+  {
+    "id": 109,
+    "names": {
+      "de": "Karpador Rotholzdorf",
+      "en": "Magikarp Redwood Village",
+      "fr": "Magikarp Redwood Village",
+      "es": "Magikarp Redwood Village",
+      "it": "Magikarp Redwood Village"
+    },
+    "type": "static"
+  },
+  {
+    "id": 136,
+    "names": {
+      "de": "Celebi Rotholzdorf",
+      "en": "Celebi Redwood Village",
+      "fr": "Celebi Redwood Village",
+      "es": "Celebi Redwood Village",
+      "it": "Celebi Redwood Village"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Route 18",
+      "en": "Route 18",
+      "fr": "Route 18",
+      "es": "Route 18",
+      "it": "Route 18"
+    },
+    "type": "route"
+  },
+  {
+    "id": 137,
+    "names": {
+      "de": "Tobutz Route 18",
+      "en": "Azelf Route 18",
+      "fr": "Azelf Route 18",
+      "es": "Azelf Route 18",
+      "it": "Azelf Route 18"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Siegesstraße",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 95,
+    "names": {
+      "de": "Kyurem Siegesstraße",
+      "en": "Kyurem Victory Road",
+      "fr": "Kyurem Victory Road",
+      "es": "Kyurem Victory Road",
+      "it": "Kyurem Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 138,
+    "names": {
+      "de": "Kobalium Siegesstraße",
+      "en": "Cobalion Victory Road",
+      "fr": "Cobalion Victory Road",
+      "es": "Cobalion Victory Road",
+      "it": "Cobalion Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 139,
+    "names": {
+      "de": "Terrakium Siegesstraße",
+      "en": "Terrakion Victory Road",
+      "fr": "Terrakion Victory Road",
+      "es": "Terrakion Victory Road",
+      "it": "Terrakion Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 140,
+    "names": {
+      "de": "Viridium Siegesstraße",
+      "en": "Virizion Victory Road",
+      "fr": "Virizion Victory Road",
+      "es": "Virizion Victory Road",
+      "it": "Virizion Victory Road"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Borrius-Gruft",
+      "en": "Tomb of Borrius",
+      "fr": "Tomb of Borrius",
+      "es": "Tomb of Borrius",
+      "it": "Tomb of Borrius"
+    },
+    "type": "route"
+  },
+  {
+    "id": 141,
+    "names": {
+      "de": "Magearna Borrius-Gruft",
+      "en": "Magearna Tomb of Borrius",
+      "fr": "Magearna Tomb of Borrius",
+      "es": "Magearna Tomb of Borrius",
+      "it": "Magearna Tomb of Borrius"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Risshöhle",
+      "en": "Rift Cave",
+      "fr": "Rift Cave",
+      "es": "Rift Cave",
+      "it": "Rift Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 96,
+    "names": {
+      "de": "Palkia Risshöhle",
+      "en": "Palkia Rift Cave",
+      "fr": "Palkia Rift Cave",
+      "es": "Palkia Rift Cave",
+      "it": "Palkia Rift Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Rotholzwald",
+      "en": "Redwood Forest",
+      "fr": "Redwood Forest",
+      "es": "Redwood Forest",
+      "it": "Redwood Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 110,
+    "names": {
+      "de": "Relaxo Rotholzwald",
+      "en": "Snorlax Redwood Forest",
+      "fr": "Snorlax Redwood Forest",
+      "es": "Snorlax Redwood Forest",
+      "it": "Snorlax Redwood Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 97,
+    "names": {
+      "de": "Xerneas Rotholzwald",
+      "en": "Xerneas Redwood Forest",
+      "fr": "Xerneas Redwood Forest",
+      "es": "Xerneas Redwood Forest",
+      "it": "Xerneas Redwood Forest"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Felsschlundhöhle",
+      "en": "Cliff Cave",
+      "fr": "Cliff Cave",
+      "es": "Cliff Cave",
+      "it": "Cliff Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Würfel AG",
+      "en": "Cube Corp.",
+      "fr": "Cube Corp.",
+      "es": "Cube Corp.",
+      "it": "Cube Corp."
+    },
+    "type": "route"
+  },
+  {
+    "id": 111,
+    "names": {
+      "de": "Typ:Null Würfel AG",
+      "en": "Type: Null Cube Corp.",
+      "fr": "Type: Null Cube Corp.",
+      "es": "Type: Null Cube Corp.",
+      "it": "Type: Null Cube Corp."
+    },
+    "type": "static"
+  },
+  {
+    "id": 98,
+    "names": {
+      "de": "Zerrwelt",
+      "en": "Distortion World",
+      "fr": "Distortion World",
+      "es": "Distortion World",
+      "it": "Distortion World"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 142,
+    "names": {
+      "de": "Giratina Zerrwelt",
+      "en": "Giratina Distortion World",
+      "fr": "Giratina Distortion World",
+      "es": "Giratina Distortion World",
+      "it": "Giratina Distortion World"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 143,
+    "names": {
+      "de": "Cresselia Vollmondinsel",
+      "en": "Cresselia Fullmoon Island",
+      "fr": "Cresselia Fullmoon Island",
+      "es": "Cresselia Fullmoon Island",
+      "it": "Cresselia Fullmoon Island"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 144,
+    "names": {
+      "de": "Vesprit Schattenbasis",
+      "en": "Mesprit Shadow Base",
+      "fr": "Mesprit Shadow Base",
+      "es": "Mesprit Shadow Base",
+      "it": "Mesprit Shadow Base"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 145,
+    "names": {
+      "de": "Dialga Seinshöhle",
+      "en": "Dialga Cave of Being",
+      "fr": "Dialga Cave of Being",
+      "es": "Dialga Cave of Being",
+      "it": "Dialga Cave of Being"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 146,
+    "names": {
+      "de": "Registeel Inselhöhle",
+      "en": "Registeel Island Cave",
+      "fr": "Registeel Island Cave",
+      "es": "Registeel Island Cave",
+      "it": "Registeel Island Cave"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 147,
+    "names": {
+      "de": "Victini Kampfstätte",
+      "en": "Victini Battleground",
+      "fr": "Victini Battleground",
+      "es": "Victini Battleground",
+      "it": "Victini Battleground"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]
