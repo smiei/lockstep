@@ -1,0 +1,44 @@
+{
+  "cry-out": {
+    "type": "normal",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "names": {
+      "en": "Cry Out"
+    },
+    "flavor": {
+      "en": "The user cries out loudly, preventing sleep for two to five turns."
+    }
+  },
+  "molten-raze": {
+    "type": "dragon",
+    "damaging": true,
+    "damageClass": "special",
+    "power": 130,
+    "accuracy": 100,
+    "pp": 5,
+    "names": {
+      "en": "Molten Raze"
+    },
+    "flavor": {
+      "en": "An all-consuming blast of energy. It is an incredibly rare move."
+    }
+  },
+  "power-punch": {
+    "type": "fighting",
+    "damaging": true,
+    "damageClass": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "names": {
+      "en": "Power Punch"
+    },
+    "flavor": {
+      "en": "The user strikes, strengthening its fists. This raises their Attack stat."
+    }
+  }
+}

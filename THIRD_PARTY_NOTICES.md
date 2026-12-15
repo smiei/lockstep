@@ -154,6 +154,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** the spreadsheets linked from the hack's thread on PokéCommunity (\it.ly/GaiaPokemonLocations\ and its sister sheets).
 - **License:** none stated. The hack belongs to its author; they do not endorse this project.
 
+### ROM hack translation (Pokémon Gaia, German)
+
+- **What:** the German Pokémon Gaia pack (\data/games/gaia-de\) is the Pokémon Gaia pack with the German names of a fan translation, read from the game data of its version 1.2 for Gaia 3.2: place names (map sections), trainer names and trainer classes. Its game data equals the English 3.2 pack. Only facts were taken; no code or text beyond these names is part of this project.
+- **Source:** the German translation of Pokémon Gaia by PokémonHacksDE.
+- **License:** none stated. The translation belongs to its authors; they do not endorse this project.
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.

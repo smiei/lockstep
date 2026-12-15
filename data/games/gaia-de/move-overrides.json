@@ -1,0 +1,86 @@
+{
+  "clamp": {
+    "pp": 10
+  },
+  "crabhammer": {
+    "accuracy": 95
+  },
+  "cut": {
+    "type": "bug",
+    "power": 60,
+    "accuracy": 100
+  },
+  "fell-stinger": {
+    "power": 30
+  },
+  "jump-kick": {
+    "pp": 25
+  },
+  "knock-off": {
+    "pp": 25
+  },
+  "leech-life": {
+    "power": 20,
+    "pp": 15
+  },
+  "luster-purge": {
+    "power": 70
+  },
+  "milk-drink": {
+    "pp": 10
+  },
+  "mist-ball": {
+    "power": 70
+  },
+  "nasty-plot": {
+    "pp": 10
+  },
+  "power-whip": {
+    "accuracy": 100
+  },
+  "rapid-spin": {
+    "power": 20
+  },
+  "recover": {
+    "pp": 10
+  },
+  "rest": {
+    "pp": 10
+  },
+  "rock-climb": {
+    "accuracy": 100
+  },
+  "rock-smash": {
+    "power": 55
+  },
+  "roost": {
+    "pp": 10
+  },
+  "slack-off": {
+    "pp": 10
+  },
+  "soft-boiled": {
+    "pp": 10
+  },
+  "submission": {
+    "pp": 25
+  },
+  "sucker-punch": {
+    "power": 80
+  },
+  "swagger": {
+    "accuracy": 90
+  },
+  "synchronoise": {
+    "pp": 15
+  },
+  "tackle": {
+    "power": 50
+  },
+  "thunder-wave": {
+    "accuracy": 100
+  },
+  "worry-seed": {
+    "pp": 82
+  }
+}

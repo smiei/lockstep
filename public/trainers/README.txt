@@ -52,7 +52,7 @@ folder, so a picture there serves all of them):
   scarlet-violet/         Scarlet / Violet
   unbound/                Unbound, Unbound (German)
   pokemon-odyssey/        Pokémon Odyssey, Pokémon Odyssey (Hard Mode)
-  gaia/                   Pokémon Gaia
+  gaia/                   Pokémon Gaia, Pokémon Gaia (German)
   infinite-fusion/        Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)
 
 NOTE ON THE RIVAL: every game calls its rival "Rivale" -> slug "rivale", but
@@ -670,7 +670,7 @@ A name listed under several folders can live once in the root instead.
     frey.png                    Frey   *
     visil.png                   Visil   *
 
-  Pokémon Gaia  ->  gaia/   (18)
+  Pokémon Gaia, Pokémon Gaia (German)  ->  gaia/   (18)
     fernando.png                Fernando   *
     coulter.png                 Coulter   *
     aria.png                    Aria   *
