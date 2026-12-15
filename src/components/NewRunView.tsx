@@ -9,12 +9,14 @@ import { isCustomPackId } from "@/lib/gamePack";
 import { translations, type Lang } from "@/lib/i18n/dictionary";
 import { localizeName } from "@/lib/i18n/localize";
 import { foldSearch } from "@/lib/search";
+import { cardOf, defaultVariant, groupGameFamilies, variantLabel, type GameCard } from "@/lib/gameFamilies";
 import { MAX_SOULLINK_PLAYERS, MIN_SOULLINK_PLAYERS } from "@/lib/players";
 import type { GameSummary } from "@/lib/types";
 import { CustomGameControls } from "@/components/CustomGameControls";
 import { EnglishOnlyNote } from "@/components/EnglishOnlyNote";
 import { GameCover } from "@/components/GameCover";
 import { RandomizedChoice } from "@/components/RandomizedChoice";
+import { Badge } from "@/components/ui/Badge";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { cn } from "@/components/ui/cn";
 import { FieldLabel, Input, Select } from "@/components/ui/Input";
@@ -75,24 +77,34 @@ export function NewRunView({
   const oakOn = oak && edition !== undefined;
   const generations = [...new Set(games.flatMap((game) => (game.generation ? [game.generation] : [])))].sort((a, b) => a - b);
 
+  // Versions of one game (a translation, a difficulty, another hack version)
+  // are one card; the picked one is switched in the band's version list.
+  const cards = groupGameFamilies(games);
+  const pickedCard = cardOf(cards, gameId);
+
   // A game matches when its name - in the page's language or in English, the
-  // one most people would type for a ROM hack - contains the search text.
+  // one most people would type for a ROM hack - contains the search text; a
+  // card when one of its versions does (or the card's own name).
   const needle = foldSearch(query);
-  const shown = games.filter(
-    (game) =>
-      (generation === null || game.generation === generation) &&
-      (!needle ||
-        foldSearch(localizeName(game.names, lang)).includes(needle) ||
-        foldSearch(game.names.en).includes(needle)),
+  const nameMatches = (names: GameSummary["names"]) =>
+    foldSearch(localizeName(names, lang)).includes(needle) || foldSearch(names.en).includes(needle);
+  const shown = cards.filter(
+    (card) =>
+      (generation === null || card.members.some((game) => game.generation === generation)) &&
+      (!needle || nameMatches(card.names) || card.members.some((game) => nameMatches(game.names))),
   );
   // Official games, ROM hacks, fan games and imported packs, in that order.
+  const groupOf = (card: GameCard) => {
+    const first = card.members[0];
+    return isCustomPackId(first.id) ? "custom" : (first.kind ?? "official");
+  };
   const groups = (
     [
-      [t.gameGroupOfficial, shown.filter((g) => !isCustomPackId(g.id) && (g.kind ?? "official") === "official")],
-      [t.gameGroupRomhack, shown.filter((g) => !isCustomPackId(g.id) && g.kind === "romhack")],
-      [t.gameGroupFangame, shown.filter((g) => !isCustomPackId(g.id) && g.kind === "fangame")],
-      [t.gameGroupCustom, shown.filter((g) => isCustomPackId(g.id))],
-    ] as [string, GameSummary[]][]
+      [t.gameGroupOfficial, shown.filter((c) => groupOf(c) === "official")],
+      [t.gameGroupRomhack, shown.filter((c) => groupOf(c) === "romhack")],
+      [t.gameGroupFangame, shown.filter((c) => groupOf(c) === "fangame")],
+      [t.gameGroupCustom, shown.filter((c) => groupOf(c) === "custom")],
+    ] as [string, GameCard[]][]
   ).filter(([, list]) => list.length > 0);
 
   function handleSubmit(e: React.FormEvent) {
@@ -125,7 +137,9 @@ export function NewRunView({
       {t.create}
     </Button>
   );
-  const pickedName = picked ? localizeName(picked.names, lang) : "—";
+  // A game with versions is named after the card; its version has a field.
+  const pickedName = pickedCard ? localizeName(pickedCard.names, lang) : picked ? localizeName(picked.names, lang) : "—";
+  const pickedVersions = pickedCard && pickedCard.members.length > 1 ? pickedCard.members : null;
 
   return (
     <form onSubmit={handleSubmit}>
@@ -143,15 +157,35 @@ export function NewRunView({
           trays of the games below. */}
       <div className="mb-8 rounded-md border-2 border-accent bg-panel p-4 shadow-md sm:p-5">
         <div className="grid gap-x-6 gap-y-4 sm:grid-cols-2 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1.3fr)_minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,0.9fr)_minmax(0,1.2fr)_auto] xl:items-start">
-          <div className="flex items-center gap-3 sm:col-span-2 xl:col-span-1">
-            <GameCover src={picked?.cover} name={pickedName} size="sm" />
-            <div className="min-w-0">
-              <span className="block text-xs font-medium text-ink-muted">{t.gameLabel}</span>
-              <span className="block break-words text-base font-bold leading-tight text-ink">{pickedName}</span>
-              {picked?.generation && (
-                <span className="block font-mono text-xs text-ink-muted">{tNew.generation(picked.generation)}</span>
-              )}
+          <div className="min-w-0 sm:col-span-2 xl:col-span-1">
+            <div className="flex items-center gap-3">
+              <GameCover src={picked?.cover} name={pickedName} size="sm" />
+              <div className="min-w-0">
+                <span className="block text-xs font-medium text-ink-muted">{t.gameLabel}</span>
+                <span className="block break-words text-base font-bold leading-tight text-ink">{pickedName}</span>
+                {picked?.generation && (
+                  <span className="block font-mono text-xs text-ink-muted">{tNew.generation(picked.generation)}</span>
+                )}
+              </div>
             </div>
+            {pickedVersions && (
+              <div className="mt-3">
+                <FieldLabel htmlFor={`${ids}-version`}>{tNew.version}</FieldLabel>
+                <Select
+                  id={`${ids}-version`}
+                  size="sm"
+                  value={gameId}
+                  disabled={pending}
+                  onChange={(e) => setGameId(e.target.value)}
+                >
+                  {pickedVersions.map((game) => (
+                    <option key={game.id} value={game.id}>
+                      {variantLabel(game, lang)}
+                    </option>
+                  ))}
+                </Select>
+              </div>
+            )}
           </div>
 
           <div>
@@ -377,23 +411,63 @@ export function NewRunView({
         {groups.map(([label, list]) => (
           <Section key={label} title={label} actions={<span className="font-mono text-xs text-ink-muted">{list.length}</span>}>
             <ul className="grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-8">
-              {list.map((game) => {
-                const selected = game.id === gameId;
-                const gameName = localizeName(game.names, lang);
+              {list.map((card) => {
+                const current = card.members.find((game) => game.id === gameId);
+                const selected = current !== undefined;
+                // The version the card stands for: the picked one, else the
+                // one a click would pick (the page's language first).
+                const game = current ?? defaultVariant(card, lang);
+                const versions = card.members.length;
+                const gameName = localizeName(card.names, lang);
                 return (
-                  <li key={game.id}>
+                  <li key={card.key} className="relative">
+                    {/* Several versions: the card sits on a small stack of
+                        sheets, the count on its cover. */}
+                    {versions > 1 && (
+                      <>
+                        <span aria-hidden="true" className="absolute inset-0 translate-x-1.5 -translate-y-1.5 rounded-md border border-line bg-sunken" />
+                        <span aria-hidden="true" className="absolute inset-0 translate-x-[3px] -translate-y-[3px] rounded-md border border-line bg-panel" />
+                      </>
+                    )}
                     <button
                       type="button"
                       aria-pressed={selected}
                       disabled={pending}
-                      onClick={() => setGameId(game.id)}
+                      onClick={() => {
+                        if (!selected) setGameId(game.id);
+                      }}
                       className={cn(
-                        "flex h-full w-full flex-col gap-1.5 rounded-md border bg-panel p-2 text-left transition-colors hover:bg-hover disabled:cursor-not-allowed",
+                        "relative flex h-full w-full flex-col gap-1.5 rounded-md border bg-panel p-2 text-left transition-colors hover:bg-hover disabled:cursor-not-allowed",
                         selected ? "border-accent ring-2 ring-accent" : "border-line",
                       )}
                     >
-                      <GameCover src={game.cover} name={gameName} size="fill" />
+                      <span className="relative block">
+                        <GameCover src={game.cover ?? card.members.find((m) => m.cover)?.cover} name={gameName} size="fill" />
+                        {versions > 1 && (
+                          <Badge className="absolute right-1 top-1 gap-1 font-mono shadow-sm">
+                            <svg aria-hidden="true" viewBox="0 0 16 16" className="h-3 w-3">
+                              <path
+                                d="M8 2 14 5 8 8 2 5Z M2 8l6 3 6-3 M2 11l6 3 6-3"
+                                fill="none"
+                                stroke="currentColor"
+                                strokeWidth="1.5"
+                                strokeLinejoin="round"
+                                strokeLinecap="round"
+                              />
+                            </svg>
+                            <span aria-hidden="true">{versions}</span>
+                            <span className="sr-only">{tNew.versions(versions)}</span>
+                          </Badge>
+                        )}
+                      </span>
                       <span className="line-clamp-2 break-words text-sm font-semibold leading-tight text-ink">{gameName}</span>
+                      {/* The picked version under the name, so the card says
+                          what the run will be. */}
+                      {selected && versions > 1 && (
+                        <span className="line-clamp-2 break-words text-xs font-medium leading-tight text-ink-muted">
+                          {variantLabel(game, lang)}
+                        </span>
+                      )}
                       {/* The state in words too - the frame alone is colour. */}
                       <span className="mt-auto font-mono text-xs text-ink-muted">
                         {game.generation ? tNew.generation(game.generation) : ""}

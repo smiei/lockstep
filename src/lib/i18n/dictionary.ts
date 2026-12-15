@@ -522,6 +522,9 @@ const de = {
     noMatch: "Kein Spiel passt zu Suche und Filter.",
     resetFilter: "Filter zurücksetzen",
     selected: "Gewählt",
+    // the version list of a game with several versions (src/lib/gameFamilies.ts)
+    version: "Version",
+    versions: (n: number) => `${n} Versionen`,
     rulesFrom: "Regeln übernehmen von",
     challengeLabel: "Challenge",
     more: "Mehr",
@@ -1973,6 +1976,9 @@ const en: Dictionary = {
     noMatch: "No game matches the search and filter.",
     resetFilter: "Reset filter",
     selected: "Selected",
+    // the version list of a game with several versions (src/lib/gameFamilies.ts)
+    version: "Version",
+    versions: (n: number) => `${n} versions`,
     rulesFrom: "Copy rules from",
     challengeLabel: "Challenge",
     more: "More",
@@ -3414,6 +3420,9 @@ const fr: Dictionary = {
     noMatch: "Aucun jeu ne correspond à la recherche et au filtre.",
     resetFilter: "Réinitialiser le filtre",
     selected: "Choisi",
+    // the version list of a game with several versions (src/lib/gameFamilies.ts)
+    version: "Version",
+    versions: (n: number) => `${n} versions`,
     rulesFrom: "Reprendre les règles de",
     challengeLabel: "Défi",
     more: "Plus",
@@ -4860,6 +4869,9 @@ const es: Dictionary = {
     noMatch: "Ningún juego coincide con la búsqueda y el filtro.",
     resetFilter: "Restablecer filtro",
     selected: "Elegido",
+    // the version list of a game with several versions (src/lib/gameFamilies.ts)
+    version: "Versión",
+    versions: (n: number) => `${n} versiones`,
     rulesFrom: "Copiar reglas de",
     challengeLabel: "Desafío",
     more: "Más",
@@ -6306,6 +6318,9 @@ const it: Dictionary = {
     noMatch: "Nessun gioco corrisponde a ricerca e filtro.",
     resetFilter: "Reimposta filtro",
     selected: "Scelto",
+    // the version list of a game with several versions (src/lib/gameFamilies.ts)
+    version: "Versione",
+    versions: (n: number) => `${n} versioni`,
     rulesFrom: "Copia le regole da",
     challengeLabel: "Sfida",
     more: "Altro",
