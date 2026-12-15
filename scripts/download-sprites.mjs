@@ -20,6 +20,9 @@ const ballOutDir = path.join(__dirname, "..", "public", "ball-sprites");
 // Gen 1/2 use the `transparent/` sub-folders: the default gen-i/gen-ii
 // sprites carry a solid background, only the transparent variants have an
 // alpha channel. Gen 3+ default sprites are already transparent.
+// The Gen 3 sets' bridge (see ridge below).
+const PLATINUM_BRIDGE = { path: "versions/generation-iv/platinum", maxId: 493 };
+
 const SPRITE_SETS = {
   "red-blue": { path: "versions/generation-i/red-blue/transparent", maxId: 151 },
   crystal: { path: "versions/generation-ii/crystal/transparent", maxId: 251 },
@@ -27,12 +30,20 @@ const SPRITE_SETS = {
   // this one lacks it. In Gen 3 a Deoxys forme depended on the cartridge, so
   // Emerald only ships Speed while FireRed-LeafGreen ships Attack/Defense -
   // and every Gen 3 pack here renders with the Emerald set.
+  // bridge: the next generation's pixel sprites for the species just past the
+  // set's own range - a Gen 3 ROM hack with Togekiss or Lucario shows them in
+  // Platinum's style, closer to Emerald's than the modern set's.
   emerald: {
     path: "versions/generation-iii/emerald",
     maxId: 386,
     formFallbackPath: "versions/generation-iii/firered-leafgreen",
+    bridge: PLATINUM_BRIDGE,
   },
-  "firered-leafgreen": { path: "versions/generation-iii/firered-leafgreen", maxId: 386 },
+  "firered-leafgreen": {
+    path: "versions/generation-iii/firered-leafgreen",
+    maxId: 386,
+    bridge: PLATINUM_BRIDGE,
+  },
   platinum: { path: "versions/generation-iv/platinum", maxId: 493 },
   "black-white": { path: "versions/generation-v/black-white", maxId: 649 },
   "heartgold-soulsilver": { path: "versions/generation-iv/heartgold-soulsilver", maxId: 493 },
@@ -52,6 +63,17 @@ const MODERN = SPRITE_SETS.modern;
 
 const spriteUrl = (spritePath, id) =>
   `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${spritePath ? `${spritePath}/` : ""}${id}.png`;
+
+// Where a species' sprite comes from in a set: its own range, the bridge, else
+// the modern set.
+const speciesPath = (config, id) =>
+  id <= config.maxId ? config.path : config.bridge && id <= config.bridge.maxId ? config.bridge.path : MODERN.path;
+
+// Installs from before a set had its bridge hold modern sprites for the
+// bridge's species. Marked per set once swapped; only files that are byte for
+// byte the modern sprite (so put there by this script) are replaced - a file
+// the user put there stays.
+const BRIDGE_MARKER = ".bridge-v1";
 
 // Local ball id (see src/lib/catchrate.ts) -> PokeAPI item sprite name.
 const BALLS = [
@@ -105,11 +127,65 @@ const INFINITE_FUSION_BALLS = {
   fusion: "FUSIONBALL",
 };
 
-async function download(url, target) {
+async function fetchBuffer(url) {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`${url} -> HTTP ${res.status}`);
-  const buffer = Buffer.from(await res.arrayBuffer());
-  await writeFile(target, buffer);
+  return Buffer.from(await res.arrayBuffer());
+}
+
+// null when the file does not exist (HTTP 404); any other failure throws.
+async function fetchIfThere(url) {
+  const res = await fetch(url);
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`${url} -> HTTP ${res.status}`);
+  return Buffer.from(await res.arrayBuffer());
+}
+
+async function download(url, target) {
+  await writeFile(target, await fetchBuffer(url));
+}
+
+// A forme's sources in a set, best first: the set itself (and its sibling
+// cartridge), the bridge for a forme of a species in the bridge's range, the
+// modern set. A Gen 6+ forme (`since`) is only in the modern set.
+function formPaths(config, form) {
+  if (form.since !== undefined) return [MODERN.path];
+  if (form.baseId <= config.maxId) {
+    return [...new Set([config.path, config.formFallbackPath, MODERN.path].filter((p) => p !== undefined))];
+  }
+  if (config.bridge && form.baseId <= config.bridge.maxId) return [config.bridge.path, MODERN.path];
+  return [MODERN.path];
+}
+
+// Once per set: replace the modern sprites an older run of this script saved
+// for the bridge's species (and their formes) with the bridge's. A file that
+// is not the modern sprite byte for byte is the user's own and stays. Any
+// network error leaves the marker unwritten, so the next start tries again.
+async function swapToBridge(config, outDir, upTo, formEntries) {
+  const targets = [];
+  for (let id = config.maxId + 1; id <= upTo; id++) targets.push([id, config.bridge.path]);
+  for (const form of formEntries) {
+    if (form.since === undefined && form.baseId > config.maxId && form.baseId <= upTo) targets.push([form.id, config.bridge.path]);
+  }
+  let swapped = 0;
+  try {
+    for (const [id, bridgePath] of targets) {
+      const file = path.join(outDir, `${id}.png`);
+      if (!existsSync(file)) continue;
+      const modern = await fetchIfThere(spriteUrl(MODERN.path, id));
+      if (!modern || !modern.equals(await readFile(file))) continue;
+      const bridged = await fetchIfThere(spriteUrl(bridgePath, id));
+      if (!bridged) continue; // the bridge lacks it (some formes): keep the modern one
+      await writeFile(file, bridged);
+      swapped++;
+      await new Promise((r) => setTimeout(r, 40));
+    }
+  } catch (error) {
+    console.warn(`[warn] ${path.basename(outDir)}: bridge sprites not swapped yet (${error.message})`);
+    return;
+  }
+  await writeFile(path.join(outDir, BRIDGE_MARKER), `${new Date().toISOString()}\n`);
+  if (swapped) console.log(`${path.basename(outDir)}: ${swapped} sprites now in the bridge's style`);
 }
 
 // Same rule as src/lib/customGames.ts: CUSTOM_GAMES_DIR, else `custom-games`
@@ -175,6 +251,9 @@ async function main() {
     for (let id = 1; id <= lastId; id++) {
       if (!existsSync(path.join(outDir, `${id}.png`))) ids.push(id);
     }
+    if (config.bridge && !existsSync(path.join(outDir, BRIDGE_MARKER))) {
+      await swapToBridge(config, outDir, Math.min(lastId, config.bridge.maxId), formEntries);
+    }
     if (ids.length === 0) {
       console.log(`${set}: complete`);
       continue;
@@ -184,10 +263,7 @@ async function main() {
       const batch = ids.slice(i, i + batchSize);
       await Promise.all(
         batch.map((id) =>
-          download(
-            spriteUrl(id <= config.maxId ? config.path : MODERN.path, id),
-            path.join(outDir, `${id}.png`),
-          ),
+          download(spriteUrl(speciesPath(config, id), id), path.join(outDir, `${id}.png`)),
         ),
       );
       console.log(`${set}: ${Math.min(i + batchSize, ids.length)}/${ids.length}`);
@@ -217,10 +293,7 @@ async function main() {
     for (const form of wanted) {
       // A Gen 6+ forme or one of a species past the set's range can only be
       // in the modern set; the others try the set itself first.
-      const own = form.since === undefined && form.baseId <= config.maxId;
-      const paths = own
-        ? [...new Set([config.path, config.formFallbackPath, MODERN.path].filter((p) => p !== undefined))]
-        : [MODERN.path];
+      const paths = formPaths(config, form);
       for (const spritePath of paths) {
         try {
           await download(spriteUrl(spritePath, form.id), path.join(outDir, `${form.id}.png`));

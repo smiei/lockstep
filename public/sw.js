@@ -18,8 +18,11 @@
 // two strategy lists, so entries written under the old rules are discarded.
 // Not per deploy: the paths held here are otherwise stable.
 // v2: /icons/ moved from cache-first to stale-while-revalidate.
+// v3: the Gen 3 sprite sets' 387-493 changed under the same paths (Platinum's
+// sprites instead of the modern ones, scripts/download-sprites.mjs) - a
+// one-time exception to "the bytes never change".
 
-const CACHE = "nuzlocke-assets-v2";
+const CACHE = "nuzlocke-assets-v3";
 
 // Cache-first - addressed by dex/ball id, the bytes behind a path never change.
 const IMMUTABLE = ["/pokemon-sprites/", "/ball-sprites/"];
