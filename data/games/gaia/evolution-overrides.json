@@ -1,0 +1,617 @@
+[
+  {
+    "from": 61,
+    "to": 186,
+    "comment": "Poliwhirl -> Politoed",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "regal-stone"
+    }
+  },
+  {
+    "from": 64,
+    "to": 65,
+    "comment": "Kadabra -> Alakazam",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 67,
+    "to": 68,
+    "comment": "Machoke -> Machamp",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "from": 75,
+    "to": 76,
+    "comment": "Graveler -> Golem",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "from": 79,
+    "to": 199,
+    "comment": "Slowpoke -> Slowking",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "regal-stone"
+    }
+  },
+  {
+    "from": 82,
+    "to": 462,
+    "comment": "Magneton -> Magnezone",
+    "category": "game",
+    "method": {
+      "kind": "levelLocation",
+      "location": "Telmurk Warehouses"
+    }
+  },
+  {
+    "from": 93,
+    "to": 94,
+    "comment": "Haunter -> Gengar",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 95,
+    "to": 208,
+    "comment": "Onix -> Steelix",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 112,
+    "to": 464,
+    "comment": "Rhydon -> Rhyperior",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 55
+    }
+  },
+  {
+    "from": 117,
+    "to": 230,
+    "comment": "Seadra -> Kingdra",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "regal-stone"
+    }
+  },
+  {
+    "from": 123,
+    "to": 212,
+    "comment": "Scyther -> Scizor",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "regal-stone"
+    }
+  },
+  {
+    "from": 125,
+    "to": 466,
+    "comment": "Electabuzz -> Electivire",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "thunder-stone"
+    }
+  },
+  {
+    "from": 126,
+    "to": 467,
+    "comment": "Magmar -> Magmortar",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "fire-stone"
+    }
+  },
+  {
+    "from": 133,
+    "to": 700,
+    "comment": "Eevee -> Sylveon",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "shiny-stone"
+    }
+  },
+  {
+    "from": 133,
+    "to": 471,
+    "comment": "Eevee -> Glaceon",
+    "category": "game",
+    "method": {
+      "kind": "levelLocation",
+      "location": "Frostbite Cave"
+    }
+  },
+  {
+    "from": 133,
+    "to": 470,
+    "comment": "Eevee -> Leafeon",
+    "category": "game",
+    "method": {
+      "kind": "levelLocation",
+      "location": "Nemesis Cave"
+    }
+  },
+  {
+    "from": 133,
+    "to": 196,
+    "comment": "Eevee -> Espeon",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "sun-stone"
+    }
+  },
+  {
+    "from": 133,
+    "to": 197,
+    "comment": "Eevee -> Umbreon",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "moon-stone"
+    }
+  },
+  {
+    "from": 137,
+    "to": 233,
+    "comment": "Porygon -> Porygon2",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "up-grade"
+    }
+  },
+  {
+    "from": 207,
+    "to": 472,
+    "comment": "Gligar -> Gliscor",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "from": 215,
+    "to": 461,
+    "comment": "Sneasel -> Weavile",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "from": 233,
+    "to": 474,
+    "comment": "Porygon2 -> Porygon-Z",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "dubious-disc"
+    }
+  },
+  {
+    "from": 299,
+    "to": 476,
+    "comment": "Nosepass -> Probopass",
+    "category": "game",
+    "method": {
+      "kind": "levelLocation",
+      "location": "Telmurk Warehouses"
+    }
+  },
+  {
+    "from": 349,
+    "to": 350,
+    "comment": "Feebas -> Milotic",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "regal-stone"
+    }
+  },
+  {
+    "from": 363,
+    "to": 364,
+    "comment": "Spheal -> Sealeo",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 24
+    }
+  },
+  {
+    "from": 364,
+    "to": 365,
+    "comment": "Sealeo -> Walrein",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 361,
+    "to": 362,
+    "comment": "Snorunt -> Glalie",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "from": 355,
+    "to": 356,
+    "comment": "Duskull -> Dusclops",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "from": 356,
+    "to": 477,
+    "comment": "Dusclops -> Dusknoir",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "dusk-stone"
+    }
+  },
+  {
+    "from": 366,
+    "to": 368,
+    "comment": "Clamperl -> Gorebyss",
+    "category": "game",
+    "method": {
+      "kind": "item",
+      "item": "regal-stone"
+    }
+  },
+  {
+    "from": 366,
+    "to": 367,
+    "comment": "Clamperl -> Huntail",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 38
+    }
+  },
+  {
+    "from": 353,
+    "to": 354,
+    "comment": "Shuppet -> Banette",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "from": 406,
+    "to": 315,
+    "comment": "Budew -> Roselia",
+    "category": "game",
+    "method": {
+      "kind": "happiness"
+    }
+  },
+  {
+    "from": 431,
+    "to": 432,
+    "comment": "Glameow -> Purugly",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "from": 433,
+    "to": 358,
+    "comment": "Chingling -> Chimecho",
+    "category": "game",
+    "method": {
+      "kind": "happiness"
+    }
+  },
+  {
+    "from": 440,
+    "to": 113,
+    "comment": "Happiny -> Chansey",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 15
+    }
+  },
+  {
+    "from": 447,
+    "to": 448,
+    "comment": "Riolu -> Lucario",
+    "category": "game",
+    "method": {
+      "kind": "happiness"
+    }
+  },
+  {
+    "from": 451,
+    "to": 452,
+    "comment": "Skorupi -> Drapion",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "from": 459,
+    "to": 460,
+    "comment": "Snover -> Abomasnow",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 35
+    }
+  },
+  {
+    "from": 525,
+    "to": 526,
+    "comment": "Boldore -> Gigalith",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "from": 533,
+    "to": 534,
+    "comment": "Gurdurr -> Conkeldurr",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 42
+    }
+  },
+  {
+    "from": 559,
+    "to": 560,
+    "comment": "Scraggy -> Scrafty",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "from": 582,
+    "to": 583,
+    "comment": "Vanillite -> Vanillish",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 22
+    }
+  },
+  {
+    "from": 583,
+    "to": 584,
+    "comment": "Vanillish -> Vanilluxe",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "from": 588,
+    "to": 589,
+    "comment": "Karrablast -> Escavalier",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "from": 595,
+    "to": 596,
+    "comment": "Joltik -> Galvantula",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "from": 607,
+    "to": 608,
+    "comment": "Litwick -> Lampent",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "from": 613,
+    "to": 614,
+    "comment": "Cubchoo -> Beartic",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  },
+  {
+    "from": 616,
+    "to": 617,
+    "comment": "Shelmet -> Accelgor",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 36
+    }
+  },
+  {
+    "from": 619,
+    "to": 620,
+    "comment": "Mienfoo -> Mienshao",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 33
+    }
+  },
+  {
+    "from": 622,
+    "to": 623,
+    "comment": "Golett -> Golurk",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 34
+    }
+  },
+  {
+    "from": 627,
+    "to": 628,
+    "comment": "Rufflet -> Braviary",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 629,
+    "to": 630,
+    "comment": "Vullaby -> Mandibuzz",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 40
+    }
+  },
+  {
+    "from": 636,
+    "to": 637,
+    "comment": "Larvesta -> Volcarona",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 44
+    }
+  },
+  {
+    "from": 682,
+    "to": 683,
+    "comment": "Spritzee -> Aromatisse",
+    "category": "game",
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "from": 682,
+    "to": 683,
+    "comment": "Spritzee -> Aromatisse",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "from": 684,
+    "to": 685,
+    "comment": "Swirlix -> Slurpuff",
+    "category": "game",
+    "method": {
+      "kind": "trade"
+    }
+  },
+  {
+    "from": 684,
+    "to": 685,
+    "comment": "Swirlix -> Slurpuff",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "from": 690,
+    "to": 691,
+    "comment": "Skrelp -> Dragalge",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 37
+    }
+  },
+  {
+    "from": 708,
+    "to": 709,
+    "comment": "Phantump -> Trevenant",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 25
+    }
+  },
+  {
+    "from": 710,
+    "to": 711,
+    "comment": "Pumpkaboo (Average Size) -> Gourgeist (Average Size)",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 28
+    }
+  },
+  {
+    "from": 712,
+    "to": 713,
+    "comment": "Bergmite -> Avalugg",
+    "category": "game",
+    "method": {
+      "kind": "level",
+      "level": 30
+    }
+  }
+]

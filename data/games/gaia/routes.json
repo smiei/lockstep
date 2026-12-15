@@ -1,0 +1,877 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Starter Celanto Town",
+      "en": "Starter Celanto Town",
+      "fr": "Starter Celanto Town",
+      "es": "Starter Celanto Town",
+      "it": "Starter Celanto Town"
+    },
+    "type": "static"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Celanto Path",
+      "en": "Celanto Path",
+      "fr": "Celanto Path",
+      "es": "Celanto Path",
+      "it": "Celanto Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Archan Hills",
+      "en": "Archan Hills",
+      "fr": "Archan Hills",
+      "es": "Archan Hills",
+      "it": "Archan Hills"
+    },
+    "type": "route"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Archan Tunnel",
+      "en": "Archan Tunnel",
+      "fr": "Archan Tunnel",
+      "es": "Archan Tunnel",
+      "it": "Archan Tunnel"
+    },
+    "type": "route"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Clefairy Archan Tunnel (Secret Temple)",
+      "en": "Clefairy Archan Tunnel (Secret Temple)",
+      "fr": "Clefairy Archan Tunnel (Secret Temple)",
+      "es": "Clefairy Archan Tunnel (Secret Temple)",
+      "it": "Clefairy Archan Tunnel (Secret Temple)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Seros Path",
+      "en": "Seros Path",
+      "fr": "Seros Path",
+      "es": "Seros Path",
+      "it": "Seros Path"
+    },
+    "type": "route"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Wisp Forest",
+      "en": "Wisp Forest",
+      "fr": "Wisp Forest",
+      "es": "Wisp Forest",
+      "it": "Wisp Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Aerous Road",
+      "en": "Aerous Road",
+      "fr": "Aerous Road",
+      "es": "Aerous Road",
+      "it": "Aerous Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Venonat Aerous Road (Hidden Grotto)",
+      "en": "Venonat Aerous Road (Hidden Grotto)",
+      "fr": "Venonat Aerous Road (Hidden Grotto)",
+      "es": "Venonat Aerous Road (Hidden Grotto)",
+      "it": "Venonat Aerous Road (Hidden Grotto)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Aerous City",
+      "en": "Aerous City",
+      "fr": "Aerous City",
+      "es": "Aerous City",
+      "it": "Aerous City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Eevee Egg Aerous City",
+      "en": "Eevee Egg Aerous City",
+      "fr": "Eevee Egg Aerous City",
+      "es": "Eevee Egg Aerous City",
+      "it": "Eevee Egg Aerous City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Archan Tunnel (to Nestpine Climb)",
+      "en": "Archan Tunnel (to Nestpine Climb)",
+      "fr": "Archan Tunnel (to Nestpine Climb)",
+      "es": "Archan Tunnel (to Nestpine Climb)",
+      "it": "Archan Tunnel (to Nestpine Climb)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Nestpine Climb",
+      "en": "Nestpine Climb",
+      "fr": "Nestpine Climb",
+      "es": "Nestpine Climb",
+      "it": "Nestpine Climb"
+    },
+    "type": "route"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Maractus Nestpine Climb (Hidden Grotto)",
+      "en": "Maractus Nestpine Climb (Hidden Grotto)",
+      "fr": "Maractus Nestpine Climb (Hidden Grotto)",
+      "es": "Maractus Nestpine Climb (Hidden Grotto)",
+      "it": "Maractus Nestpine Climb (Hidden Grotto)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Reliquia Ruins",
+      "en": "Reliquia Ruins",
+      "fr": "Reliquia Ruins",
+      "es": "Reliquia Ruins",
+      "it": "Reliquia Ruins"
+    },
+    "type": "route"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Nestpine Town",
+      "en": "Nestpine Town",
+      "fr": "Nestpine Town",
+      "es": "Nestpine Town",
+      "it": "Nestpine Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Frostbite Cave",
+      "en": "Frostbite Cave",
+      "fr": "Frostbite Cave",
+      "es": "Frostbite Cave",
+      "it": "Frostbite Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Edamist Heights",
+      "en": "Edamist Heights",
+      "fr": "Edamist Heights",
+      "es": "Edamist Heights",
+      "it": "Edamist Heights"
+    },
+    "type": "route"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Windmist Summit",
+      "en": "Windmist Summit",
+      "fr": "Windmist Summit",
+      "es": "Windmist Summit",
+      "it": "Windmist Summit"
+    },
+    "type": "route"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Ignis Roost",
+      "en": "Ignis Roost",
+      "fr": "Ignis Roost",
+      "es": "Ignis Roost",
+      "it": "Ignis Roost"
+    },
+    "type": "route"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Sabulo Island",
+      "en": "Sabulo Island",
+      "fr": "Sabulo Island",
+      "es": "Sabulo Island",
+      "it": "Sabulo Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Kanto Starter Sabulo Island",
+      "en": "Kanto Starter Sabulo Island",
+      "fr": "Kanto Starter Sabulo Island",
+      "es": "Kanto Starter Sabulo Island",
+      "it": "Kanto Starter Sabulo Island"
+    },
+    "type": "static"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Sabulo Cross",
+      "en": "Sabulo Cross",
+      "fr": "Sabulo Cross",
+      "es": "Sabulo Cross",
+      "it": "Sabulo Cross"
+    },
+    "type": "route"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Exeggutor Archan Hills (Hidden Grotto)",
+      "en": "Exeggutor Archan Hills (Hidden Grotto)",
+      "fr": "Exeggutor Archan Hills (Hidden Grotto)",
+      "es": "Exeggutor Archan Hills (Hidden Grotto)",
+      "it": "Exeggutor Archan Hills (Hidden Grotto)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 25,
+    "names": {
+      "de": "Marowak Sabulo Cross (Secret Temple)",
+      "en": "Marowak Sabulo Cross (Secret Temple)",
+      "fr": "Marowak Sabulo Cross (Secret Temple)",
+      "es": "Marowak Sabulo Cross (Secret Temple)",
+      "it": "Marowak Sabulo Cross (Secret Temple)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 26,
+    "names": {
+      "de": "Growlithe Aerous Road (Hidden Grotto)",
+      "en": "Growlithe Aerous Road (Hidden Grotto)",
+      "fr": "Growlithe Aerous Road (Hidden Grotto)",
+      "es": "Growlithe Aerous Road (Hidden Grotto)",
+      "it": "Growlithe Aerous Road (Hidden Grotto)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 27,
+    "names": {
+      "de": "Sharpgust Span",
+      "en": "Sharpgust Span",
+      "fr": "Sharpgust Span",
+      "es": "Sharpgust Span",
+      "it": "Sharpgust Span"
+    },
+    "type": "route"
+  },
+  {
+    "id": 28,
+    "names": {
+      "de": "Southsea Stretch",
+      "en": "Southsea Stretch",
+      "fr": "Southsea Stretch",
+      "es": "Southsea Stretch",
+      "it": "Southsea Stretch"
+    },
+    "type": "route"
+  },
+  {
+    "id": 29,
+    "names": {
+      "de": "Valoon Way",
+      "en": "Valoon Way",
+      "fr": "Valoon Way",
+      "es": "Valoon Way",
+      "it": "Valoon Way"
+    },
+    "type": "route"
+  },
+  {
+    "id": 30,
+    "names": {
+      "de": "Nemesis River",
+      "en": "Nemesis River",
+      "fr": "Nemesis River",
+      "es": "Nemesis River",
+      "it": "Nemesis River"
+    },
+    "type": "route"
+  },
+  {
+    "id": 31,
+    "names": {
+      "de": "Nemesis Cave",
+      "en": "Nemesis Cave",
+      "fr": "Nemesis Cave",
+      "es": "Nemesis Cave",
+      "it": "Nemesis Cave"
+    },
+    "type": "route"
+  },
+  {
+    "id": 32,
+    "names": {
+      "de": "Rimewood Forest",
+      "en": "Rimewood Forest",
+      "fr": "Rimewood Forest",
+      "es": "Rimewood Forest",
+      "it": "Rimewood Forest"
+    },
+    "type": "route"
+  },
+  {
+    "id": 33,
+    "names": {
+      "de": "Abomasnow Rimewood Forest",
+      "en": "Abomasnow Rimewood Forest",
+      "fr": "Abomasnow Rimewood Forest",
+      "es": "Abomasnow Rimewood Forest",
+      "it": "Abomasnow Rimewood Forest"
+    },
+    "type": "static"
+  },
+  {
+    "id": 34,
+    "names": {
+      "de": "Valoon Reserve",
+      "en": "Valoon Reserve",
+      "fr": "Valoon Reserve",
+      "es": "Valoon Reserve",
+      "it": "Valoon Reserve"
+    },
+    "type": "route"
+  },
+  {
+    "id": 35,
+    "names": {
+      "de": "Telmurk Swamp",
+      "en": "Telmurk Swamp",
+      "fr": "Telmurk Swamp",
+      "es": "Telmurk Swamp",
+      "it": "Telmurk Swamp"
+    },
+    "type": "route"
+  },
+  {
+    "id": 36,
+    "names": {
+      "de": "Battle Marsh",
+      "en": "Battle Marsh",
+      "fr": "Battle Marsh",
+      "es": "Battle Marsh",
+      "it": "Battle Marsh"
+    },
+    "type": "route"
+  },
+  {
+    "id": 37,
+    "names": {
+      "de": "Telmurk City",
+      "en": "Telmurk City",
+      "fr": "Telmurk City",
+      "es": "Telmurk City",
+      "it": "Telmurk City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 38,
+    "names": {
+      "de": "Game Corner Telmurk City",
+      "en": "Game Corner Telmurk City",
+      "fr": "Game Corner Telmurk City",
+      "es": "Game Corner Telmurk City",
+      "it": "Game Corner Telmurk City"
+    },
+    "type": "static"
+  },
+  {
+    "id": 39,
+    "names": {
+      "de": "Telmurk Warehouses",
+      "en": "Telmurk Warehouses",
+      "fr": "Telmurk Warehouses",
+      "es": "Telmurk Warehouses",
+      "it": "Telmurk Warehouses"
+    },
+    "type": "route"
+  },
+  {
+    "id": 40,
+    "names": {
+      "de": "Electrode Telmurk Warehouses",
+      "en": "Electrode Telmurk Warehouses",
+      "fr": "Electrode Telmurk Warehouses",
+      "es": "Electrode Telmurk Warehouses",
+      "it": "Electrode Telmurk Warehouses"
+    },
+    "type": "static"
+  },
+  {
+    "id": 41,
+    "names": {
+      "de": "Telmurk Outskirts",
+      "en": "Telmurk Outskirts",
+      "fr": "Telmurk Outskirts",
+      "es": "Telmurk Outskirts",
+      "it": "Telmurk Outskirts"
+    },
+    "type": "route"
+  },
+  {
+    "id": 42,
+    "names": {
+      "de": "Kangaskhan Telmurk Swamp (Secret Temple)",
+      "en": "Kangaskhan Telmurk Swamp (Secret Temple)",
+      "fr": "Kangaskhan Telmurk Swamp (Secret Temple)",
+      "es": "Kangaskhan Telmurk Swamp (Secret Temple)",
+      "it": "Kangaskhan Telmurk Swamp (Secret Temple)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 43,
+    "names": {
+      "de": "Kecleon Archan Hills (Secret Temple)",
+      "en": "Kecleon Archan Hills (Secret Temple)",
+      "fr": "Kecleon Archan Hills (Secret Temple)",
+      "es": "Kecleon Archan Hills (Secret Temple)",
+      "it": "Kecleon Archan Hills (Secret Temple)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 44,
+    "names": {
+      "de": "Ferre Ruins",
+      "en": "Ferre Ruins",
+      "fr": "Ferre Ruins",
+      "es": "Ferre Ruins",
+      "it": "Ferre Ruins"
+    },
+    "type": "route"
+  },
+  {
+    "id": 45,
+    "names": {
+      "de": "Precimos Strait",
+      "en": "Precimos Strait",
+      "fr": "Precimos Strait",
+      "es": "Precimos Strait",
+      "it": "Precimos Strait"
+    },
+    "type": "route"
+  },
+  {
+    "id": 46,
+    "names": {
+      "de": "Precimos Island",
+      "en": "Precimos Island",
+      "fr": "Precimos Island",
+      "es": "Precimos Island",
+      "it": "Precimos Island"
+    },
+    "type": "route"
+  },
+  {
+    "id": 47,
+    "names": {
+      "de": "Precimos Depths",
+      "en": "Precimos Depths",
+      "fr": "Precimos Depths",
+      "es": "Precimos Depths",
+      "it": "Precimos Depths"
+    },
+    "type": "route"
+  },
+  {
+    "id": 48,
+    "names": {
+      "de": "Southsea Stretch (Underwater)",
+      "en": "Southsea Stretch (Underwater)",
+      "fr": "Southsea Stretch (Underwater)",
+      "es": "Southsea Stretch (Underwater)",
+      "it": "Southsea Stretch (Underwater)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 49,
+    "names": {
+      "de": "Precimos Strait (Underwater)",
+      "en": "Precimos Strait (Underwater)",
+      "fr": "Precimos Strait (Underwater)",
+      "es": "Precimos Strait (Underwater)",
+      "it": "Precimos Strait (Underwater)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 50,
+    "names": {
+      "de": "Precimos Depths (Underwater)",
+      "en": "Precimos Depths (Underwater)",
+      "fr": "Precimos Depths (Underwater)",
+      "es": "Precimos Depths (Underwater)",
+      "it": "Precimos Depths (Underwater)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 51,
+    "names": {
+      "de": "Katosurf Trench",
+      "en": "Katosurf Trench",
+      "fr": "Katosurf Trench",
+      "es": "Katosurf Trench",
+      "it": "Katosurf Trench"
+    },
+    "type": "route"
+  },
+  {
+    "id": 52,
+    "names": {
+      "de": "Katosurf Trench (Underwater)",
+      "en": "Katosurf Trench (Underwater)",
+      "fr": "Katosurf Trench (Underwater)",
+      "es": "Katosurf Trench (Underwater)",
+      "it": "Katosurf Trench (Underwater)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 53,
+    "names": {
+      "de": "Katosurf Town",
+      "en": "Katosurf Town",
+      "fr": "Katosurf Town",
+      "es": "Katosurf Town",
+      "it": "Katosurf Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 54,
+    "names": {
+      "de": "Atsail Bay",
+      "en": "Atsail Bay",
+      "fr": "Atsail Bay",
+      "es": "Atsail Bay",
+      "it": "Atsail Bay"
+    },
+    "type": "route"
+  },
+  {
+    "id": 55,
+    "names": {
+      "de": "Atsail Bay (Underwater)",
+      "en": "Atsail Bay (Underwater)",
+      "fr": "Atsail Bay (Underwater)",
+      "es": "Atsail Bay (Underwater)",
+      "it": "Atsail Bay (Underwater)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 56,
+    "names": {
+      "de": "Edashore Reach",
+      "en": "Edashore Reach",
+      "fr": "Edashore Reach",
+      "es": "Edashore Reach",
+      "it": "Edashore Reach"
+    },
+    "type": "route"
+  },
+  {
+    "id": 57,
+    "names": {
+      "de": "Edamist Heights (Edashore Side)",
+      "en": "Edamist Heights (Edashore Side)",
+      "fr": "Edamist Heights (Edashore Side)",
+      "es": "Edamist Heights (Edashore Side)",
+      "it": "Edamist Heights (Edashore Side)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 58,
+    "names": {
+      "de": "Cosmic Caverns",
+      "en": "Cosmic Caverns",
+      "fr": "Cosmic Caverns",
+      "es": "Cosmic Caverns",
+      "it": "Cosmic Caverns"
+    },
+    "type": "route"
+  },
+  {
+    "id": 59,
+    "names": {
+      "de": "Deoxys Cosmic Caverns",
+      "en": "Deoxys Cosmic Caverns",
+      "fr": "Deoxys Cosmic Caverns",
+      "es": "Deoxys Cosmic Caverns",
+      "it": "Deoxys Cosmic Caverns"
+    },
+    "type": "static"
+  },
+  {
+    "id": 60,
+    "names": {
+      "de": "Frostbite Cave (Edashore Side)",
+      "en": "Frostbite Cave (Edashore Side)",
+      "fr": "Frostbite Cave (Edashore Side)",
+      "es": "Frostbite Cave (Edashore Side)",
+      "it": "Frostbite Cave (Edashore Side)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 61,
+    "names": {
+      "de": "Atsail City",
+      "en": "Atsail City",
+      "fr": "Atsail City",
+      "es": "Atsail City",
+      "it": "Atsail City"
+    },
+    "type": "route"
+  },
+  {
+    "id": 62,
+    "names": {
+      "de": "Loamas Fields",
+      "en": "Loamas Fields",
+      "fr": "Loamas Fields",
+      "es": "Loamas Fields",
+      "it": "Loamas Fields"
+    },
+    "type": "route"
+  },
+  {
+    "id": 63,
+    "names": {
+      "de": "Ignis Catacombs",
+      "en": "Ignis Catacombs",
+      "fr": "Ignis Catacombs",
+      "es": "Ignis Catacombs",
+      "it": "Ignis Catacombs"
+    },
+    "type": "route"
+  },
+  {
+    "id": 64,
+    "names": {
+      "de": "Frostbite Cave (Strength Area)",
+      "en": "Frostbite Cave (Strength Area)",
+      "fr": "Frostbite Cave (Strength Area)",
+      "es": "Frostbite Cave (Strength Area)",
+      "it": "Frostbite Cave (Strength Area)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 65,
+    "names": {
+      "de": "Loamas Town",
+      "en": "Loamas Town",
+      "fr": "Loamas Town",
+      "es": "Loamas Town",
+      "it": "Loamas Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 66,
+    "names": {
+      "de": "Sudowoodo Loamas Town (Hidden Grotto)",
+      "en": "Sudowoodo Loamas Town (Hidden Grotto)",
+      "fr": "Sudowoodo Loamas Town (Hidden Grotto)",
+      "es": "Sudowoodo Loamas Town (Hidden Grotto)",
+      "it": "Sudowoodo Loamas Town (Hidden Grotto)"
+    },
+    "type": "static"
+  },
+  {
+    "id": 67,
+    "names": {
+      "de": "Ikos Canyon",
+      "en": "Ikos Canyon",
+      "fr": "Ikos Canyon",
+      "es": "Ikos Canyon",
+      "it": "Ikos Canyon"
+    },
+    "type": "route"
+  },
+  {
+    "id": 68,
+    "names": {
+      "de": "Ikos Town",
+      "en": "Ikos Town",
+      "fr": "Ikos Town",
+      "es": "Ikos Town",
+      "it": "Ikos Town"
+    },
+    "type": "route"
+  },
+  {
+    "id": 69,
+    "names": {
+      "de": "Ikos Ruins",
+      "en": "Ikos Ruins",
+      "fr": "Ikos Ruins",
+      "es": "Ikos Ruins",
+      "it": "Ikos Ruins"
+    },
+    "type": "route"
+  },
+  {
+    "id": 70,
+    "names": {
+      "de": "Ignis Valley",
+      "en": "Ignis Valley",
+      "fr": "Ignis Valley",
+      "es": "Ignis Valley",
+      "it": "Ignis Valley"
+    },
+    "type": "route"
+  },
+  {
+    "id": 71,
+    "names": {
+      "de": "Victory Falls",
+      "en": "Victory Falls",
+      "fr": "Victory Falls",
+      "es": "Victory Falls",
+      "it": "Victory Falls"
+    },
+    "type": "route"
+  },
+  {
+    "id": 72,
+    "names": {
+      "de": "Victory Road",
+      "en": "Victory Road",
+      "fr": "Victory Road",
+      "es": "Victory Road",
+      "it": "Victory Road"
+    },
+    "type": "route"
+  },
+  {
+    "id": 73,
+    "names": {
+      "de": "Victory Road (Underwater)",
+      "en": "Victory Road (Underwater)",
+      "fr": "Victory Road (Underwater)",
+      "es": "Victory Road (Underwater)",
+      "it": "Victory Road (Underwater)"
+    },
+    "type": "route"
+  },
+  {
+    "id": 74,
+    "names": {
+      "de": "Emerald Peak",
+      "en": "Emerald Peak",
+      "fr": "Emerald Peak",
+      "es": "Emerald Peak",
+      "it": "Emerald Peak"
+    },
+    "type": "route",
+    "postgame": true
+  },
+  {
+    "id": 75,
+    "names": {
+      "de": "Rayquaza Emerald Peak",
+      "en": "Rayquaza Emerald Peak",
+      "fr": "Rayquaza Emerald Peak",
+      "es": "Rayquaza Emerald Peak",
+      "it": "Rayquaza Emerald Peak"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 76,
+    "names": {
+      "de": "Regirock Ignis Catacombs",
+      "en": "Regirock Ignis Catacombs",
+      "fr": "Regirock Ignis Catacombs",
+      "es": "Regirock Ignis Catacombs",
+      "it": "Regirock Ignis Catacombs"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 77,
+    "names": {
+      "de": "Regice Ignis Catacombs",
+      "en": "Regice Ignis Catacombs",
+      "fr": "Regice Ignis Catacombs",
+      "es": "Regice Ignis Catacombs",
+      "it": "Regice Ignis Catacombs"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 78,
+    "names": {
+      "de": "Registeel Ignis Catacombs",
+      "en": "Registeel Ignis Catacombs",
+      "fr": "Registeel Ignis Catacombs",
+      "es": "Registeel Ignis Catacombs",
+      "it": "Registeel Ignis Catacombs"
+    },
+    "type": "static",
+    "postgame": true
+  },
+  {
+    "id": 79,
+    "names": {
+      "de": "Regigigas Ignis Catacombs",
+      "en": "Regigigas Ignis Catacombs",
+      "fr": "Regigigas Ignis Catacombs",
+      "es": "Regigigas Ignis Catacombs",
+      "it": "Regigigas Ignis Catacombs"
+    },
+    "type": "static",
+    "postgame": true
+  }
+]

@@ -46,12 +46,13 @@ Ces jeux listent les Arènes, les rivaux, les méchants et la Ligue, mais pas le
 - **Les arbres à Coup d’Boule** et cadeaux dans Sacred Gold, Storm Silver et Renegade Platinum.
 - **Pokémon Odyssey :** les échanges en jeu, les combats d’entraînement de Talrega, les revanches d’après-générique au Lixin’s Café et l’Abyssal God ne sont pas listés ; les chances de la Super Canne viennent du tableau du hack.
 - **Pokémon FireRed: Rocket Edition :** les Pokémon volés n’ont pas de liste à eux (un vol compte comme la rencontre de la route où se tient son dresseur), les champions d’arène facultatifs sont des dresseurs de leur ville sans level cap, et les fossiles et échanges en jeu ne sont pas listés.
+- **Pokémon Gaia :** les échanges en jeu ne sont pas listés, les Soin, Rapide, Sombre, Mémoire, Parc et Rétro Balls ajoutées par le hack ne sont pas proposées dans Combat & capture, et les maîtres des capacités n’ont pas de liste de compatibilité (seulement leurs capacités).
 
 ## Images
 
-- **Jaquettes :** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition et Run & Bun n’ont pas encore de jaquette et affichent une tuile dessinée. Les autres ROM hacks et Infinite Fusion prennent la leur sur SteamGridDB ; une instance auto-hébergée a besoin de sa propre clé d’API pour cela ([jaquettes des ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Jaquettes :** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia et Run & Bun n’ont pas encore de jaquette et affichent une tuile dessinée. Les autres ROM hacks et Infinite Fusion prennent la leur sur SteamGridDB ; une instance auto-hébergée a besoin de sa propre clé d’API pour cela ([jaquettes des ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **Les Pokémon propres à un ROM hack** (dans Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux et Pokémon Odyssey) n’ont pas de sprite et affichent un espace réservé.
-- **Les images de Dresseurs** viennent de Pokémon Showdown. Les personnages propres à un hack (par exemple dans Unbound et Pokémon Odyssey) et les Dresseurs sans image sur Showdown affichent leur initiale à la place.
+- **Les images de Dresseurs** viennent de Pokémon Showdown. Les personnages propres à un hack (par exemple dans Unbound, Pokémon Odyssey et Pokémon Gaia) et les Dresseurs sans image sur Showdown affichent leur initiale à la place.
 
 ## Suivi automatique depuis le jeu
 

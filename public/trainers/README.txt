@@ -50,8 +50,9 @@ folder, so a picture there serves all of them):
   sword-shield/           Sword, Shield
   brilliant-diamond-shining-pearl/Brilliant Diamond / Shining Pearl
   scarlet-violet/         Scarlet / Violet
-  unbound/                Unbound
+  unbound/                Unbound, Unbound (German)
   pokemon-odyssey/        Pokémon Odyssey, Pokémon Odyssey (Hard Mode)
+  gaia/                   Pokémon Gaia
   infinite-fusion/        Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)
 
 NOTE ON THE RIVAL: every game calls its rival "Rivale" -> slug "rivale", but
@@ -63,7 +64,7 @@ games: one file in the root is enough, unless you want generation-accurate art
 - then drop a per-game copy in that game folder.
 
 BY FOLDER - the games using it, then every trainer in journey order
-(426 distinct slugs, 135 entries marked * without an automatic picture).
+(444 distinct slugs, 153 entries marked * without an automatic picture).
 A name listed under several folders can live once in the root instead.
 
   Red / Blue, Yellow  ->  red-blue/   (14)
@@ -625,7 +626,7 @@ A name listed under several folders can live once in the root instead.
     clavel.png                  Clavel (Clive)   *
     cosima.png                  Cosima (Penny)
 
-  Unbound  ->  unbound/   (24)
+  Unbound, Unbound (German)  ->  unbound/   (24)
     rival-axelford.png          Rival Axelford   *
     leader-mirskle.png          Leader Mirskle   *
     shadow-admin-marlon-grunt.pngShadow Admin Marlon & Grunt   *
@@ -668,6 +669,26 @@ A name listed under several folders can live once in the root instead.
     gutrune.png                 Gutrune   *
     frey.png                    Frey   *
     visil.png                   Visil   *
+
+  Pokémon Gaia  ->  gaia/   (18)
+    fernando.png                Fernando   *
+    coulter.png                 Coulter   *
+    aria.png                    Aria   *
+    eunice.png                  Eunice   *
+    nina.png                    Nina   *
+    enoch.png                   Enoch   *
+    vernon.png                  Vernon   *
+    sid.png                     Sid   *
+    will.png                    Will   *
+    ezekiel.png                 Ezekiel   *
+    marina.png                  Marina   *
+    morgana.png                 Morgana   *
+    richter.png                 Richter   *
+    nicola.png                  Nicola   *
+    knight.png                  Knight   *
+    kara.png                    Kara   *
+    leif.png                    Leif   *
+    herschel.png                Herschel   *
 
   Pokémon Infinite Fusion (Classic), Pokémon Infinite Fusion (Remix)  ->  infinite-fusion/   (21)
     brock.png                   Brock

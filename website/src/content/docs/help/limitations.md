@@ -46,12 +46,13 @@ These games list the gyms, rivals, villains and the League, but not the ordinary
 - **Headbutt trees** and gifts in Sacred Gold, Storm Silver and Renegade Platinum.
 - **Pokémon Odyssey:** in-game trades, the Talrega training fights, the post-game rematches in Lixin's Café and the Abyssal God are not listed; the Super Rod's chances come from the hack's own sheet.
 - **Pokémon FireRed: Rocket Edition:** stolen Pokémon have no list of their own (one counts as the encounter of the route its trainer stands on), the optional gym leaders are trainers on their towns without a level cap, and the fossils and in-game trades are not listed.
+- **Pokémon Gaia:** in-game trades are not listed, the Heal, Quick, Dusk, Cherish, Park and Relic Balls the hack adds are not offered in Battle & Catch, and the move tutors have no compatibility list (only their moves).
 
 ## Pictures
 
-- **Covers:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition and Run & Bun have no cover yet and show a drawn tile. The other ROM hacks and Infinite Fusion get theirs from SteamGridDB; a self-hosted instance needs its own API key for them ([ROM hack covers](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Covers:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia and Run & Bun have no cover yet and show a drawn tile. The other ROM hacks and Infinite Fusion get theirs from SteamGridDB; a self-hosted instance needs its own API key for them ([ROM hack covers](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **A ROM hack's own Pokémon** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux and Pokémon Odyssey) have no sprite and show a placeholder.
-- **Trainer pictures** come from Pokémon Showdown. A hack's own characters (in Unbound and Pokémon Odyssey, for example) and trainers Showdown has no picture for show their initial instead.
+- **Trainer pictures** come from Pokémon Showdown. A hack's own characters (in Unbound, Pokémon Odyssey and Pokémon Gaia, for example) and trainers Showdown has no picture for show their initial instead.
 
 ## Auto-tracking from the game
 

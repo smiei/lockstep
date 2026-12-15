@@ -148,6 +148,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 - **Source:** [github.com/pokemon-unbound-de/pokemon-unbound-de](https://github.com/pokemon-unbound-de/pokemon-unbound-de), a German translation of Pokémon Unbound.
 - **License:** none stated. The translation belongs to its authors; they do not endorse this project.
 
+### ROM hack documentation (Pokémon Gaia, Spherical Ice)
+
+- **What:** the Pokémon Gaia pack (\data/games/gaia\, \data/shared/gaia-species.json\) was read from the game data of version 3.2; the hack's official spreadsheets (locations, evolution methods, move tutors) were used for the order of the places, the statics and gifts, and to check the evolutions. Only facts were taken; no code or text is part of this project.
+- **Source:** the spreadsheets linked from the hack's thread on PokéCommunity (\it.ly/GaiaPokemonLocations\ and its sister sheets).
+- **License:** none stated. The hack belongs to its author; they do not endorse this project.
+
 ### Platinum Kaizo documentation (SinisterHoodedFigure and Mr. Keating)
 
 - **What:** the order and names of the places in the Platinum Kaizo pack (`data/games/platinum-kaizo/routes.json`) follow the hack authors' own nuzlocke list (the "Encounter Tracker" sheet of their public Encounter Document); their public Mastersheet and Trainer Docs were used to check the boss order and the values read from the game data (stats, moves, evolutions, teams). Only facts are taken, no text.

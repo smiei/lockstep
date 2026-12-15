@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "names": {
+      "de": "Fernando",
+      "en": "Fernando",
+      "fr": "Fernando",
+      "es": "Fernando",
+      "it": "Fernando"
+    },
+    "location": {
+      "de": "Seros Village",
+      "en": "Seros Village",
+      "fr": "Seros Village",
+      "es": "Seros Village",
+      "it": "Seros Village"
+    },
+    "badge": null,
+    "max_level": 13,
+    "kind": "gym"
+  },
+  {
+    "id": 2,
+    "names": {
+      "de": "Coulter",
+      "en": "Coulter",
+      "fr": "Coulter",
+      "es": "Coulter",
+      "it": "Coulter"
+    },
+    "location": {
+      "de": "Nestpine Town",
+      "en": "Nestpine Town",
+      "fr": "Nestpine Town",
+      "es": "Nestpine Town",
+      "it": "Nestpine Town"
+    },
+    "badge": null,
+    "max_level": 22,
+    "kind": "other"
+  },
+  {
+    "id": 3,
+    "names": {
+      "de": "Aria",
+      "en": "Aria",
+      "fr": "Aria",
+      "es": "Aria",
+      "it": "Aria"
+    },
+    "location": {
+      "de": "Nestpine Town",
+      "en": "Nestpine Town",
+      "fr": "Nestpine Town",
+      "es": "Nestpine Town",
+      "it": "Nestpine Town"
+    },
+    "badge": null,
+    "max_level": 23,
+    "kind": "gym"
+  },
+  {
+    "id": 4,
+    "names": {
+      "de": "Eunice",
+      "en": "Eunice",
+      "fr": "Eunice",
+      "es": "Eunice",
+      "it": "Eunice"
+    },
+    "location": {
+      "de": "Frostbite Cave",
+      "en": "Frostbite Cave",
+      "fr": "Frostbite Cave",
+      "es": "Frostbite Cave",
+      "it": "Frostbite Cave"
+    },
+    "badge": null,
+    "max_level": 26,
+    "kind": "other"
+  },
+  {
+    "id": 5,
+    "names": {
+      "de": "Nina",
+      "en": "Nina",
+      "fr": "Nina",
+      "es": "Nina",
+      "it": "Nina"
+    },
+    "location": {
+      "de": "Windmist City",
+      "en": "Windmist City",
+      "fr": "Windmist City",
+      "es": "Windmist City",
+      "it": "Windmist City"
+    },
+    "badge": null,
+    "max_level": 28,
+    "kind": "gym"
+  },
+  {
+    "id": 6,
+    "names": {
+      "de": "Enoch",
+      "en": "Enoch",
+      "fr": "Enoch",
+      "es": "Enoch",
+      "it": "Enoch"
+    },
+    "location": {
+      "de": "Sabulo Island",
+      "en": "Sabulo Island",
+      "fr": "Sabulo Island",
+      "es": "Sabulo Island",
+      "it": "Sabulo Island"
+    },
+    "badge": null,
+    "max_level": 32,
+    "kind": "other"
+  },
+  {
+    "id": 7,
+    "names": {
+      "de": "Vernon",
+      "en": "Vernon",
+      "fr": "Vernon",
+      "es": "Vernon",
+      "it": "Vernon"
+    },
+    "location": {
+      "de": "Valoon Town",
+      "en": "Valoon Town",
+      "fr": "Valoon Town",
+      "es": "Valoon Town",
+      "it": "Valoon Town"
+    },
+    "badge": null,
+    "max_level": 36,
+    "kind": "gym"
+  },
+  {
+    "id": 8,
+    "names": {
+      "de": "Coulter",
+      "en": "Coulter",
+      "fr": "Coulter",
+      "es": "Coulter",
+      "it": "Coulter"
+    },
+    "location": {
+      "de": "Battle Marsh",
+      "en": "Battle Marsh",
+      "fr": "Battle Marsh",
+      "es": "Battle Marsh",
+      "it": "Battle Marsh"
+    },
+    "badge": null,
+    "max_level": 36,
+    "kind": "other"
+  },
+  {
+    "id": 9,
+    "names": {
+      "de": "Sid",
+      "en": "Sid",
+      "fr": "Sid",
+      "es": "Sid",
+      "it": "Sid"
+    },
+    "location": {
+      "de": "Telmurk City",
+      "en": "Telmurk City",
+      "fr": "Telmurk City",
+      "es": "Telmurk City",
+      "it": "Telmurk City"
+    },
+    "badge": null,
+    "max_level": 42,
+    "kind": "gym"
+  },
+  {
+    "id": 10,
+    "names": {
+      "de": "Will",
+      "en": "Will",
+      "fr": "Will",
+      "es": "Will",
+      "it": "Will"
+    },
+    "location": {
+      "de": "Precimos Island",
+      "en": "Precimos Island",
+      "fr": "Precimos Island",
+      "es": "Precimos Island",
+      "it": "Precimos Island"
+    },
+    "badge": null,
+    "max_level": 44,
+    "kind": "gym"
+  },
+  {
+    "id": 11,
+    "names": {
+      "de": "Ezekiel",
+      "en": "Ezekiel",
+      "fr": "Ezekiel",
+      "es": "Ezekiel",
+      "it": "Ezekiel"
+    },
+    "location": {
+      "de": "Ferre Ruins",
+      "en": "Ferre Ruins",
+      "fr": "Ferre Ruins",
+      "es": "Ferre Ruins",
+      "it": "Ferre Ruins"
+    },
+    "badge": null,
+    "max_level": 45,
+    "kind": "other"
+  },
+  {
+    "id": 12,
+    "names": {
+      "de": "Coulter",
+      "en": "Coulter",
+      "fr": "Coulter",
+      "es": "Coulter",
+      "it": "Coulter"
+    },
+    "location": {
+      "de": "Precimos Island",
+      "en": "Precimos Island",
+      "fr": "Precimos Island",
+      "es": "Precimos Island",
+      "it": "Precimos Island"
+    },
+    "badge": null,
+    "max_level": 45,
+    "kind": "other"
+  },
+  {
+    "id": 13,
+    "names": {
+      "de": "Marina",
+      "en": "Marina",
+      "fr": "Marina",
+      "es": "Marina",
+      "it": "Marina"
+    },
+    "location": {
+      "de": "Atsail City",
+      "en": "Atsail City",
+      "fr": "Atsail City",
+      "es": "Atsail City",
+      "it": "Atsail City"
+    },
+    "badge": null,
+    "max_level": 48,
+    "kind": "gym"
+  },
+  {
+    "id": 14,
+    "names": {
+      "de": "Morgana",
+      "en": "Morgana",
+      "fr": "Morgana",
+      "es": "Morgana",
+      "it": "Morgana"
+    },
+    "location": {
+      "de": "Apex Temple",
+      "en": "Apex Temple",
+      "fr": "Apex Temple",
+      "es": "Apex Temple",
+      "it": "Apex Temple"
+    },
+    "badge": null,
+    "max_level": 49,
+    "kind": "other"
+  },
+  {
+    "id": 15,
+    "names": {
+      "de": "Coulter",
+      "en": "Coulter",
+      "fr": "Coulter",
+      "es": "Coulter",
+      "it": "Coulter"
+    },
+    "location": {
+      "de": "Ikos Canyon",
+      "en": "Ikos Canyon",
+      "fr": "Ikos Canyon",
+      "es": "Ikos Canyon",
+      "it": "Ikos Canyon"
+    },
+    "badge": null,
+    "max_level": 51,
+    "kind": "other"
+  },
+  {
+    "id": 16,
+    "names": {
+      "de": "Richter",
+      "en": "Richter",
+      "fr": "Richter",
+      "es": "Richter",
+      "it": "Richter"
+    },
+    "location": {
+      "de": "Loamas Town",
+      "en": "Loamas Town",
+      "fr": "Loamas Town",
+      "es": "Loamas Town",
+      "it": "Loamas Town"
+    },
+    "badge": null,
+    "max_level": 52,
+    "kind": "gym"
+  },
+  {
+    "id": 17,
+    "names": {
+      "de": "Morgana",
+      "en": "Morgana",
+      "fr": "Morgana",
+      "es": "Morgana",
+      "it": "Morgana"
+    },
+    "location": {
+      "de": "Ignis Valley",
+      "en": "Ignis Valley",
+      "fr": "Ignis Valley",
+      "es": "Ignis Valley",
+      "it": "Ignis Valley"
+    },
+    "badge": null,
+    "max_level": 54,
+    "kind": "other"
+  },
+  {
+    "id": 18,
+    "names": {
+      "de": "Coulter",
+      "en": "Coulter",
+      "fr": "Coulter",
+      "es": "Coulter",
+      "it": "Coulter"
+    },
+    "location": {
+      "de": "Victory Falls",
+      "en": "Victory Falls",
+      "fr": "Victory Falls",
+      "es": "Victory Falls",
+      "it": "Victory Falls"
+    },
+    "badge": null,
+    "max_level": 55,
+    "kind": "other"
+  },
+  {
+    "id": 19,
+    "names": {
+      "de": "Morgana",
+      "en": "Morgana",
+      "fr": "Morgana",
+      "es": "Morgana",
+      "it": "Morgana"
+    },
+    "location": {
+      "de": "Chamber of Gaia",
+      "en": "Chamber of Gaia",
+      "fr": "Chamber of Gaia",
+      "es": "Chamber of Gaia",
+      "it": "Chamber of Gaia"
+    },
+    "badge": null,
+    "max_level": 57,
+    "kind": "other"
+  },
+  {
+    "id": 20,
+    "names": {
+      "de": "Nicola",
+      "en": "Nicola",
+      "fr": "Nicola",
+      "es": "Nicola",
+      "it": "Nicola"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 21,
+    "names": {
+      "de": "Knight",
+      "en": "Knight",
+      "fr": "Knight",
+      "es": "Knight",
+      "it": "Knight"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 22,
+    "names": {
+      "de": "Kara",
+      "en": "Kara",
+      "fr": "Kara",
+      "es": "Kara",
+      "it": "Kara"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 23,
+    "names": {
+      "de": "Leif",
+      "en": "Leif",
+      "fr": "Leif",
+      "es": "Leif",
+      "it": "Leif"
+    },
+    "location": {
+      "de": "Elite Four",
+      "en": "Elite Four",
+      "fr": "Elite Four",
+      "es": "Elite Four",
+      "it": "Elite Four"
+    },
+    "badge": null,
+    "max_level": 58,
+    "kind": "league"
+  },
+  {
+    "id": 24,
+    "names": {
+      "de": "Herschel",
+      "en": "Herschel",
+      "fr": "Herschel",
+      "es": "Herschel",
+      "it": "Herschel"
+    },
+    "location": {
+      "de": "Champion",
+      "en": "Champion",
+      "fr": "Champion",
+      "es": "Champion",
+      "it": "Champion"
+    },
+    "badge": null,
+    "max_level": 60,
+    "kind": "league"
+  }
+]

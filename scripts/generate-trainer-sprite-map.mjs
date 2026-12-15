@@ -96,9 +96,11 @@ const SKIP_ON_PURPOSE = {
 };
 // Whole sets of a hack's own characters: no Showdown sprite is theirs, and a name
 // match would show somebody else (Pokémon Odyssey's Ethan and Olympia are not the
-// HeartGold/SoulSilver hero or the Kalos gym leader).
+// HeartGold/SoulSilver hero or the Kalos gym leader; Gaia's Will and Iris are not
+// the Johto Elite Four or the Unova champion).
 const SKIP_SETS = {
   "pokemon-odyssey": "Pokémon Odyssey's own character - no Showdown sprite",
+  gaia: "Pokémon Gaia's own character - no Showdown sprite",
 };
 
 // ROM hacks dress their bosses up: "Cynthia (Team B)", "Brock Rematch",

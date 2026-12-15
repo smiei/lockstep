@@ -46,12 +46,13 @@ Estos juegos listan los gimnasios, rivales, villanos y la Liga, pero no a los en
 - **Árboles de Golpe Cabeza** y regalos en Sacred Gold, Storm Silver y Renegade Platinum.
 - **Pokémon Odyssey:** no aparecen los intercambios del juego, los combates de entrenamiento de Talrega, las revanchas tras los créditos en el Lixin's Café ni el Abyssal God; las probabilidades de la Supercaña vienen de la hoja del propio hack.
 - **Pokémon FireRed: Rocket Edition:** los Pokémon robados no tienen lista propia (uno cuenta como el encuentro de la ruta donde está su entrenador), los líderes de gimnasio opcionales son entrenadores de su ciudad sin límite de nivel y no aparecen los fósiles ni los intercambios del juego.
+- **Pokémon Gaia:** no aparecen los intercambios del juego, Combate y captura no ofrece las Sana, Veloz, Ocaso, Gloria, Parque y Reliquia Ball que añade el hack, y los tutores de movimientos no tienen lista de compatibilidad (solo sus movimientos).
 
 ## Imágenes
 
-- **Portadas:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition y Run & Bun aún no tienen portada y muestran un mosaico dibujado. Los demás ROM hacks e Infinite Fusion la toman de SteamGridDB; una instancia autoalojada necesita para ello su propia clave de API ([portadas de los ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Portadas:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia y Run & Bun aún no tienen portada y muestran un mosaico dibujado. Los demás ROM hacks e Infinite Fusion la toman de SteamGridDB; una instancia autoalojada necesita para ello su propia clave de API ([portadas de los ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **Los Pokémon propios de un ROM hack** (en Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux y Pokémon Odyssey) no tienen sprite y muestran un marcador.
-- **Las imágenes de entrenadores** vienen de Pokémon Showdown. Los personajes propios de un hack (por ejemplo en Unbound y Pokémon Odyssey) y los entrenadores sin imagen en Showdown muestran su inicial en su lugar.
+- **Las imágenes de entrenadores** vienen de Pokémon Showdown. Los personajes propios de un hack (por ejemplo en Unbound, Pokémon Odyssey y Pokémon Gaia) y los entrenadores sin imagen en Showdown muestran su inicial en su lugar.
 
 ## Seguimiento automático desde el juego
 
