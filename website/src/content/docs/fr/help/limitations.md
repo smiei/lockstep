@@ -50,7 +50,7 @@ Ces jeux listent les Arènes, les rivaux, les méchants et la Ligue, mais pas le
 
 ## Images
 
-- **Jaquettes :** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia et Run & Bun n’ont pas encore de jaquette et affichent une tuile dessinée. Les autres ROM hacks et Infinite Fusion prennent la leur sur SteamGridDB ; une instance auto-hébergée a besoin de sa propre clé d’API pour cela ([jaquettes des ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Jaquettes :** New Generations, Platinum Kaizo et Run & Bun n’ont pas de jaquette (SteamGridDB n’en a pas pour eux) et affichent une tuile dessinée. Les autres ROM hacks et Infinite Fusion prennent la leur sur SteamGridDB ; une instance auto-hébergée a besoin de sa propre clé d’API pour cela ([jaquettes des ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **Les Pokémon propres à un ROM hack** (dans Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux et Pokémon Odyssey) n’ont pas de sprite et affichent un espace réservé.
 - **Les images de Dresseurs** viennent de Pokémon Showdown. Les personnages propres à un hack (par exemple dans Unbound, Pokémon Odyssey et Pokémon Gaia) et les Dresseurs sans image sur Showdown affichent leur initiale à la place.
 

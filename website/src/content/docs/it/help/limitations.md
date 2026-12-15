@@ -50,7 +50,7 @@ Questi giochi elencano Palestre, rivali, cattivi e Lega, ma non i normali allena
 
 ## Immagini
 
-- **Copertine:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia e Run & Bun non hanno ancora una copertina e mostrano una tessera disegnata. Gli altri ROM hack e Infinite Fusion prendono la loro da SteamGridDB; un'istanza self-hosted ha bisogno per questo di una propria chiave API ([copertine dei ROM hack](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Copertine:** New Generations, Platinum Kaizo e Run & Bun non hanno una copertina (SteamGridDB non ne ha per loro) e mostrano una tessera disegnata. Gli altri ROM hack e Infinite Fusion prendono la loro da SteamGridDB; un'istanza self-hosted ha bisogno per questo di una propria chiave API ([copertine dei ROM hack](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **I Pokémon propri di un ROM hack** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux e Pokémon Odyssey) non hanno uno sprite e mostrano un segnaposto.
 - **Le immagini degli allenatori** vengono da Pokémon Showdown. I personaggi propri di un hack (per esempio in Unbound, Pokémon Odyssey e Pokémon Gaia) e gli allenatori senza immagine su Showdown mostrano invece la loro iniziale.
 

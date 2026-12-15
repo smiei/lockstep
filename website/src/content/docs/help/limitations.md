@@ -50,7 +50,7 @@ These games list the gyms, rivals, villains and the League, but not the ordinary
 
 ## Pictures
 
-- **Covers:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia and Run & Bun have no cover yet and show a drawn tile. The other ROM hacks and Infinite Fusion get theirs from SteamGridDB; a self-hosted instance needs its own API key for them ([ROM hack covers](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Covers:** New Generations, Platinum Kaizo and Run & Bun have no cover (SteamGridDB has none for them) and show a drawn tile. The other ROM hacks and Infinite Fusion get theirs from SteamGridDB; a self-hosted instance needs its own API key for them ([ROM hack covers](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **A ROM hack's own Pokémon** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux and Pokémon Odyssey) have no sprite and show a placeholder.
 - **Trainer pictures** come from Pokémon Showdown. A hack's own characters (in Unbound, Pokémon Odyssey and Pokémon Gaia, for example) and trainers Showdown has no picture for show their initial instead.
 

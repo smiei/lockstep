@@ -50,7 +50,7 @@ Estos juegos listan los gimnasios, rivales, villanos y la Liga, pero no a los en
 
 ## Imágenes
 
-- **Portadas:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia y Run & Bun aún no tienen portada y muestran un mosaico dibujado. Los demás ROM hacks e Infinite Fusion la toman de SteamGridDB; una instancia autoalojada necesita para ello su propia clave de API ([portadas de los ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Portadas:** New Generations, Platinum Kaizo y Run & Bun no tienen portada (SteamGridDB no tiene ninguna para ellos) y muestran un mosaico dibujado. Los demás ROM hacks e Infinite Fusion la toman de SteamGridDB; una instancia autoalojada necesita para ello su propia clave de API ([portadas de los ROM hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **Los Pokémon propios de un ROM hack** (en Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux y Pokémon Odyssey) no tienen sprite y muestran un marcador.
 - **Las imágenes de entrenadores** vienen de Pokémon Showdown. Los personajes propios de un hack (por ejemplo en Unbound, Pokémon Odyssey y Pokémon Gaia) y los entrenadores sin imagen en Showdown muestran su inicial en su lugar.
 

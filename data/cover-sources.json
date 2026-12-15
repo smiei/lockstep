@@ -104,10 +104,35 @@
       "grid": 319598,
       "by": "NickMa"
     },
+    "firered-rocket-edition": {
+      "game": 5348089,
+      "grid": 746768,
+      "by": "Birthed"
+    },
+    "gaia": {
+      "game": 5345283,
+      "grid": 276341,
+      "by": "Ray"
+    },
+    "gaia-de": {
+      "game": 5345283,
+      "grid": 276341,
+      "by": "Ray"
+    },
     "glazed": {
       "game": 5267499,
       "grid": 108277,
       "by": "Alfonso72394"
+    },
+    "heart-and-soul": {
+      "game": 5503721,
+      "grid": 684341,
+      "by": "ALGAE"
+    },
+    "heart-and-soul-de": {
+      "game": 5503721,
+      "grid": 684341,
+      "by": "ALGAE"
     },
     "inclement-emerald": {
       "game": 5358619,
@@ -123,6 +148,41 @@
       "game": 5404428,
       "grid": 303625,
       "by": "ItzBadBones"
+    },
+    "modern-emerald": {
+      "game": 5465501,
+      "grid": 486470,
+      "by": "ColossusSteppes"
+    },
+    "modern-emerald-de": {
+      "game": 5465501,
+      "grid": 486470,
+      "by": "ColossusSteppes"
+    },
+    "modern-emerald-de-soullink": {
+      "game": 5465501,
+      "grid": 486470,
+      "by": "ColossusSteppes"
+    },
+    "modern-emerald-hard": {
+      "game": 5465501,
+      "grid": 486470,
+      "by": "ColossusSteppes"
+    },
+    "modern-emerald-hard-de": {
+      "game": 5465501,
+      "grid": 486470,
+      "by": "ColossusSteppes"
+    },
+    "pokemon-odyssey": {
+      "game": 5445119,
+      "grid": 807861,
+      "by": "abelardthebard"
+    },
+    "pokemon-odyssey-hard": {
+      "game": 5445119,
+      "grid": 807861,
+      "by": "abelardthebard"
     },
     "radical-red": {
       "game": 5274514,

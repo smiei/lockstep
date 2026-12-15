@@ -50,7 +50,7 @@ Diese Spiele führen Arenen, Rivalen, Schurken und die Liga, aber nicht die norm
 
 ## Bilder
 
-- **Cover:** Heart & Soul, Modern Emerald, New Generations, Platinum Kaizo, Pokémon Odyssey, Pokémon FireRed: Rocket Edition, Pokémon Gaia und Run & Bun haben noch kein Cover und zeigen eine gezeichnete Kachel. Die anderen ROM-Hacks und Infinite Fusion bekommen ihres von SteamGridDB; eine selbst gehostete Instanz braucht dafür einen eigenen API-Schlüssel ([Cover der ROM-Hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
+- **Cover:** New Generations, Platinum Kaizo und Run & Bun haben kein Cover (SteamGridDB hat keins für sie) und zeigen eine gezeichnete Kachel. Die anderen ROM-Hacks und Infinite Fusion bekommen ihres von SteamGridDB; eine selbst gehostete Instanz braucht dafür einen eigenen API-Schlüssel ([Cover der ROM-Hacks](https://github.com/smiei/lockstep/blob/master/docs/self-hosting.md#rom-hack-covers)).
 - **Die eigenen Pokémon eines ROM-Hacks** (in Radical Red, Blazing Emerald, Blaze Black 2 / Volt White 2 Redux und Pokémon Odyssey) haben kein Sprite und zeigen einen Platzhalter.
 - **Trainerbilder** kommen von Pokémon Showdown. Eigene Figuren eines Hacks (etwa in Unbound, Pokémon Odyssey und Pokémon Gaia) und Trainer, für die Showdown kein Bild hat, zeigen stattdessen ihren Anfangsbuchstaben.
 
