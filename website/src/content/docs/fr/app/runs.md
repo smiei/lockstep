@@ -9,7 +9,7 @@ sidebar:
 
 - La **page d’accueil** (icône maison à côté du logo) affiche chaque run sous forme de carte : jaquette, équipe, progression des routes, badges, prochain cap et morts, du plus récent au plus ancien.
 - Marque un run comme **gagné** (il devient une entrée du Panthéon avec un sceau doré) ou **perdu** (grisé avec un tampon rouge). **Reprendre** retire cette marque.
-- **Nouveau run** permet de choisir le jeu dans une grille de jaquettes classées en jeux officiels, ROM hacks, jeux de fans et vos propres jeux, avec recherche et filtre par génération.
+- **Nouveau run** permet de choisir le jeu dans une grille de jaquettes classées en jeux officiels, ROM hacks, jeux de fans et vos propres jeux, avec recherche et filtre par génération. Les versions d'un même jeu (une traduction, un mode Hard, une autre version du hack) partagent une carte ; le champ Version en choisit une.
 - Autant de runs que tu veux : SoulLink à 2, 3 ou 4 joueurs, ou solo.
 
 ## Partager un run

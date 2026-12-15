@@ -9,7 +9,7 @@ sidebar:
 
 - Die **Startseite** (Haus-Symbol neben dem Logo) zeigt jeden Run als Karte: Cover, Team, Routen-Fortschritt, Orden, nächster Cap und Tode, zuletzt gespielte zuerst.
 - Markiere einen Run als **gewonnen** (er wird ein Eintrag der Ruhmeshalle mit goldenem Siegel) oder **verloren** (ausgegraut mit rotem Stempel). **Wieder aufnehmen** nimmt die Markierung zurück.
-- **Neuer Run** wählt das Spiel aus einem Raster von Covern, gruppiert in offizielle Spiele, ROM-Hacks, Fan-Spiele und eigene, mit Suche und Generationsfilter.
+- **Neuer Run** wählt das Spiel aus einem Raster von Covern, gruppiert in offizielle Spiele, ROM-Hacks, Fan-Spiele und eigene, mit Suche und Generationsfilter. Versionen eines Spiels (eine Übersetzung, ein Hard-Modus, eine andere Hack-Version) teilen sich eine Karte; das Feld Version wählt eine davon.
 - Beliebig viele Runs: SoulLink für 2, 3 oder 4 Spieler, oder Solo.
 
 ## Einen Run teilen

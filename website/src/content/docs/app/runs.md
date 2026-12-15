@@ -9,7 +9,7 @@ sidebar:
 
 - The **start page** (house icon next to the logo) shows every run as a card: cover, team, route progress, badges, next cap and deaths, played-last first.
 - Mark a run as **won** (it becomes a Hall of Fame entry with a gold seal) or **lost** (greyed out with a red stamp). **Resume** takes the mark back.
-- **New run** picks the game from a grid of covers, grouped into official games, ROM hacks, fan games and your own, with a search and a generation filter.
+- **New run** picks the game from a grid of covers, grouped into official games, ROM hacks, fan games and your own, with a search and a generation filter. Versions of one game (a translation, a Hard mode, another hack version) share one card; the Version field picks one.
 - Any number of runs: SoulLink for 2, 3 or 4 players, or solo.
 
 ## Sharing a run

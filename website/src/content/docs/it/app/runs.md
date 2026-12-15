@@ -9,7 +9,7 @@ sidebar:
 
 - La **pagina iniziale** (icona della casa accanto al logo) mostra ogni run come una scheda: copertina, squadra, avanzamento dei percorsi, medaglie, prossimo cap e morti, con la più recente per prima.
 - Segna una run come **vinta** (diventa una voce della Sala d'Onore con sigillo d'oro) o **persa** (in grigio con timbro rosso). **Riprendi** annulla lo stato.
-- **Nuovo run** sceglie il gioco da una griglia di copertine, suddivisa in giochi ufficiali, ROM hack, giochi amatoriali e i tuoi giochi, con ricerca e filtro per generazione.
+- **Nuovo run** sceglie il gioco da una griglia di copertine, suddivisa in giochi ufficiali, ROM hack, giochi amatoriali e i tuoi giochi, con ricerca e filtro per generazione. Le versioni di uno stesso gioco (una traduzione, una modalità Hard, un'altra versione dell'hack) condividono una scheda; il campo Versione ne sceglie una.
 - Quante run vuoi: SoulLink per 2, 3 o 4 giocatori, oppure Solo.
 
 ## Condividere una run

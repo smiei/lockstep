@@ -9,7 +9,7 @@ sidebar:
 
 - La **página de inicio** (icono de casa junto al logotipo) muestra cada run en una tarjeta: carátula, equipo, progreso de rutas, medallas, próximo límite y muertes, con el más reciente primero.
 - Marca un run como **ganado** (pasa al Hall de la Fama con un sello dorado) o **perdido** (en gris con un sello rojo). **Retomar** quita esa marca.
-- **Nuevo run** permite elegir el juego en una cuadrícula de carátulas, agrupadas en juegos oficiales, ROM hacks, juegos de fans y tus propios juegos, con buscador y filtro de generación.
+- **Nuevo run** permite elegir el juego en una cuadrícula de carátulas, agrupadas en juegos oficiales, ROM hacks, juegos de fans y tus propios juegos, con buscador y filtro de generación. Las versiones de un mismo juego (una traducción, un modo Hard, otra versión del hack) comparten una tarjeta; el campo Versión elige una.
 - Todos los runs que quieras: SoulLink para 2, 3 o 4 jugadores, o Solo.
 
 ## Compartir un run
