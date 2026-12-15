@@ -16,6 +16,22 @@
     "customPath": "custom",
     "generatedPath": "generated"
   },
+  "family": "infinite-fusion",
+  "familyNames": {
+    "de": "Pokémon Infinite Fusion",
+    "en": "Pokémon Infinite Fusion",
+    "fr": "Pokémon Infinite Fusion",
+    "es": "Pokémon Infinite Fusion",
+    "it": "Pokémon Infinite Fusion"
+  },
+  "variant": {
+    "de": "Classic",
+    "en": "Classic",
+    "fr": "Classic",
+    "es": "Classic",
+    "it": "Classic"
+  },
+  "variantOrder": 0,
   "names": {
     "de": "Pokémon Infinite Fusion (Classic)",
     "en": "Pokémon Infinite Fusion (Classic)",

@@ -35,6 +35,15 @@
     10032,
     10086
   ],
+  "family": "gaia",
+  "variant": {
+    "de": "Deutsch",
+    "en": "German",
+    "fr": "Allemand",
+    "es": "Alemán",
+    "it": "Tedesco"
+  },
+  "variantOrder": 1,
   "names": {
     "de": "Pokémon Gaia (Deutsch)",
     "en": "Pokémon Gaia (German)",

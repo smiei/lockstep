@@ -9,6 +9,22 @@
   "versionGroup": "black-white",
   "trainerSet": "black-white",
   "speciesData": "blaze-black-2-volt-white-2-redux-v1-4-1",
+  "family": "blaze-black-2-volt-white-2-redux",
+  "familyNames": {
+    "de": "Blaze Black 2 / Volt White 2 Redux",
+    "en": "Blaze Black 2 / Volt White 2 Redux",
+    "fr": "Blaze Black 2 / Volt White 2 Redux",
+    "es": "Blaze Black 2 / Volt White 2 Redux",
+    "it": "Blaze Black 2 / Volt White 2 Redux"
+  },
+  "variant": {
+    "de": "v1.4.1",
+    "en": "v1.4.1",
+    "fr": "v1.4.1",
+    "es": "v1.4.1",
+    "it": "v1.4.1"
+  },
+  "variantOrder": 0,
   "names": {
     "de": "Blaze Black 2 / Volt White 2 Redux v1.4.1",
     "en": "Blaze Black 2 / Volt White 2 Redux v1.4.1",

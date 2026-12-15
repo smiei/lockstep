@@ -14,6 +14,15 @@
   "forms": [
     10166
   ],
+  "family": "pokemon-odyssey",
+  "variant": {
+    "de": "Normal",
+    "en": "Normal",
+    "fr": "Normal",
+    "es": "Normal",
+    "it": "Normale"
+  },
+  "variantOrder": 0,
   "names": {
     "de": "Pokémon Odyssey",
     "en": "Pokémon Odyssey",

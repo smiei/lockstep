@@ -11,6 +11,15 @@
   "trainerSet": "emerald",
   "speciesData": "modern-emerald-hard",
   "forms": [10001, 10002, 10003],
+  "family": "modern-emerald",
+  "variant": {
+    "de": "Englisch · Hard",
+    "en": "English · Hard",
+    "fr": "Anglais · Hard",
+    "es": "Inglés · Hard",
+    "it": "Inglese · Hard"
+  },
+  "variantOrder": 1,
   "names": {
     "de": "Modern Emerald (Hard)",
     "en": "Modern Emerald (Hard)",

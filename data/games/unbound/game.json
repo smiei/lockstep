@@ -12,6 +12,15 @@
   "missingBalls": ["sport"],
   "trainerSet": "unbound",
   "regionalForms": true,
+  "family": "unbound",
+  "variant": {
+    "de": "Englisch",
+    "en": "English",
+    "fr": "Anglais",
+    "es": "Inglés",
+    "it": "Inglese"
+  },
+  "variantOrder": 0,
   "names": {
     "de": "Unbound",
     "en": "Unbound",

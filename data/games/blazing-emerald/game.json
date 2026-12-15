@@ -11,6 +11,15 @@
   "trainerSet": "emerald",
   "speciesData": "blazing-emerald",
   "regionalForms": true,
+  "family": "blazing-emerald",
+  "variant": {
+    "de": "v1.5.1",
+    "en": "v1.5.1",
+    "fr": "v1.5.1",
+    "es": "v1.5.1",
+    "it": "v1.5.1"
+  },
+  "variantOrder": 1,
   "names": {
     "de": "Blazing Emerald v1.5.1",
     "en": "Blazing Emerald v1.5.1",

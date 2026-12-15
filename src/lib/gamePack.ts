@@ -74,6 +74,12 @@ const GAME_KEYS = new Set([
   "missingBalls",
   // The language of a translated ROM hack (GameInfo.textLanguage).
   "textLanguage",
+  // Versions of one game shown as one card on the New Run page
+  // (GameInfo.family, src/lib/gameFamilies.ts).
+  "family",
+  "familyNames",
+  "variant",
+  "variantOrder",
 ]);
 const BUILT_IN_ONLY_GAME_KEYS = new Set([
   "species",
@@ -249,6 +255,21 @@ function checkGame(c: Collector, game: unknown, ctx: PackContext) {
     c.error("game", "trainerSet", "must be lowercase letters, digits and dashes");
   }
   checkNames(c, "game", "names", game.names);
+  if (game.family !== undefined) {
+    if (typeof game.family !== "string" || !/^[a-z0-9-]+$/.test(game.family)) {
+      c.error("game", "family", "must be lowercase letters, digits and dashes");
+    }
+    // the version's own label in the family's version list
+    checkNames(c, "game", "variant", game.variant);
+    if (game.familyNames !== undefined) checkNames(c, "game", "familyNames", game.familyNames);
+    if (game.variantOrder !== undefined && !isInt(game.variantOrder)) {
+      c.error("game", "variantOrder", "must be a whole number (position in the family's version list)");
+    }
+  } else {
+    for (const key of ["variant", "familyNames", "variantOrder"] as const) {
+      if (game[key] !== undefined) c.error("game", key, "needs \"family\"");
+    }
+  }
 }
 
 function checkRoutes(c: Collector, routes: unknown) {

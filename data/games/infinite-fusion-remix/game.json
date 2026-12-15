@@ -16,6 +16,15 @@
     "customPath": "custom",
     "generatedPath": "generated"
   },
+  "family": "infinite-fusion",
+  "variant": {
+    "de": "Remix",
+    "en": "Remix",
+    "fr": "Remix",
+    "es": "Remix",
+    "it": "Remix"
+  },
+  "variantOrder": 1,
   "names": {
     "de": "Pokémon Infinite Fusion (Remix)",
     "en": "Pokémon Infinite Fusion (Remix)",

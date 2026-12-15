@@ -14,6 +14,15 @@
   "forms": [
     10166
   ],
+  "family": "pokemon-odyssey",
+  "variant": {
+    "de": "Hard Mode",
+    "en": "Hard Mode",
+    "fr": "Hard Mode",
+    "es": "Hard Mode",
+    "it": "Hard Mode"
+  },
+  "variantOrder": 1,
   "names": {
     "de": "Pokémon Odyssey (Hard Mode)",
     "en": "Pokémon Odyssey (Hard Mode)",

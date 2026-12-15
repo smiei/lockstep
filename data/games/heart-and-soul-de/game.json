@@ -12,6 +12,15 @@
   "catchEngine": "expansion",
   "trainerSet": "heartgold-soulsilver",
   "regionalForms": true,
+  "family": "heart-and-soul",
+  "variant": {
+    "de": "Deutsch",
+    "en": "German",
+    "fr": "Allemand",
+    "es": "Alemán",
+    "it": "Tedesco"
+  },
+  "variantOrder": 1,
   "names": {
     "de": "Heart & Soul (Deutsch)",
     "en": "Heart & Soul (German)",

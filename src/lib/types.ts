@@ -48,6 +48,15 @@ export type GameSummary = {
   // A translated ROM hack (game.json textLanguage): its places and trainers are
   // named in that language too, so the "English only" note does not apply.
   translated?: boolean;
+  // That translation's language (game.json textLanguage): the New Run page
+  // picks a family's version in the page's language by it.
+  textLanguage?: string;
+  // Versions of one game shown as one card (game.json family/familyNames/
+  // variant/variantOrder, src/lib/gameFamilies.ts).
+  family?: string;
+  familyNames?: LocalizedNames;
+  variant?: LocalizedNames;
+  variantOrder?: number;
   // game.json generation - the New Run page filters its cover grid by it.
   generation?: number;
   // The game's cover (getGameCover): a file in public/covers on a private

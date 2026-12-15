@@ -11,6 +11,15 @@
   "trainerSet": "emerald",
   "speciesData": "modern-emerald",
   "forms": [10001, 10002, 10003],
+  "family": "modern-emerald",
+  "variant": {
+    "de": "Englisch · Normal",
+    "en": "English · Normal",
+    "fr": "Anglais · Normal",
+    "es": "Inglés · Normal",
+    "it": "Inglese · Normale"
+  },
+  "variantOrder": 0,
   "names": {
     "de": "Modern Emerald",
     "en": "Modern Emerald",

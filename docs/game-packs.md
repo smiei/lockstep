@@ -56,6 +56,10 @@ There are two ways to add a game:
 | `forms` | Optional. The alternate formes the game really has, as `pokemon.json` ids (10001 and up), for example `[10001, 10002, 10003]` for Deoxys' formes. Without it every forme of the game's species is offered, Alolan Raichu included; `[]` means none. |
 | `missingBalls` | Optional. Balls of the generation's (or engine's) list that this game does not have, as ball ids, e.g. `["sport"]`. The catch calculator leaves them out. |
 | `textLanguage` | Optional, ROM hacks only. The language of a hack translated from English (`de`, `fr`, `es` or `it`): its places, bosses and badges carry the translation's names under that language's key, every other key keeps the English ones. |
+| `family` | Optional. Groups versions of one game (a translation, a difficulty, a mode, another hack version) that are separate packs: the New Run page shows them as one card with a version list. Every pack of the group has the same `family`, for example `"modern-emerald"`. A run keeps the pack it was made with. |
+| `variant` | Required with `family`. This version's label in the version list, as a names object, for example `{ "de": "Deutsch", "en": "German" }`. |
+| `variantOrder` | Optional, with `family`. The version's place in the list, low first (default 0). The first version is the one an English page picks; a page in another language picks the version whose `textLanguage` matches. |
+| `familyNames` | Optional, with `family`. The card's name, when the first version's own name carries its version (`"Blazing Emerald v1.6"` → `"Blazing Emerald"`). Without it the card shows the first version's name. |
 | `trainerSet` | Optional. The folder under `public/trainers/` for trainer pictures (default: the id). |
 | `names` | The game's name. `de` and `en` are required; `fr`, `es` and `it` are optional and fall back to English. |
 
